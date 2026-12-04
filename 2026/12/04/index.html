@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>vBulletin: Unauthenticated RCE via Insecure Deserialization (CVE-2026-137330) · PwnSpectrum 4 Dec</title>
+    <meta name="description" content="Daily cybersecurity brief for 4 Dec 2026: vBulletin: Unauthenticated RCE via Insecure Deserialization (CVE-2026-137330); CISA Adds Acronis Backup Vulnerability to KEV Catalog; NSA Urges Immediate Post-Quantum Cryptography Transition.">
+    <link rel="canonical" href="https://feed.anmolsinghyadav.com/2026/12/04/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1014" media="(prefers-color-scheme: dark)">
+    <meta property="og:site_name" content="PwnSpectrum">
+    <meta property="og:title" content="vBulletin: Unauthenticated RCE via Insecure Deserialization (CVE-2026-137330) · PwnSpectrum 4 Dec">
+    <meta property="og:description" content="Daily cybersecurity brief for 4 Dec 2026: vBulletin: Unauthenticated RCE via Insecure Deserialization (CVE-2026-137330); CISA Adds Acronis Backup Vulnerability to KEV Catalog; NSA Urges Immediate Post-Quantum Cryptography Transition.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://feed.anmolsinghyadav.com/2026/12/04/">
+    <meta property="og:image" content="https://feed.anmolsinghyadav.com/2026/12/04/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IamLucif3r_">
+    <meta name="twitter:title" content="vBulletin: Unauthenticated RCE via Insecure Deserialization (CVE-2026-137330) · PwnSpectrum 4 Dec">
+    <meta name="twitter:description" content="Daily cybersecurity brief for 4 Dec 2026: vBulletin: Unauthenticated RCE via Insecure Deserialization (CVE-2026-137330); CISA Adds Acronis Backup Vulnerability to KEV Catalog; NSA Urges Immediate Post-Quantum Cryptography Transition.">
+    <meta name="twitter:image" content="https://feed.anmolsinghyadav.com/2026/12/04/og.png">
+    <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400..500&display=swap">
+    <link rel="stylesheet" href="../../../assets/site.css?v=931cd2608a">
+    <script>
+        (function () {
+            var d = document.documentElement; d.classList.add('js');
+            try { var t = localStorage.getItem('pwn_theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+        })();
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","author":{"@type":"Person","name":"Anmol Singh Yadav","url":"https://www.linkedin.com/in/anmolsinghyadav/"},"dateModified":"2026-12-04T01:05:58Z","datePublished":"2026-12-04","description":"Defenders must prioritize patching vBulletin for unauthenticated RCE via insecure deserialization. Additionally, the KEV inclusion of Acronis Backup's vulnerability requires immediate attention. Organizations should review post-quantum cryptography transition plans following NSA advisories.","hasPart":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"CISA Adds Acronis Backup Vulnerability to KEV Catalog","position":1,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#cisa-adds-acronis-backup-vulnerability-to-kev-catalog"},{"@type":"ListItem","name":"AI Enables MFA Bypass via Phishing and Voice Attacks","position":2,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#ai-enables-mfa-bypass-via-phishing-and-voice-attacks"},{"@type":"ListItem","name":"vBulletin: Unauthenticated RCE via Insecure Deserialization (CVE-2026-137330)","position":3,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#vbulletin-unauthenticated-rce-via-insecure-deserialization-c"},{"@type":"ListItem","name":"HPE Patches Critical Flaws in Central On-Premises Platform","position":4,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#hpe-patches-critical-flaws-in-central-on-premises-platform"},{"@type":"ListItem","name":"TeamCity Flaw Allows Unauthenticated Build Agent Hijacking (CVE-2026-136858)","position":5,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#teamcity-flaw-allows-unauthenticated-build-agent-hijacking-c"},{"@type":"ListItem","name":"Django Patches Django4Shell RCE Flaw (CVE-2026-124827)","position":6,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#django-patches-django4shell-rce-flaw-cve-2026-124827"},{"@type":"ListItem","name":"SoftwareOK Utilities Compromised: Python RAT and Native Backdoor Deployed","position":7,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#softwareok-utilities-compromised-python-rat-and-native-backd"},{"@type":"ListItem","name":"GitHub Repositories Exposed Two Years of Espionage Orders","position":8,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#github-repositories-exposed-two-years-of-espionage-orders"},{"@type":"ListItem","name":"PyPI Packages Use DevGating to Deliver Hidden Malware Payloads","position":9,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#pypi-packages-use-devgating-to-deliver-hidden-malware-payloa"},{"@type":"ListItem","name":"ClickFix Campaign Uses Fake CAPTCHA Checks for Malware Delivery","position":10,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#clickfix-campaign-uses-fake-captcha-checks-for-malware-deliv"},{"@type":"ListItem","name":"Chinese-Speaking Cluster Uses EAGERBEE, ShadowRelay, and PhantomNet Backdoors","position":11,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#chinese-speaking-cluster-uses-eagerbee-shadowrelay-and-phant"},{"@type":"ListItem","name":"Device Code Phishing Campaign Plants Rogue Devices in Entra Tenants","position":12,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#device-code-phishing-campaign-plants-rogue-devices-in-entra"},{"@type":"ListItem","name":"Foxconn Confirms Security Breach Following WhiteArmor Ransomware Demand","position":13,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#foxconn-confirms-security-breach-following-whitearmor-ransom"},{"@type":"ListItem","name":"BRED Banque Populaire Suspends Services After Data Exposure","position":14,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#bred-banque-populaire-suspends-services-after-data-exposure"},{"@type":"ListItem","name":"NSA Urges Immediate Post-Quantum Cryptography Transition","position":15,"url":"https://feed.anmolsinghyadav.com/2026/12/04/#nsa-urges-immediate-post-quantum-cryptography-transition"}]},"headline":"PwnSpectrum daily cybersecurity brief — 4 December 2026","image":"https://feed.anmolsinghyadav.com/2026/12/04/og.png","publisher":{"@type":"Organization","name":"PwnSpectrum","url":"https://feed.anmolsinghyadav.com"},"url":"https://feed.anmolsinghyadav.com/2026/12/04/"}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N9ZF36FC9M"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N9ZF36FC9M');</script>
+</head>
+<body data-edition="2026-12-04">
+<a class="skip" href="#main">Skip to the brief</a>
+<header class="bar">
+    <div class="bar-inner">
+        <a class="wordmark" href="../../../" aria-label="PwnSpectrum home">PwnSpectrum</a>
+        <p class="bar-meta" aria-live="polite"><span class="bar-date">Fri 4 Dec</span><span class="bar-read" id="bar-read" hidden></span></p>
+        <div class="bar-actions">
+            <button class="icon-btn" id="search-btn" type="button" aria-label="Search stories" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            </button>
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme" aria-keyshortcuts="d">
+                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+            </button>
+            <button class="icon-btn only-fine" id="keys-btn" type="button" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+            </button>
+        </div>
+    </div>
+    <div class="scroll-line" aria-hidden="true"><span id="scroll-line"></span></div>
+    <div class="search" id="search" hidden>
+        <div class="search-inner">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="search-input" type="search" placeholder="Search today's stories" aria-label="Search today's stories" autocomplete="off" spellcheck="false">
+            <span class="search-count" id="search-count" aria-live="polite"></span>
+            <button class="text-btn" id="search-close" type="button">Close</button>
+        </div>
+    </div>
+</header>
+
+
+<main id="main" class="page">
+<div class="layout">
+    <nav class="rail" aria-label="Sections">
+        <ol class="rail-list">
+            <li><a href="#top3">Top stories</a></li>
+            <li><a href="#editor">From the editor</a></li>
+            <li><a href="#s-active_exploitation">Actively Exploited<span class="n">2</span></a></li><li><a href="#s-vulnerability">Vulnerabilities &amp; Patches<span class="n">4</span></a></li><li><a href="#watch">Worth watching</a></li><li><a href="#s-malware_ransomware">Malware &amp; Ransomware<span class="n">4</span></a></li><li><a href="#s-threat_actor">Threat Actors &amp; Campaigns<span class="n">1</span></a></li><li><a href="#s-breach_incident">Breaches &amp; Incidents<span class="n">3</span></a></li><li><a href="#s-policy_law">Policy, Law &amp; Arrests<span class="n">1</span></a></li>
+            
+            <li><a href="#cves">CVE spotlight</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#week">The week in review</a></li>
+            <li><a href="#tomorrow">Tomorrow</a></li>
+            <li><a href="#also">Also worth your time</a></li>
+            <li><a href="#finally">And finally</a></li>
+        </ol>
+        <p class="rail-hint only-fine">Press <kbd>j</kbd> <kbd>k</kbd> to move, <kbd>?</kbd> for all keys</p>
+    </nav>
+
+    <article class="brief">
+        <header class="masthead">
+            <div class="np-top">
+                <p class="kicker">The daily cybersecurity brief</p>
+                <p class="issue">No. 283</p>
+            </div>
+            <h1 class="date"><time datetime="2026-12-04">Friday, 4 December 2026</time></h1>
+            <p class="dateline">
+                <span>15 stories</span>
+                <span class="crit-count">3 critical</span>
+                <span>7 min read</span>
+                <span>Updated 06:30 IST</span>
+            </p>
+            <p class="new-banner" id="new-banner" hidden></p>
+        </header>
+
+        
+        <section class="top3" id="top3" data-track-section="top3" aria-labelledby="top3-h">
+            <h2 class="sr-only" id="top3-h">Top stories</h2>
+            <ol class="top3-list">
+            
+                <li data-story="3183">
+                    <a class="top3-item" href="#vbulletin-unauthenticated-rce-via-insecure-deserialization-c" data-open="vbulletin-unauthenticated-rce-via-insecure-deserialization-c">
+                        <span class="top3-num" aria-hidden="true">01</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Critical" aria-hidden="true"></i><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span>PoC public<span class="sep">·</span>CVSS 9.8<span class="sep">·</span>3 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">vBulletin: Unauthenticated RCE via Insecure Deserialization (<span class="nw">CVE-2026-137330</span>)</span>
+                            <span class="top3-tldr">vBulletin has a critical flaw allowing unauthenticated attackers to execute OS commands via insecure deserialization.</span>
+                            <span class="top3-do"><b>Do this today</b> Apply security updates for vBulletin versions 6.2.4, 6.2.3, and 6.2.2 to Patch Level 1, or use a WAF to block POST requests to /ajax/render/contententry_editor with routestring=ajax/render/contententry_editor in both query string and request body.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3231">
+                    <a class="top3-item" href="#cisa-adds-acronis-backup-vulnerability-to-kev-catalog" data-open="cisa-adds-acronis-backup-vulnerability-to-kev-catalog">
+                        <span class="top3-num" aria-hidden="true">02</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Critical" aria-hidden="true"></i><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span>Exploited<span class="sep">·</span>CVSS 7.5<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">CISA Adds Acronis Backup Vulnerability to KEV Catalog</span>
+                            <span class="top3-tldr">Acronis Backup&#39;s <span class="nw">CVE-2026-87887</span> was added to the KEV Catalog due to active exploitation.</span>
+                            <span class="top3-do"><b>Do this today</b> Prioritize remediation for <span class="nw">CVE-2026-87887</span> on publicly exposed assets.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3162">
+                    <a class="top3-item" href="#nsa-urges-immediate-post-quantum-cryptography-transition" data-open="nsa-urges-immediate-post-quantum-cryptography-transition">
+                        <span class="top3-num" aria-hidden="true">03</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Info" aria-hidden="true"></i><span class="sev-text sev-Info">Info</span><span class="sep">·</span>5 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">NSA Urges Immediate Post-Quantum Cryptography Transition</span>
+                            <span class="top3-tldr">The NSA advises accelerating the shift to post-quantum cryptography due to AI-assisted cryptanalysis advances.</span>
+                            <span class="top3-do"><b>Do this today</b> Identify quantum-vulnerable cryptographic dependencies and establish modernization plans.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+            </ol>
+        </section>
+        
+
+        <aside class="glance" aria-labelledby="glance-h">
+            <h2 class="glance-h" id="glance-h">At a glance</h2>
+            
+            <div class="g-block g-nod">
+                <p class="g-label">Number of the day</p>
+                <p class="nod-value">400</p>
+                <p class="nod-cap">Rogue Windows devices across multiple organizations</p>
+                <a class="nod-src" href="#device-code-phishing-campaign-plants-rogue-devices-in-entra" data-open="device-code-phishing-campaign-plants-rogue-devices-in-entra">From: BleepingComputer ↓</a>
+            </div>
+            
+            <div class="g-block g-threat meter-GUARDED" title="Threat level compared with the last 30 briefs">
+                <p class="g-label">Threat level</p>
+                <div class="meter meter-GUARDED">
+                    <span class="meter-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                    <span class="meter-value">guarded</span>
+                </div>
+                
+                <div class="spark">
+                    <svg viewBox="0 0 240 40" role="img" aria-label="Threat level over the last 29 briefs">
+                        <line class="spark-base" x1="2" y1="20" x2="238" y2="20"/>
+                        <polyline points="2.0,12.0 10.1,12.0 18.3,12.0 26.4,20.0 34.6,36.0 42.7,36.0 50.8,28.0 59.0,28.0 67.1,20.0 75.2,4.0 83.4,20.0 91.5,28.0 99.7,36.0 107.8,28.0 115.9,28.0 124.1,20.0 132.2,20.0 140.3,20.0 148.5,36.0 156.6,4.0 164.8,12.0 172.9,4.0 181.0,4.0 189.2,20.0 197.3,36.0 205.4,36.0 213.6,28.0 221.7,20.0 229.9,28.0 238.0,28.0"/>
+                        <circle class="spark-now" cx="237.99999999999997" cy="28" r="3.5"/>
+                    </svg>
+                    <p class="spark-axis"><span>29 briefs ago</span><span>Today</span></p>
+                </div>
+                
+            </div>
+            
+            <div class="g-block g-mix">
+                <p class="g-label">Today's mix</p>
+                <div class="mix-bar" aria-hidden="true"><i class="sev-Critical" style="flex-grow: 3"></i><i class="sev-High" style="flex-grow: 11"></i><i class="sev-Info" style="flex-grow: 1"></i></div>
+                <ul class="mix-legend"><li><i class="dot sev-Critical" aria-hidden="true"></i><b>3</b> critical</li><li><i class="dot sev-High" aria-hidden="true"></i><b>11</b> high</li><li><i class="dot sev-Info" aria-hidden="true"></i><b>1</b> info</li></ul>
+            </div>
+            
+            <div class="g-block g-you" id="g-you" data-minutes="7" hidden>
+                <p class="g-label">Your brief</p>
+                <p id="you-text"></p>
+                <div class="you-bar" aria-hidden="true"><span id="you-bar"></span></div>
+            </div>
+        </aside>
+
+        
+        <section class="lede" id="editor" aria-labelledby="h-editor">
+            <h2 class="label" id="h-editor">From the editor</h2>
+            <p class="note">Defenders must prioritize patching vBulletin for unauthenticated RCE via insecure deserialization. Additionally, the KEV inclusion of Acronis Backup&#39;s vulnerability requires immediate attention. Organizations should review post-quantum cryptography transition plans following NSA advisories.</p>
+            <p class="byline"><img src="../../../assets/editor.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>Anmol Singh Yadav</b>Editor, PwnSpectrum</span></p>
+        </section>
+        
+
+        <nav class="index" aria-label="Jump to section">
+            <a href="#s-active_exploitation">Actively Exploited <span class="n">2</span></a><a href="#s-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></a><a href="#watch">Watch</a><a href="#s-malware_ransomware">Malware &amp; Ransomware <span class="n">4</span></a><a href="#s-threat_actor">Threat Actors &amp; Campaigns <span class="n">1</span></a><a href="#s-breach_incident">Breaches &amp; Incidents <span class="n">3</span></a><a href="#s-policy_law">Policy, Law &amp; Arrests <span class="n">1</span></a>
+            
+            <a href="#cves">CVEs</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#tomorrow">Tomorrow</a>
+        </nav>
+
+        <p class="no-results" id="no-results" hidden>No stories match your search.</p>
+
+        
+        
+        <section class="sec" id="s-active_exploitation" data-track-section="active_exploitation" aria-labelledby="h-active_exploitation">
+            <h2 class="label" id="h-active_exploitation">Actively Exploited <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="cisa-adds-acronis-backup-vulnerability-to-kev-catalog" data-story="3231" data-severity="Critical" data-section="active_exploitation" data-rank="2" data-source="CISA">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">CISA Adds Acronis Backup Vulnerability to KEV Catalog</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="b b-">CVSS 7.5</span><span class="sep">·</span><span class="src">CISA</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Acronis Backup&#39;s <span class="nw">CVE-2026-87887</span> was added to the KEV Catalog due to active exploitation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>CISA added <span class="nw">CVE-2026-87887</span>, an incorrect authorization vulnerability in Acronis Backup, to the Known Exploited Vulnerabilities Catalog. This vulnerability is noted as a frequent attack vector for malicious actors.</p>
+            <p><b>Why it matters.</b> Inclusion in the KEV Catalog indicates active exploitation, requiring immediate attention to prevent unauthorized control of assets.</p>
+            <p class="do"><b>Do this today</b> Prioritize remediation for <span class="nw">CVE-2026-87887</span> on publicly exposed assets.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Acronis Backup</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-87887</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog" target="_blank" rel="noopener">Read on CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cisa-adds-acronis-backup-vulnerability-to-kev-catalog">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=CISA%20Adds%20Acronis%20Backup%20Vulnerability%20to%20KEV%20Catalog%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23cisa-adds-acronis-backup-vulnerability-to-kev-catalog" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23cisa-adds-acronis-backup-vulnerability-to-kev-catalog" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.697,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.773}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="ai-enables-mfa-bypass-via-phishing-and-voice-attacks" data-story="3198" data-severity="Critical" data-section="active_exploitation" data-rank="5" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">AI Enables MFA Bypass via Phishing and Voice Attacks</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers use AI to scale phishing and voice attacks, bypassing MFA protections.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers are leveraging artificial intelligence to enhance phishing kits and conduct voice phishing attacks. These methods allow for account takeover even when MFA is implemented.</p>
+            <p><b>Why it matters.</b> Reliance on MFA alone is insufficient protection against advanced, AI-assisted social engineering tactics.</p>
+            <p class="do"><b>Do this today</b> Review user training protocols for social engineering and phishing resistance.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="ai-enables-mfa-bypass-via-phishing-and-voice-attacks">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=AI%20Enables%20MFA%20Bypass%20via%20Phishing%20and%20Voice%20Attacks%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23ai-enables-mfa-bypass-via-phishing-and-voice-attacks" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23ai-enables-mfa-bypass-via-phishing-and-voice-attacks" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.708,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.684}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        <figure class="pullquote">
+            <blockquote><p>It does reinforce why preparation matters, and these government steps are a move in the right direction.</p></blockquote>
+            <figcaption><a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095" target="_blank" rel="noopener">Bryson Byrd, Huntress cybersecurity advisor, via The Register</a></figcaption>
+        </figure>
+
+        
+        
+        <section class="sec" id="s-vulnerability" data-track-section="vulnerability" aria-labelledby="h-vulnerability">
+            <h2 class="label" id="h-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="vbulletin-unauthenticated-rce-via-insecure-deserialization-c" data-story="3183" data-severity="Critical" data-section="vulnerability" data-rank="1" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">vBulletin: Unauthenticated RCE via Insecure Deserialization (<span class="nw">CVE-2026-137330</span>)</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-poc">PoC public</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">vBulletin has a critical flaw allowing unauthenticated attackers to execute OS commands via insecure deserialization.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A flaw in vBulletin allows unauthenticated attackers to execute arbitrary PHP functions and operating system commands using a single HTTP request. The vulnerability stems from insecure PHP deserialization of untrusted data. The issue was patched in November 2026.</p>
+            <p><b>Why it matters.</b> Successful exploitation could allow attackers to access configuration files and database records, including private messages and password hashes, using web server account privileges.</p>
+            <p class="do"><b>Do this today</b> Apply security updates for vBulletin versions 6.2.4, 6.2.3, and 6.2.2 to Patch Level 1, or use a WAF to block POST requests to /ajax/render/contententry_editor with routestring=ajax/render/contententry_editor in both query string and request body.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>vBulletin versions before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1, and 6.2.4 Patch Level 1</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-137330</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/" target="_blank" rel="noopener">Read on BleepingComputer <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="vbulletin-unauthenticated-rce-via-insecure-deserialization-c">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=vBulletin%3a%20Unauthenticated%20RCE%20via%20Insecure%20Deserialization%20%28CVE-2026-137330%29%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23vbulletin-unauthenticated-rce-via-insecure-deserialization-c" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23vbulletin-unauthenticated-rce-via-insecure-deserialization-c" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://gbhackers.com/vbulletin2shell-exploit/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.651,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.776}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="hpe-patches-critical-flaws-in-central-on-premises-platform" data-story="3137" data-severity="High" data-section="vulnerability" data-rank="3" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">HPE Patches Critical Flaws in Central On-Premises Platform</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 10.0</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">HPE via SecurityWeek</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">HPE patched multiple critical vulnerabilities in COP, including hardcoded credentials allowing full appliance takeover.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>HPE released security updates addressing 21 vulnerabilities in the Central On-Premises (COP) management platform. Two flaws, <span class="nw">CVE-2026-137285</span> and <span class="nw">CVE-2026-137286</span>, involve hardcoded credentials. Exploitation could allow unauthenticated remote attackers to gain full administrative control or modify sensitive data.</p>
+            <p><b>Why it matters.</b> Unauthenticated remote access to the management platform could lead to full appliance takeover or data exfiltration. Restricting management interfaces is recommended mitigation.</p>
+            <p class="do"><b>Do this today</b> Update HPE Networking Central On-Premises (COP) to version 2.5.8.13 or later.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>HPE Networking Central On-Premises (COP)</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-137285, CVE-2026-137286, CVE-2026-137304, &#43;1 more</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Thu 3 Dec</span>HPE Patches Two Critical Flaws in Networking Central On-Premises</li><li><span class="t-date">Today</span>HPE Patches Critical Flaws in Central On-Premises Platform</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&amp;docLocale=en_US" target="_blank" rel="noopener">Read the original · HPE <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="hpe-patches-critical-flaws-in-central-on-premises-platform">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=HPE%20Patches%20Critical%20Flaws%20in%20Central%20On-Premises%20Platform%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23hpe-patches-critical-flaws-in-central-on-premises-platform" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23hpe-patches-critical-flaws-in-central-on-premises-platform" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/" target="_blank" rel="noopener" data-track="coverage">SecurityWeek</a>; also covered by <a href="https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://www.csoonline.com/article/4255949/hpe-patches-multiple-critical-severity-network-security-vulnerabilities.html" target="_blank" rel="noopener">CSO Online</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.388,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.9,&#34;total&#34;:0.705}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="teamcity-flaw-allows-unauthenticated-build-agent-hijacking-c" data-story="3176" data-severity="High" data-section="vulnerability" data-rank="4" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">TeamCity Flaw Allows Unauthenticated Build Agent Hijacking (<span class="nw">CVE-2026-136858</span>)</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 9.1</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Unauthenticated attackers can exploit a flaw in on-premises TeamCity to take over build agents.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>JetBrains disclosed a critical flaw in on-premises TeamCity, tracked as <span class="nw">CVE-2026-136858</span>. This vulnerability allows an unauthenticated attacker to bypass authentication and take control of authorized build agents. The flaw has a CVSS score of 9.1.</p>
+            <p><b>Why it matters.</b> Exploitation grants unauthorized control over build agents, potentially leading to system compromise.</p>
+            <p class="do"><b>Do this today</b> Apply vendor patches for TeamCity to remediate <span class="nw">CVE-2026-136858</span>.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>On-premises TeamCity</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-136858</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="teamcity-flaw-allows-unauthenticated-build-agent-hijacking-c">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=TeamCity%20Flaw%20Allows%20Unauthenticated%20Build%20Agent%20Hijacking%20%28CVE-2026-136858%29%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23teamcity-flaw-allows-unauthenticated-build-agent-hijacking-c" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23teamcity-flaw-allows-unauthenticated-build-agent-hijacking-c" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.602,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.698}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="django-patches-django4shell-rce-flaw-cve-2026-124827" data-story="3129" data-severity="High" data-section="vulnerability" data-rank="7" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Django Patches Django4Shell RCE Flaw (<span class="nw">CVE-2026-124827</span>)</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-poc">PoC public</span><span class="sep">·</span><span class="b b-">CVSS 8.8</span><span class="sep">·</span><span class="b b-">4 outlets</span><span class="sep">·</span><span class="src">Django Project via SecurityWeek</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Patch Django immediately due to a public PoC exploit for a high-severity RCE flaw in RasterField.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Django released versions 6.1.4, 6.0.11, and 5.2.20 to address seven vulnerabilities, including <span class="nw">CVE-2026-124827</span>. This flaw affects the GeoDjango RasterField component, allowing file writes under certain conditions.</p>
+            <p><b>Why it matters.</b> Exploitation could allow an attacker to write arbitrary files to the server, potentially leading to remote code execution. Exploitation may require access to a staff or administrator account.</p>
+            <p class="do"><b>Do this today</b> Upgrade Django to version 6.1.4, 6.0.11, or 5.2.20.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Django applications using RasterField with PostGIS</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-124827</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Thu 3 Dec</span>Django RCE Vulnerability (Django4shell) Affects Multiple Versions</li><li><span class="t-date">Today</span>Django Patches Django4Shell RCE Flaw (<span class="nw">CVE-2026-124827</span>)</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.djangoproject.com/weblog/2026/dec/02/security-releases/" target="_blank" rel="noopener">Read the original · Django Project <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="django-patches-django4shell-rce-flaw-cve-2026-124827">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Django%20Patches%20Django4Shell%20RCE%20Flaw%20%28CVE-2026-124827%29%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23django-patches-django4shell-rce-flaw-cve-2026-124827" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23django-patches-django4shell-rce-flaw-cve-2026-124827" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/" target="_blank" rel="noopener" data-track="coverage">SecurityWeek</a>; also covered by <a href="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://www.csoonline.com/article/4256252/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw.html" target="_blank" rel="noopener">CSO Online</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.898,&#34;evidence&#34;:0.5,&#34;freshness&#34;:0.373,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.9,&#34;total&#34;:0.672}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        <section class="sec" id="watch" data-track-section="watch" aria-labelledby="h-watch">
+            <h2 class="label" id="h-watch">Worth watching</h2>
+            <ul class="videos">
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=TRp1TyHHvoI" target="_blank" rel="noopener" data-video="TRp1TyHHvoI" aria-label="Play: Did AI Just Crack Encryption?">
+                        <img src="https://i.ytimg.com/vi/TRp1TyHHvoI/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Exploitation</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=TRp1TyHHvoI" target="_blank" rel="noopener" data-track="video">Did AI Just Crack Encryption?</a>
+                        <span class="video-meta">Low Level · 3 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=tWIv2mgeLxw" target="_blank" rel="noopener" data-video="tWIv2mgeLxw" aria-label="Play: Hey, it&#39;s been a while.">
+                        <img src="https://i.ytimg.com/vi/tWIv2mgeLxw/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Malware analysis</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=tWIv2mgeLxw" target="_blank" rel="noopener" data-track="video">Hey, it&#39;s been a while.</a>
+                        <span class="video-meta">John Hammond · 2 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=3YsX4aAhmQU" target="_blank" rel="noopener" data-video="3YsX4aAhmQU" aria-label="Play: I Tried to Find a Missing Person Using Only His Vacation Photos">
+                        <img src="https://i.ytimg.com/vi/3YsX4aAhmQU/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Walkthrough</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=3YsX4aAhmQU" target="_blank" rel="noopener" data-track="video">I Tried to Find a Missing Person Using Only His Vacation Photos</a>
+                        <span class="video-meta">NahamSec · 24 Nov</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=N_Z8JjsX49k" target="_blank" rel="noopener" data-video="N_Z8JjsX49k" aria-label="Play: BHIS [In Focus] | Crypto Dumpster Fire. What Do We Do Now?">
+                        <img src="https://i.ytimg.com/vi/N_Z8JjsX49k/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Tool demo</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=N_Z8JjsX49k" target="_blank" rel="noopener" data-track="video">BHIS [In Focus] | Crypto Dumpster Fire. What Do We Do Now?</a>
+                        <span class="video-meta">Black Hills Information Security · 3 Dec</span>
+                    </div>
+                </li>
+            
+            </ul>
+        </section>
+
+        
+        <section class="sec" id="s-malware_ransomware" data-track-section="malware_ransomware" aria-labelledby="h-malware_ransomware">
+            <h2 class="label" id="h-malware_ransomware">Malware &amp; Ransomware <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="softwareok-utilities-compromised-python-rat-and-native-backd" data-story="3167" data-severity="High" data-section="malware_ransomware" data-rank="10" data-source="Microsoft Security">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">SoftwareOK Utilities Compromised: Python RAT and Native Backdoor Deployed</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">Microsoft Security</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers compromised SoftwareOK installers for Q-Dir and DesktopOK to deploy a Python RAT and native backdoor.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers compromised the distribution channels for Q-Dir and DesktopOK, deploying trojanized installers. These packages launched the legitimate utilities while installing a Python-based RAT called DeviceSync and, on some systems, a separate native backdoor.</p>
+            <p><b>Why it matters.</b> The malware achieved persistence via Windows startup mechanisms, allowing remote command execution and system reconnaissance.</p>
+            <p class="do"><b>Do this today</b> Review endpoint logs for suspicious execution chains involving Q-Dir or DesktopOK installers.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Q-Dir, DesktopOK</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/" target="_blank" rel="noopener">Read on Microsoft Security <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="softwareok-utilities-compromised-python-rat-and-native-backd">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=SoftwareOK%20Utilities%20Compromised%3a%20Python%20RAT%20and%20Native%20Backdoor%20Deployed%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23softwareok-utilities-compromised-python-rat-and-native-backd" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23softwareok-utilities-compromised-python-rat-and-native-backd" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://www.csoonline.com/article/4256263/attackers-hijack-softwareok-downloads-to-spread-a-python-rat-and-a-native-backdoor.html" target="_blank" rel="noopener">CSO Online</a>, <a href="https://gbhackers.com/softwareok-supply-chain/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0,&#34;freshness&#34;:0.536,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.58}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="github-repositories-exposed-two-years-of-espionage-orders" data-story="3214" data-severity="High" data-section="malware_ransomware" data-rank="12" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">GitHub Repositories Exposed Two Years of Espionage Orders</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Apiiro via SecurityWeek</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A threat actor used public GitHub repositories to manage and execute espionage commands against organizations in 23 countries.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A threat actor used public GitHub repositories to manage implants and execute commands as part of a two-year espionage campaign. The group utilized backdoors named GraphDoor and GitDoor, abusing services including Microsoft SharePoint, GitHub, and Ably for C2 traffic.</p>
+            <p><b>Why it matters.</b> The exposed commit histories provide a detailed record of the threat actor&#39;s operational targets, including specific organizations and geopolitical interests across multiple continents.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://apiiro.com/blog/gitdoor" target="_blank" rel="noopener">Read the original · Apiiro <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="github-repositories-exposed-two-years-of-espionage-orders">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=GitHub%20Repositories%20Exposed%20Two%20Years%20of%20Espionage%20Orders%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23github-repositories-exposed-two-years-of-espionage-orders" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23github-repositories-exposed-two-years-of-espionage-orders" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/" target="_blank" rel="noopener" data-track="coverage">SecurityWeek</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.78,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.551}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="pypi-packages-use-devgating-to-deliver-hidden-malware-payloa" data-story="3224" data-severity="High" data-section="malware_ransomware" data-rank="13" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">PyPI Packages Use DevGating to Deliver Hidden Malware Payloads</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">An active campaign uses malicious PyPI packages employing DevGating to unlock hidden malware payloads.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>An active campaign targets the Python Package Index using a technique called DevGating. This method utilizes the victim&#39;s Python dependencies as a key to unlock hidden malware payloads. The campaign has been observed across eight packages over four waves.</p>
+            <p><b>Why it matters.</b> Developers integrating dependencies from PyPI are at risk of executing hidden malware payloads through dependency checks.</p>
+            <p class="do"><b>Do this today</b> Review all dependencies pulled from PyPI for signs of DevGating techniques.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="pypi-packages-use-devgating-to-deliver-hidden-malware-payloa">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=PyPI%20Packages%20Use%20DevGating%20to%20Deliver%20Hidden%20Malware%20Payloads%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23pypi-packages-use-devgating-to-deliver-hidden-malware-payloa" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23pypi-packages-use-devgating-to-deliver-hidden-malware-payloa" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.81,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.544}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="clickfix-campaign-uses-fake-captcha-checks-for-malware-deliv" data-story="3191" data-severity="High" data-section="malware_ransomware" data-rank="14" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">ClickFix Campaign Uses Fake CAPTCHA Checks for Malware Delivery</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Point Wild Threat Intelligence via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Compromised sites use fake CAPTCHA widgets to trick users into running in-memory malware payloads.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A ClickFix campaign compromises legitimate websites to target Windows and macOS users. The attack uses fake CAPTCHA widgets to trick users into executing commands via PowerShell or Terminal. The malware payloads are delivered in memory, bypassing standard network inspection.</p>
+            <p><b>Why it matters.</b> The malware is an infostealer capable of harvesting credentials, session data, and wallet information. Persistence is established on macOS via a LaunchAgent, and the C2 domain can be redirected via blockchain transactions.</p>
+            <p class="do"><b>Do this today</b> Restrict the Windows Run dialog and PowerShell for standard users, and monitor for LaunchAgents with fake Apple names.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.pointwild.com/threat-intelligence/on-chain-and-out-of-reach-clickfix-campaign-delivers-windows-and-macos-malware-from-the-blockchain/" target="_blank" rel="noopener">Read the original · Point Wild Threat Intelligence <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="clickfix-campaign-uses-fake-captcha-checks-for-malware-deliv">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=ClickFix%20Campaign%20Uses%20Fake%20CAPTCHA%20Checks%20for%20Malware%20Delivery%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23clickfix-campaign-uses-fake-captcha-checks-for-malware-deliv" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23clickfix-campaign-uses-fake-captcha-checks-for-malware-deliv" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/fake-captcha-checks/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.697,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.518}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-threat_actor" data-track-section="threat_actor" aria-labelledby="h-threat_actor">
+            <h2 class="label" id="h-threat_actor">Threat Actors &amp; Campaigns <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="chinese-speaking-cluster-uses-eagerbee-shadowrelay-and-phant" data-story="3189" data-severity="High" data-section="threat_actor" data-rank="15" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Chinese-Speaking Cluster Uses EAGERBEE, ShadowRelay, and PhantomNet Backdoors</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Securelist via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A Chinese-speaking threat cluster maintains long-term access in Russian and Belarusian networks using chained backdoors.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The threat cluster uses modular backdoors including EAGERBEE, ShadowRelay, and rebuilt PhantomNet to maintain persistent access. Techniques observed include WMI lateral movement, certificate harvesting, and using renamed admin tools for exfiltration.</p>
+            <p><b>Why it matters.</b> Attackers are capable of deep system compromise, credential theft via WDigest manipulation, and establishing multiple persistence mechanisms within target networks.</p>
+            <p class="do"><b>Do this today</b> Hunt for files zomnet.dll, imsman.dll, CryptoAxw.exe, SblUpdate64.exe, and vmtools.exe; audit svchost-hosted service DLLs; monitor ViPNet exclusion-list changes; block outbound SSH from internal hosts; disable WDigest.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/" target="_blank" rel="noopener">Read the original · Securelist <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="chinese-speaking-cluster-uses-eagerbee-shadowrelay-and-phant">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Chinese-Speaking%20Cluster%20Uses%20EAGERBEE%2c%20ShadowRelay%2c%20and%20PhantomNet%20Backdoors%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23chinese-speaking-cluster-uses-eagerbee-shadowrelay-and-phant" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23chinese-speaking-cluster-uses-eagerbee-shadowrelay-and-phant" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/government-networks-under-attacks/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.674,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.515}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-breach_incident" data-track-section="breach_incident" aria-labelledby="h-breach_incident">
+            <h2 class="label" id="h-breach_incident">Breaches &amp; Incidents <span class="n">3</span></h2>
+            <ul class="stories">
+<li class="story" id="device-code-phishing-campaign-plants-rogue-devices-in-entra" data-story="3208" data-severity="High" data-section="breach_incident" data-rank="8" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Device Code Phishing Campaign Plants Rogue Devices in Entra Tenants</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Huntress via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers are using device code phishing to register rogue Windows devices in multiple Entra ID tenants.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Threat actors executed a device code phishing campaign, registering over 400 rogue Windows devices across 305 organizations in Microsoft Entra ID. This process allowed attackers to obtain Primary Refresh Tokens, enabling persistent access to organizational resources.</p>
+            <p><b>Why it matters.</b> Successful registration of rogue devices allows attackers to maintain access to resources like OneDrive, SharePoint, and Exchange even after user password resets.</p>
+            <p class="do"><b>Do this today</b> Delete rogue devices from Entra ID, revoke user sessions, and reset credentials.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Microsoft Entra ID environments</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.huntress.com/blog/device-code-phishing-m365-registrations" target="_blank" rel="noopener">Read the original · Huntress <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="device-code-phishing-campaign-plants-rogue-devices-in-entra">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Device%20Code%20Phishing%20Campaign%20Plants%20Rogue%20Devices%20in%20Entra%20Tenants%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23device-code-phishing-campaign-plants-rogue-devices-in-entra" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23device-code-phishing-campaign-plants-rogue-devices-in-entra" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.huntress.com/blog/device-code-phishing-m365-registrations" target="_blank" rel="noopener">Huntress</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0,&#34;freshness&#34;:0.737,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.586}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="foxconn-confirms-security-breach-following-whitearmor-ransom" data-story="3151" data-severity="High" data-section="breach_incident" data-rank="9" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Foxconn Confirms Security Breach Following WhiteArmor Ransomware Demand</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Foxconn confirmed a security breach after WhiteArmor claimed theft of 55 GB of data and demanded a $15 million ransom.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>WhiteArmor claimed to steal 55 GB of data from Foxconn, including recruitment and employee records, and demanded a $15 million ransom. Foxconn confirmed its servers were compromised but stated its cybersecurity team secured the systems and patched vulnerabilities.</p>
+            <p><b>Why it matters.</b> The incident involves the potential exfiltration of sensitive employee and supplier data, requiring monitoring for data misuse.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Foxconn</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/" target="_blank" rel="noopener">Read on BleepingComputer <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="foxconn-confirms-security-breach-following-whitearmor-ransom">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Foxconn%20Confirms%20Security%20Breach%20Following%20WhiteArmor%20Ransomware%20Demand%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23foxconn-confirms-security-breach-following-whitearmor-ransom" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23foxconn-confirms-security-breach-following-whitearmor-ransom" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/" target="_blank" rel="noopener">SecurityWeek</a>, <a href="https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238" target="_blank" rel="noopener">The Register</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0,&#34;freshness&#34;:0.44,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.58}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="bred-banque-populaire-suspends-services-after-data-exposure" data-story="3215" data-severity="High" data-section="breach_incident" data-rank="11" data-source="The Record">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">BRED Banque Populaire Suspends Services After Data Exposure</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Leparisien via The Record</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">BRED temporarily suspended online services after a cyberattack exposed customer personal and banking information.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>BRED Banque Populaire suspended online banking and restricted transactions after a cyberattack exposed customer personal identification and international bank account numbers. The bank reported no evidence of financial losses or fraudulent transactions linked to the breach.</p>
+            <p><b>Why it matters.</b> Defenders should monitor for lateral movement or data exfiltration techniques following service disruptions at financial institutions. Card payments, including contactless, remained unaffected by the restrictions on bank transfers.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>BRED Banque Populaire</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.leparisien.fr/high-tech/la-bred-banque-populaire-ciblee-par-une-cyberattaque-et-une-fuite-de-donnees-les-acces-au-site-et-a-lapplication-suspendus-02-12-2026-HF64UDRAWNDR7EGX25ERHQFHM4.php" target="_blank" rel="noopener">Read the original · Leparisien <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="bred-banque-populaire-suspends-services-after-data-exposure">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=BRED%20Banque%20Populaire%20Suspends%20Services%20After%20Data%20Exposure%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23bred-banque-populaire-suspends-services-after-data-exposure" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23bred-banque-populaire-suspends-services-after-data-exposure" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://therecord.media/france-cyberattack-bred-breach" target="_blank" rel="noopener" data-track="coverage">The Record</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.784,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.556}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-policy_law" data-track-section="policy_law" aria-labelledby="h-policy_law">
+            <h2 class="label" id="h-policy_law">Policy, Law &amp; Arrests <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="nsa-urges-immediate-post-quantum-cryptography-transition" data-story="3162" data-severity="Info" data-section="policy_law" data-rank="6" data-source="The Register">
+    <details>
+        <summary>
+            <i class="dot sev-Info" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">NSA Urges Immediate Post-Quantum Cryptography Transition</span>
+                <span class="meta"><span class="sev-text sev-Info">Info</span><span class="sep">·</span><span class="b b-">5 outlets</span><span class="sep">·</span><span class="src">Schneier on Security via The Register</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">The NSA advises accelerating the shift to post-quantum cryptography due to AI-assisted cryptanalysis advances.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The NSA issued an advisory urging owners and operators of National Security Systems to accelerate the transition to post-quantum cryptography. This urgency stems from discoveries made by frontier AI companies impacting current cryptographic systems. The advisory cites both quantum computing concerns and advances in AI-assisted cryptanalysis as drivers for this action.</p>
+            <p><b>Why it matters.</b> Failure to upgrade cryptographic dependencies exposes sensitive information secured by current systems to future decryption capabilities. The advisory mandates prioritizing the implementation of Commercial National Security Algorithm Suite 2.0.</p>
+            <p class="do"><b>Do this today</b> Identify quantum-vulnerable cryptographic dependencies and establish modernization plans.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>National Security Systems (NSS)</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener">Read the original · Schneier on Security <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="nsa-urges-immediate-post-quantum-cryptography-transition">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=NSA%20Urges%20Immediate%20Post-Quantum%20Cryptography%20Transition%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23nsa-urges-immediate-post-quantum-cryptography-transition" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f04%2f%23nsa-urges-immediate-post-quantum-cryptography-transition" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095" target="_blank" rel="noopener" data-track="coverage">The Register</a>; also covered by <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener">Schneier on Security</a>, <a href="https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html" target="_blank" rel="noopener">The Hacker News</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:0,&#34;freshness&#34;:0.472,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.682}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        
+
+
+        
+        <section class="sec" id="cves" data-track-section="cves" aria-labelledby="h-cves">
+            <h2 class="label" id="h-cves">CVE spotlight</h2>
+            <table class="cve-table">
+                <thead><tr><th scope="col">CVE</th><th scope="col">Affects</th><th scope="col" class="num">CVSS</th><th scope="col" class="num">EPSS</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-124827" target="_blank" rel="noopener" data-track="cve">CVE-2026-124827</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.
+`django.contrib.gis.db.models.RasterField` all…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-high">8.8</span></td>
+                    <td data-label="EPSS" class="num">3%</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-137286" target="_blank" rel="noopener" data-track="cve">CVE-2026-137286</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">A vulnerability exists due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP). Successful exploitation could a…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">10.0</span></td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-137285" target="_blank" rel="noopener" data-track="cve">CVE-2026-137285</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to …</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">10.0</span></td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-137304" target="_blank" rel="noopener" data-track="cve">CVE-2026-137304</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">A cross-site request forgery (CSRF) vulnerability exists in the web-based management interface of HPE Networking Central On-Premises (COP). …</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-high">7.1</span></td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-95799" target="_blank" rel="noopener" data-track="cve">CVE-2026-95799</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">A limited path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-med">6.1</span></td>
+                    <td data-label="EPSS" class="num">0%</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-137330" target="_blank" rel="noopener" data-track="cve">CVE-2026-137330</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode at…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.8</span></td>
+                    <td data-label="EPSS" class="num">—</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </section>
+        
+
+        
+        <section class="sec quiz-sec" id="quiz" data-track-section="quiz" aria-labelledby="h-quiz">
+            <h2 class="label" id="h-quiz">Quiz</h2>
+            
+            <div class="reveal" data-quiz-date="2026-12-03" data-answer="0">
+                <p class="small-label">Yesterday's answer</p>
+                <p class="q">According to the CISA announcement, which software product is affected by <span class="nw">CVE-2026-61500</span>?</p>
+                <p class="answer"><span class="check" aria-hidden="true">✓</span> Rejetto HFS</p>
+                <p class="explain">The story explicitly states that <span class="nw">CVE-2026-61500</span> affects Rejetto HFS.</p>
+                <div class="result-row" id="quiz-result-row" hidden>
+                    <p class="result" id="quiz-result"></p>
+                    <button class="text-btn copy-result" id="copy-result" type="button">Copy result</button>
+                </div>
+            </div>
+            
+            
+            <div class="quiz" data-quiz-date="2026-12-04">
+                <p class="small-label">Today's question</p>
+                <p class="q" id="quiz-q">According to the report, what information could successful exploitation of the vBulletin vulnerability allow attackers to access?</p>
+                <ol class="options" aria-labelledby="quiz-q">
+                    <li><button class="option" type="button" data-index="0"><span class="opt-key">A</span><span>Only private messages and password hashes can be accessed by attackers.</span></button></li><li><button class="option" type="button" data-index="1"><span class="opt-key">B</span><span>Configuration files and database records, including private messages and password hashes, can be accessed.</span></button></li><li><button class="option" type="button" data-index="2"><span class="opt-key">C</span><span>Attackers can only execute arbitrary PHP functions without accessing data.</span></button></li><li><button class="option" type="button" data-index="3"><span class="opt-key">D</span><span>The vulnerability only allows access to the database records but not configuration files.</span></button></li>
+                </ol>
+                <p class="locked" id="quiz-locked" hidden>Locked in. The answer is in tomorrow's brief.</p>
+                <p class="score" id="quiz-score" hidden></p>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="sec" id="week" data-track-section="week" aria-labelledby="h-week">
+            <h2 class="label" id="h-week">The week in review</h2>
+            <ul class="week">
+            <li><a href="../../../2026/11/30/"><span class="w-day">Monday</span><span class="w-head">New Balance Japan Data Breach Exposes Customer Records</span></a></li><li><a href="../../../2026/12/01/"><span class="w-day">Tuesday</span><span class="w-head">WP Rocket Plugin Vulnerability Allows Unauthenticated RCE via <span class="nw">CVE-2026-125812</span></span></a></li><li><a href="../../../2026/12/02/"><span class="w-day">Wednesday</span><span class="w-head">React2Keys Campaign Exploits React2Shell Flaw for Credential Theft</span></a></li><li><a href="../../../2026/12/03/"><span class="w-day">Thursday</span><span class="w-head">CISA Adds Rejetto HFS and TYPO3 to KEV Catalog Due to Exploitation</span></a></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="tomorrow" data-track-section="tomorrow" aria-labelledby="h-tomorrow">
+            <h2 class="label" id="h-tomorrow">On the radar tomorrow</h2>
+            <ul class="radar">
+            <li class="radar-patch_tuesday"><span class="when">Patch Tuesday in 4 days</span><span class="what">Tuesday 8 December</span></li><li class="radar-ctf"><span class="when">CTF starts Fri 10:00 UTC</span><span class="what"><a href="https://ctftime.org/event/3518" target="_blank" rel="noopener" data-track="radar">TUCTF 2026</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/" target="_blank" rel="noopener" data-track="radar">Docker Sandboxes bug could leak AI API keys via malicious updates</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/" target="_blank" rel="noopener" data-track="radar">Autonomous AI attack targeted Perplexity to steal cloud credentials</a></span></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="also" data-track-section="also" aria-labelledby="h-also">
+            <h2 class="label" id="h-also">Also worth your time</h2>
+            <div class="tabs" role="tablist" aria-label="Also worth your time">
+                <button class="tab" type="button" role="tab" id="tab-exploits" aria-controls="panel-exploits" aria-selected="true" tabindex="0">Exploits</button><button class="tab" type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">Tools</button><button class="tab" type="button" role="tab" id="tab-podcasts" aria-controls="panel-podcasts" aria-selected="false" tabindex="-1">Podcasts</button>
+            </div>
+            
+            <div class="panel active" id="panel-exploits" role="tabpanel" aria-labelledby="tab-exploits">
+                <h3 class="panel-title">Exploits</h3>
+                <ul class="side-list">
+                <li><a href="https://www.exploit-db.com/exploits/52705" target="_blank" rel="noopener" data-track="exploits">Ruflo MCP Bridge 3.16.2 - Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52704" target="_blank" rel="noopener" data-track="exploits">PHP &amp;gt; 5.4 - &#39;PHP2Shell&#39; Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52703" target="_blank" rel="noopener" data-track="exploits">pizzafy-1.0 - SQL Injection (SQLi)</a><span class="side-meta">WebApps</span></li><li><a href="https://www.exploit-db.com/exploits/52701" target="_blank" rel="noopener" data-track="exploits">South River Technologies Titan MFT Server 26.0.0 - Code Execution</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52700" target="_blank" rel="noopener" data-track="exploits">Synametrics Syncrify 6.2 - Command Execution</a><span class="side-meta">Remote</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools">
+                <h3 class="panel-title">Tools</h3>
+                <ul class="side-list">
+                <li><a href="https://github.com/dirkjanm/ROADtools" target="_blank" rel="noopener" data-track="tools">dirkjanm/ROADtools</a><span class="side-meta">In today&#39;s news · via BleepingComputer · Active Directory · Python</span><span class="side-desc">A framework providing tools to interact with Azure AD, including exploration and token exchange capabilities.</span></li><li><a href="https://github.com/zeek/zeek/releases/tag/v9.0.2" target="_blank" rel="noopener" data-track="tools">zeek/zeek v9.0.2</a><span class="side-meta">New release v9.0.2 · Detection &amp; response</span><span class="side-desc">Zeek now logs answer and TTL information for CAA, HINFO, SVCB, and HTTPS resource records in dns.log.</span></li><li><a href="https://github.com/osquery/osquery/releases/tag/5.25.0" target="_blank" rel="noopener" data-track="tools">osquery/osquery 5.25.0</a><span class="side-meta">New release 5.25.0 · Detection &amp; response</span><span class="side-desc">Added sshd_config and cpu_features tables; introduced --buffered_log_max_batch_bytes and --buffered_log_max_age.</span></li><li><a href="https://github.com/mroyyan/josjis" target="_blank" rel="noopener" data-track="tools">mroyyan/josjis</a><span class="side-meta">New · 37 stars in 3 days · Recon · Go</span><span class="side-desc">Provides a self-hosted, private server panel for managing websites, databases, and containers on a minimal footprint.</span></li><li><a href="https://github.com/wasabihu/sessfork" target="_blank" rel="noopener" data-track="tools">wasabihu/sessfork</a><span class="side-meta">New · 38 stars in 15 days · Web &amp; AppSec · Python</span><span class="side-desc">This tool decouples browser authentication state from the user interface viewport for AI agent use.</span></li><li><a href="https://github.com/OpenCRQ-Platform/opencrq" target="_blank" rel="noopener" data-track="tools">OpenCRQ-Platform/opencrq</a><span class="side-meta">New · 38 stars in 24 days · Web &amp; AppSec · TypeScript</span><span class="side-desc">Quantifies cyber risk by mapping threats, controls, and assets to expected financial loss.</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-podcasts" role="tabpanel" aria-labelledby="tab-podcasts">
+                <h3 class="panel-title">Podcasts</h3>
+                <ul class="side-list">
+                <li><a href="https://darknetdiaries.com/episode/183/" target="_blank" rel="noopener" data-track="podcasts">183: S1REN</a><span class="side-meta">Darknet Diaries · 01:04:46</span></li><li><a href="https://risky.biz/RB862/" target="_blank" rel="noopener" data-track="podcasts">Risky Business #862 -- I love the smell of ARTEX in the morning</a><span class="side-meta">Risky Business · 1:06:29</span></li><li><a href="https://twit.tv/shows/security-now/episodes/1107" target="_blank" rel="noopener" data-track="podcasts">SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group&amp;#039;s Assessment</a><span class="side-meta">Security Now · 2:53:41</span></li><li><a href="https://isc.sans.edu/podcastdetail/10202" target="_blank" rel="noopener" data-track="podcasts">AI Agent SSH Bruteforcing; NSA Post-Quantum Advice; HPE COP Backdoor; USB2Shell (Dec 3rd 2026)</a><span class="side-meta">SANS Internet Storm Center · 7:19</span></li>
+                </ul>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="finally" id="finally" data-track-section="finally" aria-labelledby="h-finally">
+            <h2 class="label" id="h-finally">And finally</h2>
+            <div class="finally-body">
+                <p class="finally-head"><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener" data-track="finally">Anthropic cryptography disclosure draws backlash after RSA panic</a></p>
+                <p class="finally-blurb">Anthropic&#39;s recent research on post-quantum cryptography has generated discussion regarding disclosure practices. Independent groups are advising on managing such announcements.</p>
+                <p class="finally-src">Source: <a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Cryptography Incident Review Group (CIRG)</a> · via <a href="https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/" target="_blank" rel="noopener">BleepingComputer</a></p>
+            </div>
+        </section>
+        
+
+        <section class="done" id="done" aria-label="End of today's brief">
+            <p class="done-kicker">End of No. 283</p>
+            <p class="done-title" id="done-title">That's today's brief.</p>
+            <p class="done-sum" id="done-sum" hidden></p>
+            <p class="done-next"><b>On the radar</b><span>Patch Tuesday in 4 days: Tuesday 8 December</span></p>
+            <p class="done-sub" id="countdown" data-next="2026-12-05T01:00:00Z">The next brief lands at 06:30 IST.</p>
+            
+            <nav class="edition-nav" aria-label="Other briefs">
+                <a href="../../../2026/12/03/" rel="prev">← Thu 3 Dec</a>
+                <a href="../../../archive/">All briefs</a>
+                <span></span>
+            </nav>
+        </section>
+    </article>
+</div>
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="wordmark small" href="../../../">PwnSpectrum</a>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="../../../">Today</a>
+            <a href="../../../archive/">Archive</a>
+            <a href="https://forms.gle/RcsGHJHpb761EZA38" target="_blank" rel="noopener">Send a tip</a>
+            <a href="https://x.com/IamLucif3r_" target="_blank" rel="noopener">X</a>
+            <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/iamlucif3r" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <p>Curated by <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">Anmol Singh Yadav</a>. Stories come from public sources and are summarised by a local model; always check the original before acting.</p>
+    </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<dialog class="keys" id="keys">
+    <form method="dialog">
+        <h2>Keyboard shortcuts</h2>
+        <dl>
+            <dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next / previous story</dd>
+            <dt><kbd>o</kbd> or <kbd>Enter</kbd></dt><dd>Open / close story</dd>
+            <dt><kbd>v</kbd></dt><dd>Read the source in a new tab</dd>
+            <dt><kbd>e</kbd></dt><dd>Expand / collapse all</dd>
+            <dt><kbd>/</kbd></dt><dd>Search</dd>
+            <dt><kbd>d</kbd></dt><dd>Light / dark theme</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Close</dd>
+        </dl>
+        <button class="text-btn" value="close">Close</button>
+    </form>
+</dialog>
+<script src="../../../assets/site.js?v=931cd2608a" defer></script>
+</body>
+</html>
