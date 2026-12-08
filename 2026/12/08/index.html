@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw · PwnSpectrum 8 Dec</title>
+    <meta name="description" content="Daily cybersecurity brief for 8 Dec 2026: Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw; Apache Discloses Critical Submarine Vulnerability (CVE-2026-129817); LG Energy Solution Suspends Global Production Following Cyberattack.">
+    <link rel="canonical" href="https://feed.anmolsinghyadav.com/2026/12/08/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1014" media="(prefers-color-scheme: dark)">
+    <meta property="og:site_name" content="PwnSpectrum">
+    <meta property="og:title" content="Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw · PwnSpectrum 8 Dec">
+    <meta property="og:description" content="Daily cybersecurity brief for 8 Dec 2026: Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw; Apache Discloses Critical Submarine Vulnerability (CVE-2026-129817); LG Energy Solution Suspends Global Production Following Cyberattack.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://feed.anmolsinghyadav.com/2026/12/08/">
+    <meta property="og:image" content="https://feed.anmolsinghyadav.com/2026/12/08/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IamLucif3r_">
+    <meta name="twitter:title" content="Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw · PwnSpectrum 8 Dec">
+    <meta name="twitter:description" content="Daily cybersecurity brief for 8 Dec 2026: Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw; Apache Discloses Critical Submarine Vulnerability (CVE-2026-129817); LG Energy Solution Suspends Global Production Following Cyberattack.">
+    <meta name="twitter:image" content="https://feed.anmolsinghyadav.com/2026/12/08/og.png">
+    <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400..500&display=swap">
+    <link rel="stylesheet" href="../../../assets/site.css?v=931cd2608a">
+    <script>
+        (function () {
+            var d = document.documentElement; d.classList.add('js');
+            try { var t = localStorage.getItem('pwn_theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+        })();
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","author":{"@type":"Person","name":"Anmol Singh Yadav","url":"https://www.linkedin.com/in/anmolsinghyadav/"},"dateModified":"2026-12-08T03:08:46Z","datePublished":"2026-12-08","description":"Defenders should prioritize mitigation for the Exchange Server XSS flaw. Additionally, address the critical authentication bypass vulnerability in Submarine. Monitor activity related to LG Energy Solution's operational status.","hasPart":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw","position":1,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#microsoft-issues-mitigation-for-exploited-exchange-server-xs"},{"@type":"ListItem","name":"CISA Adds Multiple Vulnerabilities to Known Exploited Catalog","position":2,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#cisa-adds-multiple-vulnerabilities-to-known-exploited-catalo"},{"@type":"ListItem","name":"NHN Cloud Breached via Exploited NVIDIA GPU Driver Vulnerabilities","position":3,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#nhn-cloud-breached-via-exploited-nvidia-gpu-driver-vulnerabi"},{"@type":"ListItem","name":"Mixpanel discloses security incident from third-party software vulnerability","position":4,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#mixpanel-discloses-security-incident-from-third-party-softwa"},{"@type":"ListItem","name":"Apache Discloses Critical Submarine Vulnerability (CVE-2026-129817)","position":5,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#apache-discloses-critical-submarine-vulnerability-cve-2026-1"},{"@type":"ListItem","name":"InfiniFlow RAGFlow: Template Injection Leads to RCE (CVE-2026-28797)","position":6,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#infiniflow-ragflow-template-injection-leads-to-rce-cve-2026"},{"@type":"ListItem","name":"Active Directory Vulnerability Allows Kerberos Ticket Hijacking (CVE-2026-118148)","position":7,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#active-directory-vulnerability-allows-kerberos-ticket-hijack"},{"@type":"ListItem","name":"Nvidia Driver Vulnerability Breaches South Korea's National AI Datacenter","position":8,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#nvidia-driver-vulnerability-breaches-south-korea-s-national"},{"@type":"ListItem","name":"SnowSoul Ransomware Destroys Originals and Hinders Data Recovery","position":9,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#snowsoul-ransomware-destroys-originals-and-hinders-data-reco"},{"@type":"ListItem","name":"AI Agents Used to Compromise Apereo CAS Instances for Credential Theft","position":10,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#ai-agents-used-to-compromise-apereo-cas-instances-for-creden"},{"@type":"ListItem","name":"FBI, Thai Police Target Scam Centers in Bangkok","position":11,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#fbi-thai-police-target-scam-centers-in-bangkok"},{"@type":"ListItem","name":"LG Energy Solution Suspends Global Production Following Cyberattack","position":12,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#lg-energy-solution-suspends-global-production-following-cybe"},{"@type":"ListItem","name":"UNHCR Data Breach Exposed Personal Health Information of 660,000","position":13,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#unhcr-data-breach-exposed-personal-health-information-of-660"},{"@type":"ListItem","name":"Threat Actor Compromises Apereo CAS Servers Using LLM-Assisted Workflow","position":14,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#threat-actor-compromises-apereo-cas-servers-using-llm-assist"},{"@type":"ListItem","name":"NRG Subsidiary Direct Energy Data Theft Claimed by LockBit","position":15,"url":"https://feed.anmolsinghyadav.com/2026/12/08/#nrg-subsidiary-direct-energy-data-theft-claimed-by-lockbit"}]},"headline":"PwnSpectrum daily cybersecurity brief — 8 December 2026","image":"https://feed.anmolsinghyadav.com/2026/12/08/og.png","publisher":{"@type":"Organization","name":"PwnSpectrum","url":"https://feed.anmolsinghyadav.com"},"url":"https://feed.anmolsinghyadav.com/2026/12/08/"}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N9ZF36FC9M"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N9ZF36FC9M');</script>
+</head>
+<body data-edition="2026-12-08">
+<a class="skip" href="#main">Skip to the brief</a>
+<header class="bar">
+    <div class="bar-inner">
+        <a class="wordmark" href="../../../" aria-label="PwnSpectrum home">PwnSpectrum</a>
+        <p class="bar-meta" aria-live="polite"><span class="bar-date">Tue 8 Dec</span><span class="bar-read" id="bar-read" hidden></span></p>
+        <div class="bar-actions">
+            <button class="icon-btn" id="search-btn" type="button" aria-label="Search stories" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            </button>
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme" aria-keyshortcuts="d">
+                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+            </button>
+            <button class="icon-btn only-fine" id="keys-btn" type="button" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+            </button>
+        </div>
+    </div>
+    <div class="scroll-line" aria-hidden="true"><span id="scroll-line"></span></div>
+    <div class="search" id="search" hidden>
+        <div class="search-inner">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="search-input" type="search" placeholder="Search today's stories" aria-label="Search today's stories" autocomplete="off" spellcheck="false">
+            <span class="search-count" id="search-count" aria-live="polite"></span>
+            <button class="text-btn" id="search-close" type="button">Close</button>
+        </div>
+    </div>
+</header>
+
+
+<main id="main" class="page">
+<div class="layout">
+    <nav class="rail" aria-label="Sections">
+        <ol class="rail-list">
+            <li><a href="#top3">Top stories</a></li>
+            <li><a href="#editor">From the editor</a></li>
+            <li><a href="#s-active_exploitation">Actively Exploited<span class="n">4</span></a></li><li><a href="#s-vulnerability">Vulnerabilities &amp; Patches<span class="n">4</span></a></li><li><a href="#watch">Worth watching</a></li><li><a href="#s-malware_ransomware">Malware &amp; Ransomware<span class="n">1</span></a></li><li><a href="#s-threat_actor">Threat Actors &amp; Campaigns<span class="n">2</span></a></li><li><a href="#s-breach_incident">Breaches &amp; Incidents<span class="n">4</span></a></li>
+            
+            <li><a href="#cves">CVE spotlight</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            
+            <li><a href="#tomorrow">Tomorrow</a></li>
+            <li><a href="#also">Also worth your time</a></li>
+            <li><a href="#finally">And finally</a></li>
+        </ol>
+        <p class="rail-hint only-fine">Press <kbd>j</kbd> <kbd>k</kbd> to move, <kbd>?</kbd> for all keys</p>
+    </nav>
+
+    <article class="brief">
+        <header class="masthead">
+            <div class="np-top">
+                <p class="kicker">The daily cybersecurity brief</p>
+                <p class="issue">No. 287</p>
+            </div>
+            <h1 class="date"><time datetime="2026-12-08">Tuesday, 8 December 2026</time></h1>
+            <p class="dateline">
+                <span>15 stories</span>
+                <span class="crit-count">4 critical</span>
+                <span>6 min read</span>
+                <span>Updated 08:34 IST</span>
+            </p>
+            <p class="new-banner" id="new-banner" hidden></p>
+        </header>
+
+        
+        <section class="top3" id="top3" data-track-section="top3" aria-labelledby="top3-h">
+            <h2 class="sr-only" id="top3-h">Top stories</h2>
+            <ol class="top3-list">
+            
+                <li data-story="3338">
+                    <a class="top3-item" href="#microsoft-issues-mitigation-for-exploited-exchange-server-xs" data-open="microsoft-issues-mitigation-for-exploited-exchange-server-xs">
+                        <span class="top3-num" aria-hidden="true">01</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Critical" aria-hidden="true"></i><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span>KEV<span class="sep">·</span>CVSS 6.1<span class="sep">·</span>EPSS 58%<span class="sep">·</span>7 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw</span>
+                            <span class="top3-tldr">A critical Exchange Server zero-day flaw allows unauthenticated XSS attacks via OWA, requiring immediate mitigation.</span>
+                            <span class="top3-do"><b>Do this today</b> Apply the Exchange Emergency Mitigation Service (EEMS) or run the EOMT script for <span class="nw">CVE-2026-145693</span>.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3342">
+                    <a class="top3-item" href="#apache-discloses-critical-submarine-vulnerability-cve-2026-1" data-open="apache-discloses-critical-submarine-vulnerability-cve-2026-1">
+                        <span class="top3-num" aria-hidden="true">02</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="sep">·</span>CVSS 9.8<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Apache Discloses Critical Submarine Vulnerability (<span class="nw">CVE-2026-129817</span>)</span>
+                            <span class="top3-tldr">A critical flaw in Submarine allows bypassing API access restrictions via improper authentication.</span>
+                            <span class="top3-do"><b>Do this today</b> Review API access controls for improper authentication bypass.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3352">
+                    <a class="top3-item" href="#lg-energy-solution-suspends-global-production-following-cybe" data-open="lg-energy-solution-suspends-global-production-following-cybe">
+                        <span class="top3-num" aria-hidden="true">03</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="sep">·</span>4 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">LG Energy Solution Suspends Global Production Following Cyberattack</span>
+                            <span class="top3-tldr">LG Energy Solution halted worldwide manufacturing after detecting a cyberattack, now resuming production in stages.</span>
+                            
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+            </ol>
+        </section>
+        
+
+        <aside class="glance" aria-labelledby="glance-h">
+            <h2 class="glance-h" id="glance-h">At a glance</h2>
+            
+            <div class="g-block g-nod">
+                <p class="g-label">Number of the day</p>
+                <p class="nod-value">660,000</p>
+                <p class="nod-cap">Personal health information exposed across at least 11 countries</p>
+                <a class="nod-src" href="#unhcr-data-breach-exposed-personal-health-information-of-660" data-open="unhcr-data-breach-exposed-personal-health-information-of-660">From: The Record ↓</a>
+            </div>
+            
+            <div class="g-block g-threat meter-ELEVATED" title="Threat level compared with the last 30 briefs">
+                <p class="g-label">Threat level</p>
+                <div class="meter meter-ELEVATED">
+                    <span class="meter-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                    <span class="meter-value">elevated</span>
+                </div>
+                
+                <div class="spark">
+                    <svg viewBox="0 0 240 40" role="img" aria-label="Threat level over the last 29 briefs">
+                        <line class="spark-base" x1="2" y1="20" x2="238" y2="20"/>
+                        <polyline points="2.0,36.0 10.1,36.0 18.3,28.0 26.4,28.0 34.6,20.0 42.7,4.0 50.8,20.0 59.0,28.0 67.1,36.0 75.2,28.0 83.4,28.0 91.5,20.0 99.7,20.0 107.8,20.0 115.9,36.0 124.1,4.0 132.2,12.0 140.3,4.0 148.5,4.0 156.6,20.0 164.8,36.0 172.9,36.0 181.0,28.0 189.2,20.0 197.3,28.0 205.4,28.0 213.6,20.0 221.7,20.0 229.9,28.0 238.0,20.0"/>
+                        <circle class="spark-now" cx="237.99999999999997" cy="20" r="3.5"/>
+                    </svg>
+                    <p class="spark-axis"><span>29 briefs ago</span><span>Today</span></p>
+                </div>
+                
+            </div>
+            
+            <div class="g-block g-mix">
+                <p class="g-label">Today's mix</p>
+                <div class="mix-bar" aria-hidden="true"><i class="sev-Critical" style="flex-grow: 4"></i><i class="sev-High" style="flex-grow: 8"></i><i class="sev-Medium" style="flex-grow: 3"></i></div>
+                <ul class="mix-legend"><li><i class="dot sev-Critical" aria-hidden="true"></i><b>4</b> critical</li><li><i class="dot sev-High" aria-hidden="true"></i><b>8</b> high</li><li><i class="dot sev-Medium" aria-hidden="true"></i><b>3</b> medium</li></ul>
+            </div>
+            
+            <div class="g-block g-you" id="g-you" data-minutes="6" hidden>
+                <p class="g-label">Your brief</p>
+                <p id="you-text"></p>
+                <div class="you-bar" aria-hidden="true"><span id="you-bar"></span></div>
+            </div>
+        </aside>
+
+        
+        <section class="lede" id="editor" aria-labelledby="h-editor">
+            <h2 class="label" id="h-editor">From the editor</h2>
+            <p class="note">Defenders should prioritize mitigation for the Exchange Server XSS flaw. Additionally, address the critical authentication bypass vulnerability in Submarine. Monitor activity related to LG Energy Solution&#39;s operational status.</p>
+            <p class="byline"><img src="../../../assets/editor.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>Anmol Singh Yadav</b>Editor, PwnSpectrum</span></p>
+        </section>
+        
+
+        <nav class="index" aria-label="Jump to section">
+            <a href="#s-active_exploitation">Actively Exploited <span class="n">4</span></a><a href="#s-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></a><a href="#watch">Watch</a><a href="#s-malware_ransomware">Malware &amp; Ransomware <span class="n">1</span></a><a href="#s-threat_actor">Threat Actors &amp; Campaigns <span class="n">2</span></a><a href="#s-breach_incident">Breaches &amp; Incidents <span class="n">4</span></a>
+            
+            <a href="#cves">CVEs</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#tomorrow">Tomorrow</a>
+        </nav>
+
+        <p class="no-results" id="no-results" hidden>No stories match your search.</p>
+
+        
+        
+        <section class="sec" id="s-active_exploitation" data-track-section="active_exploitation" aria-labelledby="h-active_exploitation">
+            <h2 class="label" id="h-active_exploitation">Actively Exploited <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="microsoft-issues-mitigation-for-exploited-exchange-server-xs" data-story="3338" data-severity="Critical" data-section="active_exploitation" data-rank="1" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-">CVSS 6.1</span><span class="sep">·</span><span class="b b-">EPSS 58%</span><span class="sep">·</span><span class="b b-">7 outlets</span><span class="sep">·</span><span class="src">CISA via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A critical Exchange Server zero-day flaw allows unauthenticated XSS attacks via OWA, requiring immediate mitigation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Microsoft disclosed a critical-severity zero-day flaw in Exchange Server exploitable via Cross-Site Scripting (XSS) attacks targeting Outlook Web Access (OWA) users. This flaw allows an attacker to read emails or send mail on behalf of a user. CISA added <span class="nw">CVE-2026-145693</span> to the Known Exploited Vulnerabilities Catalog.</p>
+            <p><b>Why it matters.</b> Exploitation is active, and the flaw grants unauthenticated access, posing a direct risk of email compromise and data exfiltration. Remediation is required due to the KEV listing.</p>
+            <p class="do"><b>Do this today</b> Apply the Exchange Emergency Mitigation Service (EEMS) or run the EOMT script for <span class="nw">CVE-2026-145693</span>.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Exchange Server Subscription Edition (SE)</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-145693, CVE-2026-42897</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog" target="_blank" rel="noopener">Read the original · CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="microsoft-issues-mitigation-for-exploited-exchange-server-xs">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Microsoft%20Issues%20Mitigation%20for%20Exploited%20Exchange%20Server%20XSS%20Flaw%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23microsoft-issues-mitigation-for-exploited-exchange-server-xs" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23microsoft-issues-mitigation-for-exploited-exchange-server-xs" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog" target="_blank" rel="noopener">CISA</a>, <a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/" target="_blank" rel="noopener">SecurityWeek</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:1,&#34;freshness&#34;:0.541,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.949}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="cisa-adds-multiple-vulnerabilities-to-known-exploited-catalo" data-story="3013" data-severity="Critical" data-section="active_exploitation" data-rank="2" data-source="CISA">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">CISA Adds Multiple Vulnerabilities to Known Exploited Catalog</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-">CVSS 9.9</span><span class="sep">·</span><span class="b b-">EPSS 55%</span><span class="sep">·</span><span class="b b-">8 outlets</span><span class="sep">·</span><span class="src">CISA</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 5</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">CISA added several vulnerabilities in Ping Identity, Microsoft Azure, and others to the KEV Catalog due to active exploitation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>CISA added multiple vulnerabilities, including those in Ping Identity and Microsoft Azure, to the Known Exploited Vulnerabilities Catalog. Specific vulnerabilities listed include <span class="nw">CVE-2026-125160</span> (TYPO3 CMS) and <span class="nw">CVE-2026-139934</span> (Microsoft Azure API Management).</p>
+            <p><b>Why it matters.</b> These vulnerabilities are actively exploited and pose significant risks, requiring rapid remediation efforts for exposed assets. Federal agencies are directed to prioritize patching of KEV listed items.</p>
+            <p class="do"><b>Do this today</b> Review CISA&#39;s KEV Catalog for <span class="nw">CVE-2026-125160</span>, <span class="nw">CVE-2026-61500</span>, <span class="nw">CVE-2026-80325</span>, <span class="nw">CVE-2026-80326</span>, and <span class="nw">CVE-2026-139934</span> for immediate mitigation requirements.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Ping Identity, Microsoft Azure, Rejetto HTTP File Server, TYPO3 CMS</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-125160, CVE-2026-139934, CVE-2026-61500, &#43;2 more</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Tue 1 Dec</span>CISA Adds Two Exploited Vulnerabilities to KEV Catalog</li><li><span class="t-date">Thu 3 Dec</span>CISA Adds Rejetto HFS and TYPO3 to KEV Catalog Due to Exploitation</li><li><span class="t-date">Sat 5 Dec</span>CISA Adds Multiple Vulnerabilities to Known Exploited Catalog</li><li><span class="t-date">Sun 6 Dec</span>CISA Adds Multiple Vulnerabilities to Known Exploited Catalog</li><li><span class="t-date">Today</span>CISA Adds Multiple Vulnerabilities to Known Exploited Catalog</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Read on CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cisa-adds-multiple-vulnerabilities-to-known-exploited-catalo">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=CISA%20Adds%20Multiple%20Vulnerabilities%20to%20Known%20Exploited%20Catalog%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23cisa-adds-multiple-vulnerabilities-to-known-exploited-catalo" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23cisa-adds-multiple-vulnerabilities-to-known-exploited-catalo" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/" target="_blank" rel="noopener">BleepingComputer</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:1,&#34;freshness&#34;:0.006,&#34;importance&#34;:1,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.95,&#34;total&#34;:0.856}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="nhn-cloud-breached-via-exploited-nvidia-gpu-driver-vulnerabi" data-story="3367" data-severity="Critical" data-section="active_exploitation" data-rank="3" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">NHN Cloud Breached via Exploited NVIDIA GPU Driver Vulnerabilities</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">NHN Cloud via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers compromised NHN Cloud by exploiting vulnerabilities in NVIDIA GPU drivers, affecting containers and hypervisors.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Hackers exploited vulnerabilities in NVIDIA GPU drivers to breach NHN Cloud&#39;s Gwangju data center infrastructure. The attack allowed unauthorized access to containers, and malware was found on some hypervisors. The first intrusion attempt was recorded on November 29.</p>
+            <p><b>Why it matters.</b> The incident demonstrates the risk of underlying hardware or driver vulnerabilities leading to cloud infrastructure compromise. Customers should check for evidence of external communications involving their instances.</p>
+            <p class="do"><b>Do this today</b> Check for communications with IP addresses 84.32.70.155 and 66.165.226.43.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>NHN Cloud infrastructure</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.nhncloud.com/kr/support/notice/10363" target="_blank" rel="noopener">Read the original · NHN Cloud <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="nhn-cloud-breached-via-exploited-nvidia-gpu-driver-vulnerabi">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=NHN%20Cloud%20Breached%20via%20Exploited%20NVIDIA%20GPU%20Driver%20Vulnerabilities%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23nhn-cloud-breached-via-exploited-nvidia-gpu-driver-vulnerabi" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23nhn-cloud-breached-via-exploited-nvidia-gpu-driver-vulnerabi" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://gbhackers.com/hackers-exploit-nvidia-gpu-driver-vulnerability/" target="_blank" rel="noopener">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.637,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.801}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="mixpanel-discloses-security-incident-from-third-party-softwa" data-story="3330" data-severity="Critical" data-section="active_exploitation" data-rank="4" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Mixpanel discloses security incident from third-party software vulnerability</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Mixpanel disclosed unauthorized access due to a vulnerability in third-party open-source software.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Threat actors exploited a vulnerability in third-party, open-source software to gain unauthorized access to Mixpanel&#39;s systems. In response, Mixpanel patched the vulnerability, blocked access, and rotated internal credentials.</p>
+            <p><b>Why it matters.</b> The incident required Mixpanel to disable project API secret authentication and revoke third-party OAuth access as precautions.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Mixpanel customers</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/" target="_blank" rel="noopener">Read on BleepingComputer <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="mixpanel-discloses-security-incident-from-third-party-softwa">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Mixpanel%20discloses%20security%20incident%20from%20third-party%20software%20vulnerability%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23mixpanel-discloses-security-incident-from-third-party-softwa" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23mixpanel-discloses-security-incident-from-third-party-softwa" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/" target="_blank" rel="noopener">SecurityWeek</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.22,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.759}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-vulnerability" data-track-section="vulnerability" aria-labelledby="h-vulnerability">
+            <h2 class="label" id="h-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="apache-discloses-critical-submarine-vulnerability-cve-2026-1" data-story="3342" data-severity="High" data-section="vulnerability" data-rank="5" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Apache Discloses Critical Submarine Vulnerability (<span class="nw">CVE-2026-129817</span>)</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A critical flaw in Submarine allows bypassing API access restrictions via improper authentication.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Apache disclosed a vulnerability in the Submarine machine learning platform. This flaw, tracked as <span class="nw">CVE-2026-129817</span>, allows exploitation that bypasses API access restrictions. The vulnerability has a CVSS score of 9.8.</p>
+            <p><b>Why it matters.</b> Exploitation could allow unauthorized access by circumventing established API authorization rules.</p>
+            <p class="do"><b>Do this today</b> Review API access controls for improper authentication bypass.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Submarine</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-129817</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="apache-discloses-critical-submarine-vulnerability-cve-2026-1">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Apache%20Discloses%20Critical%20Submarine%20Vulnerability%20%28CVE-2026-129817%29%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23apache-discloses-critical-submarine-vulnerability-cve-2026-1" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23apache-discloses-critical-submarine-vulnerability-cve-2026-1" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.552,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.693}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="infiniflow-ragflow-template-injection-leads-to-rce-cve-2026" data-story="3359" data-severity="High" data-section="vulnerability" data-rank="7" data-source="Zero Day Initiative">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">InfiniFlow RAGFlow: Template Injection Leads to RCE (<span class="nw">CVE-2026-28797</span>)</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 9.9</span><span class="sep">·</span><span class="src">Zero Day Initiative</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">InfiniFlow RAGFlow has a template injection flaw in StringTransform allowing RCE when authentication is required.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A flaw in the StringTransform node of InfiniFlow RAGFlow allows remote code execution. The vulnerability stems from insufficient validation of user-supplied strings processed by the template engine.</p>
+            <p><b>Why it matters.</b> Successful exploitation allows an attacker to execute arbitrary code with root context. Authentication is required to exploit this vulnerability.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>InfiniFlow RAGFlow</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-28797, CVE-2026-45312</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="http://www.zerodayinitiative.com/advisories/ZDI-26-1199/" target="_blank" rel="noopener">Read on Zero Day Initiative <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="infiniflow-ragflow-template-injection-leads-to-rce-cve-2026">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=InfiniFlow%20RAGFlow%3a%20Template%20Injection%20Leads%20to%20RCE%20%28CVE-2026-28797%29%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23infiniflow-ragflow-template-injection-leads-to-rce-cve-2026" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23infiniflow-ragflow-template-injection-leads-to-rce-cve-2026" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.557,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.629}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="active-directory-vulnerability-allows-kerberos-ticket-hijack" data-story="3351" data-severity="High" data-section="vulnerability" data-rank="8" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Active Directory Vulnerability Allows Kerberos Ticket Hijacking (<span class="nw">CVE-2026-118148</span>)</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 8.8</span><span class="sep">·</span><span class="src">GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Authenticated attackers can hijack Kerberos service tickets via an authorization flaw in Active Directory.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>An authorization flaw in Microsoft Active Directory Domain Services allows an authenticated attacker with delegated permissions to hijack newly issued Kerberos service tickets. This flaw affects how the directory associates computer objects with standalone managed service accounts.</p>
+            <p><b>Why it matters.</b> Successful exploitation allows an attacker to impersonate a service if clients connect to an attacker-controlled endpoint, without needing to crack the service account&#39;s password. The issue can cause legitimate services to fail authentication even if credentials are unchanged.</p>
+            <p class="do"><b>Do this today</b> Verify Windows Server 2025 domain controllers have the November 2026 cumulative update KB5131080 or later.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Windows Server 2025</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-118148</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://gbhackers.com/microsoft-active-directory-vulnerability/" target="_blank" rel="noopener">Read on GBHackers <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="active-directory-vulnerability-allows-kerberos-ticket-hijack">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Active%20Directory%20Vulnerability%20Allows%20Kerberos%20Ticket%20Hijacking%20%28CVE-2026-118148%29%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23active-directory-vulnerability-allows-kerberos-ticket-hijack" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23active-directory-vulnerability-allows-kerberos-ticket-hijack" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.4,&#34;freshness&#34;:0.623,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.61}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="nvidia-driver-vulnerability-breaches-south-korea-s-national" data-story="3408" data-severity="Medium" data-section="vulnerability" data-rank="9" data-source="The Register">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Nvidia Driver Vulnerability Breaches South Korea&#39;s National AI Datacenter</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">NHN Cloud via The Register</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">An insecure Nvidia driver allowed unauthorized access, compromising a hypervisor at a national AI datacenter.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers compromised a hypervisor at a national AI datacenter through an insecure Nvidia driver. This allowed guest virtual machines to send traffic to the open internet for unknown reasons.</p>
+            <p><b>Why it matters.</b> Insecure hardware drivers can lead to hypervisor escape, providing attackers access to multiple tenants within a cloud environment.</p>
+            <p class="do"><b>Do this today</b> Check for outbound traffic from cloud resources to IP addresses 84.32.70.155 and 66.165.226.43.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>NHN Cloud</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.nhncloud.com/kr/support/notice/10363" target="_blank" rel="noopener">Read the original · NHN Cloud <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="nvidia-driver-vulnerability-breaches-south-korea-s-national">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Nvidia%20Driver%20Vulnerability%20Breaches%20South%20Korea%27s%20National%20AI%20Datacenter%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23nvidia-driver-vulnerability-breaches-south-korea-s-national" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23nvidia-driver-vulnerability-breaches-south-korea-s-national" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179" target="_blank" rel="noopener" data-track="coverage">The Register</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.964,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.564}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        <section class="sec" id="watch" data-track-section="watch" aria-labelledby="h-watch">
+            <h2 class="label" id="h-watch">Worth watching</h2>
+            <ul class="videos">
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=Qsh7MimQoVs" target="_blank" rel="noopener" data-video="Qsh7MimQoVs" aria-label="Play: Heap Buffer Overflow With a Custom HEIF Image // libheif">
+                        <img src="https://i.ytimg.com/vi/Qsh7MimQoVs/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Exploitation</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=Qsh7MimQoVs" target="_blank" rel="noopener" data-track="video">Heap Buffer Overflow With a Custom HEIF Image // libheif</a>
+                        <span class="video-meta">LiveOverflow · 7 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=1jygR80A9Hs" target="_blank" rel="noopener" data-video="1jygR80A9Hs" aria-label="Play: I Hosted My First Hacker Conference With Live Targets">
+                        <img src="https://i.ytimg.com/vi/1jygR80A9Hs/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Bug bounty</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=1jygR80A9Hs" target="_blank" rel="noopener" data-track="video">I Hosted My First Hacker Conference With Live Targets</a>
+                        <span class="video-meta">NahamSec · 7 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=sEza6FmOrVY" target="_blank" rel="noopener" data-video="sEza6FmOrVY" aria-label="Play: What Can We Do Right Now About Agentic Offensive AI Toolkits in the Wild?">
+                        <img src="https://i.ytimg.com/vi/sEza6FmOrVY/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Tool demo</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=sEza6FmOrVY" target="_blank" rel="noopener" data-track="video">What Can We Do Right Now About Agentic Offensive AI Toolkits in the Wild?</a>
+                        <span class="video-meta">Black Hills Information Security · 7 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=pNwNOTSywgc" target="_blank" rel="noopener" data-video="pNwNOTSywgc" aria-label="Play: DEF CON SG1 - PSV - Engineering Vuln Discovery w Large Code Models:  TitanCA Experience - Yikun Li">
+                        <img src="https://i.ytimg.com/vi/pNwNOTSywgc/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Conference talk</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=pNwNOTSywgc" target="_blank" rel="noopener" data-track="video">DEF CON SG1 - PSV - Engineering Vuln Discovery w Large Code Models:  TitanCA Experience - Yikun Li</a>
+                        <span class="video-meta">DEFCONConference · 8 Dec</span>
+                    </div>
+                </li>
+            
+            </ul>
+        </section>
+
+        
+        <section class="sec" id="s-malware_ransomware" data-track-section="malware_ransomware" aria-labelledby="h-malware_ransomware">
+            <h2 class="label" id="h-malware_ransomware">Malware &amp; Ransomware <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="snowsoul-ransomware-destroys-originals-and-hinders-data-reco" data-story="3348" data-severity="High" data-section="malware_ransomware" data-rank="13" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">SnowSoul Ransomware Destroys Originals and Hinders Data Recovery</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Check Point Exposure Management via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">SnowSoul ransomware variants destroy original files and weakly verify replacements, complicating data recovery efforts.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>SnowSoul ransomware has been active since September 2025. Several variants destroy original files, weakly verify replacements, or overwrite data before saving recovery information. The Kyber build overwrites original content before writing its sidecar.</p>
+            <p><b>Why it matters.</b> The ransomware&#39;s file handling methods actively destroy data integrity, making recovery difficult even if a decryption key is obtained. The threat maps to T1486 Data Encrypted for Impact and T1485 Data Destruction.</p>
+            <p class="do"><b>Do this today</b> Preserve encrypted files, memory images, .tmp files, .qinglong files, zero-length remnants, and every .meta sidecar.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand/" target="_blank" rel="noopener">Read the original · Check Point Exposure Management <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="snowsoul-ransomware-destroys-originals-and-hinders-data-reco">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=SnowSoul%20Ransomware%20Destroys%20Originals%20and%20Hinders%20Data%20Recovery%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23snowsoul-ransomware-destroys-originals-and-hinders-data-reco" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23snowsoul-ransomware-destroys-originals-and-hinders-data-reco" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/snowsoul-ransomware-attack/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.571,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.505}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-threat_actor" data-track-section="threat_actor" aria-labelledby="h-threat_actor">
+            <h2 class="label" id="h-threat_actor">Threat Actors &amp; Campaigns <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="ai-agents-used-to-compromise-apereo-cas-instances-for-creden" data-story="3405" data-severity="Medium" data-section="threat_actor" data-rank="14" data-source="The Register">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">AI Agents Used to Compromise Apereo CAS Instances for Credential Theft</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">CrowdStrike via The Register</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Intruders used AI-enabled agents to exploit an unauthenticated SpEL injection in Apereo CAS across multiple organizations.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>An attacker compromised three organizations&#39; Apereo CAS instances over five days using AI tooling. Initial access was likely achieved via an unauthenticated Spring Expression Language (SpEL) injection vulnerability. The attacker rapidly adapted techniques to steal credentials, including TOTP seeds and signing keys.</p>
+            <p><b>Why it matters.</b> The use of AI agents allows for rapid, adaptive exploitation and complex actions at machine speed, bypassing traditional detection methods.</p>
+            <p class="do"><b>Do this today</b> Investigate Apereo CAS instances for unauthenticated Spring Expression Language (SpEL) injection vulnerabilities.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Apereo Central Authentication Service (CAS)</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/" target="_blank" rel="noopener">Read the original · CrowdStrike <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="ai-agents-used-to-compromise-apereo-cas-instances-for-creden">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=AI%20Agents%20Used%20to%20Compromise%20Apereo%20CAS%20Instances%20for%20Credential%20Theft%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23ai-agents-used-to-compromise-apereo-cas-instances-for-creden" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23ai-agents-used-to-compromise-apereo-cas-instances-for-creden" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159" target="_blank" rel="noopener" data-track="coverage">The Register</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.884,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.481}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="fbi-thai-police-target-scam-centers-in-bangkok" data-story="3399" data-severity="Medium" data-section="threat_actor" data-rank="15" data-source="CyberScoop">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">FBI, Thai Police Target Scam Centers in Bangkok</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">CyberScoop</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">FBI and partners conducted an operation in Bangkok resulting in arrests, cryptocurrency freezes, and IP address disruptions targeting scam centers.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The FBI, Thai police, and private sector partners conducted an operation in Bangkok targeting scam centers. This effort led to 54 arrests across Thailand and Taiwan, the freezing of $8.6 million in cryptocurrency, and the disruption of 2,874 scam-related IP addresses.</p>
+            <p><b>Why it matters.</b> Disrupting the infrastructure and connectivity of scam centers limits their operational capacity for global social engineering and scamming activities.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/" target="_blank" rel="noopener">Read on CyberScoop <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="fbi-thai-police-target-scam-centers-in-bangkok">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=FBI%2c%20Thai%20Police%20Target%20Scam%20Centers%20in%20Bangkok%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23fbi-thai-police-target-scam-centers-in-bangkok" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23fbi-thai-police-target-scam-centers-in-bangkok" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.822,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.48}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-breach_incident" data-track-section="breach_incident" aria-labelledby="h-breach_incident">
+            <h2 class="label" id="h-breach_incident">Breaches &amp; Incidents <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="lg-energy-solution-suspends-global-production-following-cybe" data-story="3352" data-severity="High" data-section="breach_incident" data-rank="6" data-source="The Record">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">LG Energy Solution Suspends Global Production Following Cyberattack</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">4 outlets</span><span class="sep">·</span><span class="src">Dart via The Record</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">LG Energy Solution halted worldwide manufacturing after detecting a cyberattack, now resuming production in stages.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>LG Energy Solution suspended global production after detecting a cyberattack over the weekend. The company shut down systems as a precaution and is now gradually resuming operations after security checks. The incident coincided with suspected activity at LG Group&#39;s IT services arm, LG CNS.</p>
+            <p><b>Why it matters.</b> The incident indicates potential supply chain risk and the possibility of ransomware activity targeting major industrial manufacturers. Investigation into the connection between the two entities is ongoing.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>LG Energy Solution</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244" target="_blank" rel="noopener">Read the original · Dart <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="lg-energy-solution-suspends-global-production-following-cybe">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=LG%20Energy%20Solution%20Suspends%20Global%20Production%20Following%20Cyberattack%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23lg-energy-solution-suspends-global-production-following-cybe" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23lg-energy-solution-suspends-global-production-following-cybe" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://therecord.media/lg-energy-cyberattack-factories" target="_blank" rel="noopener" data-track="coverage">The Record</a>; also covered by <a href="https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/" target="_blank" rel="noopener">BleepingComputer</a>, <a href="https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932" target="_blank" rel="noopener">The Register</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.898,&#34;evidence&#34;:0,&#34;freshness&#34;:0.632,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.693}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="unhcr-data-breach-exposed-personal-health-information-of-660" data-story="3392" data-severity="High" data-section="breach_incident" data-rank="10" data-source="The Record">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">UNHCR Data Breach Exposed Personal Health Information of 660,000</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">The Record</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">UNHCR&#39;s iRHIS platform was breached, exposing names, emails, and sensitive health data for 660,000 individuals.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The United Nations High Commissioner for Refugees reported a cyberattack compromised its Integrated Refugee Health Information System (iRHIS). The breach exposed personal details and health information for 660,000 people across at least 11 countries.</p>
+            <p><b>Why it matters.</b> The exposure includes sensitive healthcare data, increasing risk of identity theft and targeted exploitation for affected populations.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>UNHCR iRHIS platform</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees" target="_blank" rel="noopener">Read on The Record <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="unhcr-data-breach-exposed-personal-health-information-of-660">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=UNHCR%20Data%20Breach%20Exposed%20Personal%20Health%20Information%20of%20660%2c000%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23unhcr-data-breach-exposed-personal-health-information-of-660" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23unhcr-data-breach-exposed-personal-health-information-of-660" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.743,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.552}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="threat-actor-compromises-apereo-cas-servers-using-llm-assist" data-story="3394" data-severity="High" data-section="breach_incident" data-rank="11" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Threat Actor Compromises Apereo CAS Servers Using LLM-Assisted Workflow</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">An attacker used an LLM-assisted workflow to compromise Apereo CAS servers and exfiltrate MFA secrets.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>An unknown threat actor utilized a large language model-assisted workflow to target multiple entities. The attack, observed between October 4 and 9, 2026, involved compromising Apereo CAS servers.</p>
+            <p><b>Why it matters.</b> Compromise of CAS servers and theft of MFA secrets indicate a potential large-scale identity access risk.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Apereo CAS servers</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="threat-actor-compromises-apereo-cas-servers-using-llm-assist">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Threat%20Actor%20Compromises%20Apereo%20CAS%20Servers%20Using%20LLM-Assisted%20Workflow%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23threat-actor-compromises-apereo-cas-servers-using-llm-assist" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23threat-actor-compromises-apereo-cas-servers-using-llm-assist" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.774,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.54}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="nrg-subsidiary-direct-energy-data-theft-claimed-by-lockbit" data-story="3372" data-severity="High" data-section="breach_incident" data-rank="12" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">NRG Subsidiary Direct Energy Data Theft Claimed by LockBit</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">SEC via SecurityWeek</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">LockBit claimed to hack NRG subsidiary Direct Energy, potentially exposing customer personal data.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>NRG disclosed that customer data, potentially including names, addresses, and dates of birth, was stolen. LockBit ransomware listed Direct Energy on its leak website and threatened data publication.</p>
+            <p><b>Why it matters.</b> The incident involves the theft of personal identifying information for NRG&#39;s customer base. The connection between the ransomware listing and the data theft is unconfirmed.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>NRG subsidiary Direct Energy</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm" target="_blank" rel="noopener">Read the original · SEC <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="nrg-subsidiary-direct-energy-data-theft-claimed-by-lockbit">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=NRG%20Subsidiary%20Direct%20Energy%20Data%20Theft%20Claimed%20by%20LockBit%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23nrg-subsidiary-direct-energy-data-theft-claimed-by-lockbit" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f08%2f%23nrg-subsidiary-direct-energy-data-theft-claimed-by-lockbit" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/" target="_blank" rel="noopener" data-track="coverage">SecurityWeek</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.673,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.54}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        
+
+
+        
+        <section class="sec" id="cves" data-track-section="cves" aria-labelledby="h-cves">
+            <h2 class="label" id="h-cves">CVE spotlight</h2>
+            <table class="cve-table">
+                <thead><tr><th scope="col">CVE</th><th scope="col">Affects</th><th scope="col" class="num">CVSS</th><th scope="col" class="num">EPSS</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693" target="_blank" rel="noopener" data-track="cve">CVE-2026-145693</a></td>
+                    <td data-label="Affects"><span class="cve-product">Microsoft Exchange Server</span><span class="cve-desc">Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An un…</span></td>
+                    <td data-label="CVSS" class="num">—</td>
+                    <td data-label="EPSS" class="num">—</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 10 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325" target="_blank" rel="noopener" data-track="cve">CVE-2026-80325</a></td>
+                    <td data-label="Affects"><span class="cve-product">Ping Identity PingIDM</span><span class="cve-desc">Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation …</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.9</span></td>
+                    <td data-label="EPSS" class="num">3%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 7 Dec (passed)</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934" target="_blank" rel="noopener" data-track="cve">CVE-2026-139934</a></td>
+                    <td data-label="Affects"><span class="cve-product">Microsoft Azure API Management (APIM)</span><span class="cve-desc">Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.8</span></td>
+                    <td data-label="EPSS" class="num">3%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 7 Dec (passed)</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326" target="_blank" rel="noopener" data-track="cve">CVE-2026-80326</a></td>
+                    <td data-label="Affects"><span class="cve-product">Ping Identity PingIDM</span><span class="cve-desc">Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through m…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-high">8.8</span></td>
+                    <td data-label="EPSS" class="num">3%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 7 Dec (passed)</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-61500" target="_blank" rel="noopener" data-track="cve">CVE-2026-61500</a></td>
+                    <td data-label="Affects"><span class="cve-product">Rejetto HTTP File Server (HFS)</span><span class="cve-desc">Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outp…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.8</span></td>
+                    <td data-label="EPSS" class="num">55%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 3 Dec (passed)</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160" target="_blank" rel="noopener" data-track="cve">CVE-2026-125160</a></td>
+                    <td data-label="Affects"><span class="cve-product">TYPO3 CMS</span><span class="cve-desc">Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form s…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-med">5.3</span></td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 14 Dec</span></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </section>
+        
+
+        
+        <section class="sec quiz-sec" id="quiz" data-track-section="quiz" aria-labelledby="h-quiz">
+            <h2 class="label" id="h-quiz">Quiz</h2>
+            
+            <div class="reveal" data-quiz-date="2026-12-07" data-answer="0">
+                <p class="small-label">Yesterday's answer</p>
+                <p class="q">According to the report, what specific component was abused by threat actors to gain initial access via <span class="nw">CVE-2026-90436</span>?</p>
+                <p class="answer"><span class="check" aria-hidden="true">✓</span> an Apache Axis SOAP endpoint</p>
+                <p class="explain">The story explicitly states that the attack abuses an Apache Axis SOAP endpoint.</p>
+                <div class="result-row" id="quiz-result-row" hidden>
+                    <p class="result" id="quiz-result"></p>
+                    <button class="text-btn copy-result" id="copy-result" type="button">Copy result</button>
+                </div>
+            </div>
+            
+            
+            <div class="quiz" data-quiz-date="2026-12-08">
+                <p class="small-label">Today's question</p>
+                <p class="q" id="quiz-q">According to the report, what action regarding the vulnerability&#39;s identifier was taken by CISA?</p>
+                <ol class="options" aria-labelledby="quiz-q">
+                    <li><button class="option" type="button" data-index="0"><span class="opt-key">A</span><span>The flaw allows an attacker to only view emails.</span></button></li><li><button class="option" type="button" data-index="1"><span class="opt-key">B</span><span>CISA added <span class="nw">CVE-2026-145693</span> to the Known Exploited Vulnerabilities Catalog.</span></button></li><li><button class="option" type="button" data-index="2"><span class="opt-key">C</span><span>The vulnerability only affects on-premises Exchange Server installations.</span></button></li><li><button class="option" type="button" data-index="3"><span class="opt-key">D</span><span>The flaw requires user credentials for successful exploitation.</span></button></li>
+                </ol>
+                <p class="locked" id="quiz-locked" hidden>Locked in. The answer is in tomorrow's brief.</p>
+                <p class="score" id="quiz-score" hidden></p>
+            </div>
+            
+        </section>
+        
+
+        
+
+        
+        <section class="sec" id="tomorrow" data-track-section="tomorrow" aria-labelledby="h-tomorrow">
+            <h2 class="label" id="h-tomorrow">On the radar tomorrow</h2>
+            <ul class="radar">
+            <li class="radar-deadline"><span class="when">KEV deadline tomorrow</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-41450" target="_blank" rel="noopener" data-track="radar">CVE-2025-41450 · Danfoss AK-SM 800A Series</a></span></li><li class="radar-deadline"><span class="when">KEV deadline tomorrow</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133311" target="_blank" rel="noopener" data-track="radar">CVE-2026-133311 · Mitel MiCollab</a></span></li><li class="radar-patch_tuesday"><span class="when">Patch Tuesday</span><span class="what">Microsoft, Adobe and SAP fixes land today — tomorrow&#39;s brief has the breakdown</span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/" target="_blank" rel="noopener" data-track="radar">Anthropic, OpenAI confirm flaws in cryptography securing the internet</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/" target="_blank" rel="noopener" data-track="radar">TeamViewer urges customers to patch max severity RCE chain</a></span></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="also" data-track-section="also" aria-labelledby="h-also">
+            <h2 class="label" id="h-also">Also worth your time</h2>
+            <div class="tabs" role="tablist" aria-label="Also worth your time">
+                <button class="tab" type="button" role="tab" id="tab-exploits" aria-controls="panel-exploits" aria-selected="true" tabindex="0">Exploits</button><button class="tab" type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">Tools</button><button class="tab" type="button" role="tab" id="tab-podcasts" aria-controls="panel-podcasts" aria-selected="false" tabindex="-1">Podcasts</button>
+            </div>
+            
+            <div class="panel active" id="panel-exploits" role="tabpanel" aria-labelledby="tab-exploits">
+                <h3 class="panel-title">Exploits</h3>
+                <ul class="side-list">
+                <li><a href="https://www.exploit-db.com/exploits/52705" target="_blank" rel="noopener" data-track="exploits">Ruflo MCP Bridge 3.16.2 - &#39;RufRoot&#39; Unauthenticated Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52704" target="_blank" rel="noopener" data-track="exploits">PHP &amp;gt; 5.4 - &#39;PHP2Shell&#39; Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52703" target="_blank" rel="noopener" data-track="exploits">pizzafy-1.0 - SQL Injection (SQLi)</a><span class="side-meta">WebApps</span></li><li><a href="https://www.exploit-db.com/exploits/52701" target="_blank" rel="noopener" data-track="exploits">South River Technologies Titan MFT Server 26.0.0 - Code Execution</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52700" target="_blank" rel="noopener" data-track="exploits">Synametrics Syncrify 6.2 - Command Execution</a><span class="side-meta">Remote</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools">
+                <h3 class="panel-title">Tools</h3>
+                <ul class="side-list">
+                <li><a href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener" data-track="tools">infiniflow/ragflow</a><span class="side-meta">In today&#39;s news · via Zero Day Initiative · AI security · Go</span><span class="side-desc">Provides an engine for building Retrieval-Augmented Generation systems with agent capabilities for LLMs.</span></li><li><a href="https://github.com/Dannners/CVE-2026-118148_POC" target="_blank" rel="noopener" data-track="tools">Dannners/CVE-2026-118148_POC</a><span class="side-meta">In today&#39;s news · via GBHackers · Active Directory · Python</span><span class="side-desc">Demonstrates service ticket hijacking and SPN-jacking in Active Directory via an attribute write vulnerability.</span></li><li><a href="https://github.com/mosyahi/mydevice" target="_blank" rel="noopener" data-track="tools">mosyahi/mydevice</a><span class="side-meta">New · 52 stars in 2 days · Detection &amp; response · TypeScript</span><span class="side-desc">Provides real-time system telemetry, disk analysis, and local auditing capabilities for system monitoring.</span></li><li><a href="https://github.com/441777523/gemini-local-master-hub" target="_blank" rel="noopener" data-track="tools">441777523/gemini-local-master-hub</a><span class="side-meta">New · 71 stars in 6 days · AI security · JavaScript</span><span class="side-desc">Provides a cross-platform hub integrating numerous local tools for advanced AI agent control and system interaction.</span></li><li><a href="https://github.com/debugactiveprocess/MaldocTrace" target="_blank" rel="noopener" data-track="tools">debugactiveprocess/MaldocTrace</a><span class="side-meta">New · 30 stars in 27 days · Forensics &amp; malware analysis · Go</span><span class="side-desc">Analyzes malicious Office documents by emulating macros and statically detecting embedded exploits and object links.</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-podcasts" role="tabpanel" aria-labelledby="tab-podcasts">
+                <h3 class="panel-title">Podcasts</h3>
+                <ul class="side-list">
+                <li><a href="https://darknetdiaries.com/episode/183/" target="_blank" rel="noopener" data-track="podcasts">183: S1REN</a><span class="side-meta">Darknet Diaries · 01:04:46</span></li><li><a href="https://risky.biz/RB862/" target="_blank" rel="noopener" data-track="podcasts">Risky Business #862 -- I love the smell of ARTEX in the morning</a><span class="side-meta">Risky Business · 1:06:29</span></li><li><a href="https://twit.tv/shows/security-now/episodes/1107" target="_blank" rel="noopener" data-track="podcasts">SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group&amp;#039;s Assessment</a><span class="side-meta">Security Now · 2:53:41</span></li><li><a href="https://redcircle.com/shows/597cfd00-b29a-49c6-9622-03c8decfc35f/episodes/30142034-0c23-433e-85e6-e476fa7cc1e9" target="_blank" rel="noopener" data-track="podcasts">Weev, Part 2</a><span class="side-meta">Malicious Life · 28:49</span></li>
+                </ul>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="finally" id="finally" data-track-section="finally" aria-labelledby="h-finally">
+            <h2 class="label" id="h-finally">And finally</h2>
+            <div class="finally-body">
+                <p class="finally-head"><a href="https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures" target="_blank" rel="noopener" data-track="finally">FBI Advises Automated Credential Revocation for Artex Attacks</a></p>
+                <p class="finally-blurb">The FBI advises automated credential revocation and system isolation to counter machine-speed attacks targeting Artex.</p>
+                <p class="finally-src">Dark Reading</p>
+            </div>
+        </section>
+        
+
+        <section class="done" id="done" aria-label="End of today's brief">
+            <p class="done-kicker">End of No. 287</p>
+            <p class="done-title" id="done-title">That's today's brief.</p>
+            <p class="done-sum" id="done-sum" hidden></p>
+            <p class="done-next"><b>Coming up</b><span>KEV deadline tomorrow: CVE-2025-41450 · Danfoss AK-SM 800A Series</span></p>
+            <p class="done-sub" id="countdown" data-next="2026-12-09T01:00:00Z">The next brief lands at 06:30 IST.</p>
+            
+            <nav class="edition-nav" aria-label="Other briefs">
+                <a href="../../../2026/12/07/" rel="prev">← Mon 7 Dec</a>
+                <a href="../../../archive/">All briefs</a>
+                <span></span>
+            </nav>
+        </section>
+    </article>
+</div>
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="wordmark small" href="../../../">PwnSpectrum</a>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="../../../">Today</a>
+            <a href="../../../archive/">Archive</a>
+            <a href="https://forms.gle/RcsGHJHpb761EZA38" target="_blank" rel="noopener">Send a tip</a>
+            <a href="https://x.com/IamLucif3r_" target="_blank" rel="noopener">X</a>
+            <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/iamlucif3r" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <p>Curated by <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">Anmol Singh Yadav</a>. Stories come from public sources and are summarised by a local model; always check the original before acting.</p>
+    </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<dialog class="keys" id="keys">
+    <form method="dialog">
+        <h2>Keyboard shortcuts</h2>
+        <dl>
+            <dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next / previous story</dd>
+            <dt><kbd>o</kbd> or <kbd>Enter</kbd></dt><dd>Open / close story</dd>
+            <dt><kbd>v</kbd></dt><dd>Read the source in a new tab</dd>
+            <dt><kbd>e</kbd></dt><dd>Expand / collapse all</dd>
+            <dt><kbd>/</kbd></dt><dd>Search</dd>
+            <dt><kbd>d</kbd></dt><dd>Light / dark theme</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Close</dd>
+        </dl>
+        <button class="text-btn" value="close">Close</button>
+    </form>
+</dialog>
+<script src="../../../assets/site.js?v=931cd2608a" defer></script>
+</body>
+</html>
