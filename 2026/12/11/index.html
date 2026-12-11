@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains · PwnSpectrum 11 Dec</title>
+    <meta name="description" content="Daily cybersecurity brief for 11 Dec 2026: CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains; PLUME CASTLE Uses FLASHHILL Bootkit and COLDSTART Framework; glibc Flaw (CVE-2026-136270) Allows Local Privilege Escalation.">
+    <link rel="canonical" href="https://feed.anmolsinghyadav.com/2026/12/11/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1014" media="(prefers-color-scheme: dark)">
+    <meta property="og:site_name" content="PwnSpectrum">
+    <meta property="og:title" content="CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains · PwnSpectrum 11 Dec">
+    <meta property="og:description" content="Daily cybersecurity brief for 11 Dec 2026: CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains; PLUME CASTLE Uses FLASHHILL Bootkit and COLDSTART Framework; glibc Flaw (CVE-2026-136270) Allows Local Privilege Escalation.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://feed.anmolsinghyadav.com/2026/12/11/">
+    <meta property="og:image" content="https://feed.anmolsinghyadav.com/2026/12/11/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IamLucif3r_">
+    <meta name="twitter:title" content="CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains · PwnSpectrum 11 Dec">
+    <meta name="twitter:description" content="Daily cybersecurity brief for 11 Dec 2026: CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains; PLUME CASTLE Uses FLASHHILL Bootkit and COLDSTART Framework; glibc Flaw (CVE-2026-136270) Allows Local Privilege Escalation.">
+    <meta name="twitter:image" content="https://feed.anmolsinghyadav.com/2026/12/11/og.png">
+    <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400..500&display=swap">
+    <link rel="stylesheet" href="../../../assets/site.css?v=931cd2608a">
+    <script>
+        (function () {
+            var d = document.documentElement; d.classList.add('js');
+            try { var t = localStorage.getItem('pwn_theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+        })();
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","author":{"@type":"Person","name":"Anmol Singh Yadav","url":"https://www.linkedin.com/in/anmolsinghyadav/"},"dateModified":"2026-12-11T07:49:20Z","datePublished":"2026-12-11","description":"Defenders must prioritize patching the glibc flaw (CVE-2026-136270) affecting Ubuntu and Debian. Additionally, review defenses against PLUME CASTLE's use of bootkits and monitor for exploitation of vulnerabilities in Fortinet, Palo Alto, Microsoft, and JetBrains products listed in the CISA KEV catalog.","hasPart":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains","position":1,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#cisa-adds-four-exploited-vulnerabilities-fortinet-palo-alto"},{"@type":"ListItem","name":"Microsoft IIS: Active Exploitation of .NET Framework RCE Vulnerability","position":2,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#microsoft-iis-active-exploitation-of-net-framework-rce-vulne"},{"@type":"ListItem","name":"Microsoft Patches 1,300+ Flaws; Exploitation in Exchange Server Reported","position":3,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#microsoft-patches-1-300-flaws-exploitation-in-exchange-serve"},{"@type":"ListItem","name":"Cisco AsyncOS: Zero-day RCE in Secure Email Gateway","position":4,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#cisco-asyncos-zero-day-rce-in-secure-email-gateway"},{"@type":"ListItem","name":"glibc Flaw (CVE-2026-136270) Allows Local Privilege Escalation","position":5,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#glibc-flaw-cve-2026-136270-allows-local-privilege-escalation"},{"@type":"ListItem","name":"HashiCorp Suspends HCP Terraform After Unauthorized Access Breach","position":6,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#hashicorp-suspends-hcp-terraform-after-unauthorized-access-b"},{"@type":"ListItem","name":"Arista NG Firewall: Command Injection allows RCE via Upload Endpoint","position":7,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#arista-ng-firewall-command-injection-allows-rce-via-upload-e"},{"@type":"ListItem","name":"Citrix NetScaler Console: Unauthenticated RCE and Privilege Escalation Flaws","position":8,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#citrix-netscaler-console-unauthenticated-rce-and-privilege-e"},{"@type":"ListItem","name":"Lattice loader uses Deno to deliver RATs to Windows PCs","position":9,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs"},{"@type":"ListItem","name":"PLUME CASTLE Uses FLASHHILL Bootkit and COLDSTART Framework","position":10,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#plume-castle-uses-flashhill-bootkit-and-coldstart-framework"},{"@type":"ListItem","name":"Fortra Revokes Cobalt Strike Licenses Following Cyberattack","position":11,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#fortra-revokes-cobalt-strike-licenses-following-cyberattack"},{"@type":"ListItem","name":"PLUME CASTLE Group Uses FLASHHILL and COLDSTART Malware for Espionage","position":12,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#plume-castle-group-uses-flashhill-and-coldstart-malware-for"},{"@type":"ListItem","name":"Caspian Raven Targets Energy and Defense Sectors in Cyber Espionage","position":13,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#caspian-raven-targets-energy-and-defense-sectors-in-cyber-es"},{"@type":"ListItem","name":"Cyberattacks Target US State Unemployment Systems, Flagging Fraudulent Claims","position":14,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#cyberattacks-target-us-state-unemployment-systems-flagging-f"},{"@type":"ListItem","name":"Check Point Research: Multi-Agent AI System Failure Modes","position":15,"url":"https://feed.anmolsinghyadav.com/2026/12/11/#check-point-research-multi-agent-ai-system-failure-modes"}]},"headline":"PwnSpectrum daily cybersecurity brief — 11 December 2026","image":"https://feed.anmolsinghyadav.com/2026/12/11/og.png","publisher":{"@type":"Organization","name":"PwnSpectrum","url":"https://feed.anmolsinghyadav.com"},"url":"https://feed.anmolsinghyadav.com/2026/12/11/"}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N9ZF36FC9M"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N9ZF36FC9M');</script>
+</head>
+<body data-edition="2026-12-11">
+<a class="skip" href="#main">Skip to the brief</a>
+<header class="bar">
+    <div class="bar-inner">
+        <a class="wordmark" href="../../../" aria-label="PwnSpectrum home">PwnSpectrum</a>
+        <p class="bar-meta" aria-live="polite"><span class="bar-date">Fri 11 Dec</span><span class="bar-read" id="bar-read" hidden></span></p>
+        <div class="bar-actions">
+            <button class="icon-btn" id="search-btn" type="button" aria-label="Search stories" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            </button>
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme" aria-keyshortcuts="d">
+                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+            </button>
+            <button class="icon-btn only-fine" id="keys-btn" type="button" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+            </button>
+        </div>
+    </div>
+    <div class="scroll-line" aria-hidden="true"><span id="scroll-line"></span></div>
+    <div class="search" id="search" hidden>
+        <div class="search-inner">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="search-input" type="search" placeholder="Search today's stories" aria-label="Search today's stories" autocomplete="off" spellcheck="false">
+            <span class="search-count" id="search-count" aria-live="polite"></span>
+            <button class="text-btn" id="search-close" type="button">Close</button>
+        </div>
+    </div>
+</header>
+
+
+<main id="main" class="page">
+<div class="layout">
+    <nav class="rail" aria-label="Sections">
+        <ol class="rail-list">
+            <li><a href="#top3">Top stories</a></li>
+            <li><a href="#editor">From the editor</a></li>
+            <li><a href="#s-active_exploitation">Actively Exploited<span class="n">4</span></a></li><li><a href="#s-vulnerability">Vulnerabilities &amp; Patches<span class="n">4</span></a></li><li><a href="#watch">Worth watching</a></li><li><a href="#s-malware_ransomware">Malware &amp; Ransomware<span class="n">1</span></a></li><li><a href="#s-threat_actor">Threat Actors &amp; Campaigns<span class="n">4</span></a></li><li><a href="#s-breach_incident">Breaches &amp; Incidents<span class="n">1</span></a></li><li><a href="#s-research_technique">Research &amp; Techniques<span class="n">1</span></a></li>
+            
+            <li><a href="#cves">CVE spotlight</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#week">The week in review</a></li>
+            <li><a href="#tomorrow">Tomorrow</a></li>
+            <li><a href="#also">Also worth your time</a></li>
+            <li><a href="#finally">And finally</a></li>
+        </ol>
+        <p class="rail-hint only-fine">Press <kbd>j</kbd> <kbd>k</kbd> to move, <kbd>?</kbd> for all keys</p>
+    </nav>
+
+    <article class="brief">
+        <header class="masthead">
+            <div class="np-top">
+                <p class="kicker">The daily cybersecurity brief</p>
+                <p class="issue">No. 290</p>
+            </div>
+            <h1 class="date"><time datetime="2026-12-11">Friday, 11 December 2026</time></h1>
+            <p class="dateline">
+                <span>15 stories</span>
+                <span class="crit-count">4 critical</span>
+                <span>7 min read</span>
+                <span>Updated 13:14 IST</span>
+            </p>
+            <p class="new-banner" id="new-banner" hidden></p>
+        </header>
+
+        
+        <section class="top3" id="top3" data-track-section="top3" aria-labelledby="top3-h">
+            <h2 class="sr-only" id="top3-h">Top stories</h2>
+            <ol class="top3-list">
+            
+                <li data-story="3574">
+                    <a class="top3-item" href="#cisa-adds-four-exploited-vulnerabilities-fortinet-palo-alto" data-open="cisa-adds-four-exploited-vulnerabilities-fortinet-palo-alto">
+                        <span class="top3-num" aria-hidden="true">01</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Critical" aria-hidden="true"></i><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span>KEV<span class="sep">·</span>CVSS 9.1<span class="sep">·</span>5 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains</span>
+                            <span class="top3-tldr">Four vulnerabilities across multiple vendors are now in the CISA KEV catalog due to active exploitation.</span>
+                            <span class="top3-do"><b>Do this today</b> Prioritize remediation for <span class="nw">CVE-2026-147577</span> on FortiManager/FortiAnalyzer.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3585">
+                    <a class="top3-item" href="#plume-castle-uses-flashhill-bootkit-and-coldstart-framework" data-open="plume-castle-uses-flashhill-bootkit-and-coldstart-framework">
+                        <span class="top3-num" aria-hidden="true">02</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="tag tag-new">New</span></span>
+                            <span class="top3-head">PLUME CASTLE Uses FLASHHILL Bootkit and COLDSTART Framework</span>
+                            <span class="top3-tldr">PRC-nexus actor PLUME CASTLE uses bootkits and memory-only malware for persistent, low-footprint espionage.</span>
+                            <span class="top3-do"><b>Do this today</b> Hunt for evidence of FLASHHILL bootkit on NetScaler appliances and COLDSTART memory artifacts on Windows hosts.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3546">
+                    <a class="top3-item" href="#glibc-flaw-cve-2026-136270-allows-local-privilege-escalation" data-open="glibc-flaw-cve-2026-136270-allows-local-privilege-escalation">
+                        <span class="top3-num" aria-hidden="true">03</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="sep">·</span>CVSS 7.8<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">glibc Flaw (<span class="nw">CVE-2026-136270</span>) Allows Local Privilege Escalation</span>
+                            <span class="top3-tldr">A long-standing flaw in glibc could allow local attackers to escalate privileges on Ubuntu and Debian.</span>
+                            <span class="top3-do"><b>Do this today</b> Apply available fixed packages for Ubuntu and Debian.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+            </ol>
+        </section>
+        
+
+        <aside class="glance" aria-labelledby="glance-h">
+            <h2 class="glance-h" id="glance-h">At a glance</h2>
+            
+            <div class="g-block g-nod">
+                <p class="g-label">Number of the day</p>
+                <p class="nod-value">17</p>
+                <p class="nod-cap">US states impacted by cyberattacks on unemployment systems</p>
+                <a class="nod-src" href="#cyberattacks-target-us-state-unemployment-systems-flagging-f" data-open="cyberattacks-target-us-state-unemployment-systems-flagging-f">From: Malwarebytes ↓</a>
+            </div>
+            
+            <div class="g-block g-threat meter-GUARDED" title="Threat level compared with the last 30 briefs">
+                <p class="g-label">Threat level</p>
+                <div class="meter meter-GUARDED">
+                    <span class="meter-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                    <span class="meter-value">guarded</span>
+                </div>
+                
+                <div class="spark">
+                    <svg viewBox="0 0 240 40" role="img" aria-label="Threat level over the last 29 briefs">
+                        <line class="spark-base" x1="2" y1="20" x2="238" y2="20"/>
+                        <polyline points="2.0,28.0 10.1,20.0 18.3,4.0 26.4,20.0 34.6,28.0 42.7,36.0 50.8,28.0 59.0,28.0 67.1,20.0 75.2,20.0 83.4,20.0 91.5,36.0 99.7,4.0 107.8,12.0 115.9,4.0 124.1,4.0 132.2,20.0 140.3,36.0 148.5,36.0 156.6,28.0 164.8,20.0 172.9,28.0 181.0,28.0 189.2,20.0 197.3,20.0 205.4,28.0 213.6,20.0 221.7,28.0 229.9,20.0 238.0,28.0"/>
+                        <circle class="spark-now" cx="237.99999999999997" cy="28" r="3.5"/>
+                    </svg>
+                    <p class="spark-axis"><span>29 briefs ago</span><span>Today</span></p>
+                </div>
+                
+            </div>
+            
+            <div class="g-block g-mix">
+                <p class="g-label">Today's mix</p>
+                <div class="mix-bar" aria-hidden="true"><i class="sev-Critical" style="flex-grow: 4"></i><i class="sev-High" style="flex-grow: 6"></i><i class="sev-Medium" style="flex-grow: 4"></i><i class="sev-Info" style="flex-grow: 1"></i></div>
+                <ul class="mix-legend"><li><i class="dot sev-Critical" aria-hidden="true"></i><b>4</b> critical</li><li><i class="dot sev-High" aria-hidden="true"></i><b>6</b> high</li><li><i class="dot sev-Medium" aria-hidden="true"></i><b>4</b> medium</li><li><i class="dot sev-Info" aria-hidden="true"></i><b>1</b> info</li></ul>
+            </div>
+            
+            <div class="g-block g-you" id="g-you" data-minutes="7" hidden>
+                <p class="g-label">Your brief</p>
+                <p id="you-text"></p>
+                <div class="you-bar" aria-hidden="true"><span id="you-bar"></span></div>
+            </div>
+        </aside>
+
+        
+        <section class="lede" id="editor" aria-labelledby="h-editor">
+            <h2 class="label" id="h-editor">From the editor</h2>
+            <p class="note">Defenders must prioritize patching the glibc flaw (<span class="nw">CVE-2026-136270</span>) affecting Ubuntu and Debian. Additionally, review defenses against PLUME CASTLE&#39;s use of bootkits and monitor for exploitation of vulnerabilities in Fortinet, Palo Alto, Microsoft, and JetBrains products listed in the CISA KEV catalog.</p>
+            <p class="byline"><img src="../../../assets/editor.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>Anmol Singh Yadav</b>Editor, PwnSpectrum</span></p>
+        </section>
+        
+
+        <nav class="index" aria-label="Jump to section">
+            <a href="#s-active_exploitation">Actively Exploited <span class="n">4</span></a><a href="#s-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></a><a href="#watch">Watch</a><a href="#s-malware_ransomware">Malware &amp; Ransomware <span class="n">1</span></a><a href="#s-threat_actor">Threat Actors &amp; Campaigns <span class="n">4</span></a><a href="#s-breach_incident">Breaches &amp; Incidents <span class="n">1</span></a><a href="#s-research_technique">Research &amp; Techniques <span class="n">1</span></a>
+            
+            <a href="#cves">CVEs</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#tomorrow">Tomorrow</a>
+        </nav>
+
+        <p class="no-results" id="no-results" hidden>No stories match your search.</p>
+
+        
+        
+        <section class="sec" id="s-active_exploitation" data-track-section="active_exploitation" aria-labelledby="h-active_exploitation">
+            <h2 class="label" id="h-active_exploitation">Actively Exploited <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="cisa-adds-four-exploited-vulnerabilities-fortinet-palo-alto" data-story="3574" data-severity="Critical" data-section="active_exploitation" data-rank="1" data-source="CISA">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">CISA Adds Four Exploited Vulnerabilities: Fortinet, Palo Alto, Microsoft, JetBrains</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-">CVSS 9.1</span><span class="sep">·</span><span class="b b-">5 outlets</span><span class="sep">·</span><span class="src">CISA</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Four vulnerabilities across multiple vendors are now in the CISA KEV catalog due to active exploitation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>CISA added four vulnerabilities to the Known Exploited Vulnerabilities Catalog. These include flaws in Palo Alto PAN-OS, Microsoft Windows, JetBrains TeamCity, and Fortinet FortiAnalyzer/FortiManager. <span class="nw">CVE-2026-147577</span> specifically affects FortiManager and FortiAnalyzer, allowing improper authentication.</p>
+            <p><b>Why it matters.</b> These vulnerabilities are actively exploited and pose significant risk. Remediation is required for high-risk, publicly exposed assets granting total control post-exploitation.</p>
+            <p class="do"><b>Do this today</b> Prioritize remediation for <span class="nw">CVE-2026-147577</span> on FortiManager/FortiAnalyzer.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Palo Alto PAN-OS, Microsoft Windows, JetBrains TeamCity, Fortinet FortiAnalyzer/FortiManager</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-0342, CVE-2026-105519, CVE-2026-136858, &#43;1 more</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Read on CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cisa-adds-four-exploited-vulnerabilities-fortinet-palo-alto">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=CISA%20Adds%20Four%20Exploited%20Vulnerabilities%3a%20Fortinet%2c%20Palo%20Alto%2c%20Microsoft%2c%20JetBrains%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23cisa-adds-four-exploited-vulnerabilities-fortinet-palo-alto" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23cisa-adds-four-exploited-vulnerabilities-fortinet-palo-alto" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/" target="_blank" rel="noopener">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html" target="_blank" rel="noopener">The Hacker News</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:1,&#34;freshness&#34;:0.481,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.943}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="microsoft-iis-active-exploitation-of-net-framework-rce-vulne" data-story="3502" data-severity="Critical" data-section="active_exploitation" data-rank="2" data-source="CISA">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Microsoft IIS: Active Exploitation of .NET Framework RCE Vulnerability</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-ransom">Ransomware</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="b b-">EPSS 11%</span><span class="sep">·</span><span class="b b-">19 outlets</span><span class="sep">·</span><span class="src">CISA</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr"><span class="nw">CVE-2026-142748</span> is a critical, unauthenticated RCE flaw in Microsoft IIS .NET Framework, now in CISA&#39;s KEV catalog.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Unit 42 analyzed <span class="nw">CVE-2026-142748</span>, a critical unauthenticated Remote Code Execution flaw in Microsoft IIS .NET Framework. CISA added this vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog due to evidence of active exploitation.</p>
+            <p><b>Why it matters.</b> This vulnerability allows unauthenticated attackers to execute code on affected systems. Remediation is required due to its inclusion in the KEV catalog.</p>
+            <p class="do"><b>Do this today</b> Prioritize patching for <span class="nw">CVE-2026-142748</span>.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Microsoft IIS .NET Framework</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-131530, CVE-2026-142748, CVE-2026-144435, &#43;4 more</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Thu 10 Dec</span>IIS Vulnerability (<span class="nw">CVE-2026-142748</span>): NemesIIS RCE Flaw</li><li><span class="t-date">Today</span>Microsoft IIS: Active Exploitation of .NET Framework RCE Vulnerability</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Read on CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="microsoft-iis-active-exploitation-of-net-framework-rce-vulne">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Microsoft%20IIS%3a%20Active%20Exploitation%20of%20.NET%20Framework%20RCE%20Vulnerability%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23microsoft-iis-active-exploitation-of-net-framework-rce-vulne" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23microsoft-iis-active-exploitation-of-net-framework-rce-vulne" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record" target="_blank" rel="noopener">The Record</a>, <a href="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/" target="_blank" rel="noopener">Unit 42</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:1,&#34;freshness&#34;:0.213,&#34;importance&#34;:1,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.95,&#34;total&#34;:0.876}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="microsoft-patches-1-300-flaws-exploitation-in-exchange-serve" data-story="3338" data-severity="Critical" data-section="active_exploitation" data-rank="3" data-source="Krebs on Security">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Microsoft Patches 1,300+ Flaws; Exploitation in Exchange Server Reported</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-">CVSS 9.3</span><span class="sep">·</span><span class="b b-">EPSS 58%</span><span class="sep">·</span><span class="b b-">9 outlets</span><span class="sep">·</span><span class="src">CISA via Krebs on Security</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 4</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Microsoft released major patches and warned of active exploitation targeting Exchange Server via OWA.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Microsoft released updates for over 1,300 vulnerabilities. Attackers are exploiting an unpatched cross-site scripting flaw in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.</p>
+            <p><b>Why it matters.</b> Exploitation of this flaw allows attackers to compromise mailboxes. CISA added <span class="nw">CVE-2026-145693</span> to the Known Exploited Vulnerabilities catalog.</p>
+            <p class="do"><b>Do this today</b> Apply the latest Microsoft security updates addressing <span class="nw">CVE-2026-145693</span> and <span class="nw">CVE-2026-42897</span>.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Exchange Server, Outlook Web Access</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-145693, CVE-2026-42897</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Tue 8 Dec</span>Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw</li><li><span class="t-date">Wed 9 Dec</span>Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw</li><li><span class="t-date">Thu 10 Dec</span>Microsoft Patches 1,300+ Flaws; Warns of Exchange Zero-Day Exploitation</li><li><span class="t-date">Today</span>Microsoft Patches 1,300+ Flaws; Exploitation in Exchange Server Reported</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog" target="_blank" rel="noopener">Read the original · CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="microsoft-patches-1-300-flaws-exploitation-in-exchange-serve">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Microsoft%20Patches%201%2c300%2b%20Flaws%3b%20Exploitation%20in%20Exchange%20Server%20Reported%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23microsoft-patches-1-300-flaws-exploitation-in-exchange-serve" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23microsoft-patches-1-300-flaws-exploitation-in-exchange-serve" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener" data-track="coverage">Krebs on Security</a>; also covered by <a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/" target="_blank" rel="noopener">BleepingComputer</a>, <a href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog" target="_blank" rel="noopener">CISA</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:1,&#34;freshness&#34;:0.064,&#34;importance&#34;:1,&#34;novelty&#34;:0.6,&#34;quality&#34;:1,&#34;total&#34;:0.866}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="cisco-asyncos-zero-day-rce-in-secure-email-gateway" data-story="3583" data-severity="Critical" data-section="active_exploitation" data-rank="4" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Cisco AsyncOS: Zero-day RCE in Secure Email Gateway</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">Sec via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">An actively exploited AsyncOS zero-day allows unauthenticated root command execution via crafted emails.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Cisco identified an actively exploited zero-day flaw in AsyncOS, tracked as <span class="nw">CVE-2026-131530</span>. The vulnerability exists due to insufficient protections in the email header parsing logic. Exploitation requires sending a maliciously crafted email containing hidden arbitrary code in SMTP headers.</p>
+            <p><b>Why it matters.</b> Successful exploitation allows unauthenticated attackers to execute arbitrary code with root privileges on the underlying operating system. CISA added this flaw to its list of actively exploited vulnerabilities.</p>
+            <p class="do"><b>Do this today</b> Patch SEG deployments to Anti-Spam engine version 3.13.3-118 or later, and restrict appliance access.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>SEG deployments running Anti-Spam engine versions earlier than 3.13.3-118</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW" target="_blank" rel="noopener">Read the original · Sec <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cisco-asyncos-zero-day-rce-in-secure-email-gateway">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Cisco%20AsyncOS%3a%20Zero-day%20RCE%20in%20Secure%20Email%20Gateway%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23cisco-asyncos-zero-day-rce-in-secure-email-gateway" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23cisco-asyncos-zero-day-rce-in-secure-email-gateway" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.543,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.757}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-vulnerability" data-track-section="vulnerability" aria-labelledby="h-vulnerability">
+            <h2 class="label" id="h-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="glibc-flaw-cve-2026-136270-allows-local-privilege-escalation" data-story="3546" data-severity="High" data-section="vulnerability" data-rank="6" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">glibc Flaw (<span class="nw">CVE-2026-136270</span>) Allows Local Privilege Escalation</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 7.8</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A long-standing flaw in glibc could allow local attackers to escalate privileges on Ubuntu and Debian.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A flaw in the GNU C Library (glibc) that has existed since November 2000 was disclosed. This vulnerability could allow a local attacker to gain elevated privileges via setuid programs. Fixed packages are available for Ubuntu and Debian.</p>
+            <p><b>Why it matters.</b> Since glibc is a core component of many Linux distributions, exploitation could lead to significant system compromise for local attackers.</p>
+            <p class="do"><b>Do this today</b> Apply available fixed packages for Ubuntu and Debian.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>glibc versions 2.2 through</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-136270</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Thu 10 Dec</span>glibc Flaw Allows Local Privilege Escalation on Ubuntu and Debian</li><li><span class="t-date">Today</span>glibc Flaw (<span class="nw">CVE-2026-136270</span>) Allows Local Privilege Escalation</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="glibc-flaw-cve-2026-136270-allows-local-privilege-escalation">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=glibc%20Flaw%20%28CVE-2026-136270%29%20Allows%20Local%20Privilege%20Escalation%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23glibc-flaw-cve-2026-136270-allows-local-privilege-escalation" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23glibc-flaw-cve-2026-136270-allows-local-privilege-escalation" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/26-year-old-linux-glibc-vulnerabilities/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.4,&#34;freshness&#34;:0.322,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.8,&#34;total&#34;:0.589}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="hashicorp-suspends-hcp-terraform-after-unauthorized-access-b" data-story="3384" data-severity="Medium" data-section="vulnerability" data-rank="8" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">HashiCorp Suspends HCP Terraform After Unauthorized Access Breach</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="b b-">5 outlets</span><span class="sep">·</span><span class="src">HashiCorp via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">HashiCorp suspended HCP Terraform services following unauthorized access and a compromise of GitHub bot accounts.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>HashiCorp suspended HCP Terraform cloud services after detecting unauthorized access. Separately, researchers found attackers compromised two HashiCorp GitHub bot accounts to steal credentials across multiple repositories.</p>
+            <p><b>Why it matters.</b> Stolen credentials reportedly included production and staging release keys, impacting infrastructure management tools. Self-managed deployments are stated to be unaffected by the HCP Terraform breach.</p>
+            <p class="do"><b>Do this today</b> Review logs for suspicious activity and pin Terraform dependencies using lock files.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>HCP Terraform cloud services</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844" target="_blank" rel="noopener">Read the original · HashiCorp <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="hashicorp-suspends-hcp-terraform-after-unauthorized-access-b">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=HashiCorp%20Suspends%20HCP%20Terraform%20After%20Unauthorized%20Access%20Breach%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23hashicorp-suspends-hcp-terraform-after-unauthorized-access-b" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23hashicorp-suspends-hcp-terraform-after-unauthorized-access-b" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969" target="_blank" rel="noopener">The Register</a>, <a href="https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html" target="_blank" rel="noopener">The Hacker News</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:0,&#34;freshness&#34;:0.076,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.578}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="arista-ng-firewall-command-injection-allows-rce-via-upload-e" data-story="3575" data-severity="High" data-section="vulnerability" data-rank="9" data-source="Zero Day Initiative">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Arista NG Firewall: Command Injection allows RCE via Upload Endpoint</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 7.2</span><span class="sep">·</span><span class="src">Zero Day Initiative</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Authentication is required for remote code execution via a command injection flaw in the upload endpoint.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A command injection vulnerability exists in the upload endpoint of Arista NG Firewall. This flaw allows an authenticated remote attacker to execute arbitrary code with root privileges.</p>
+            <p><b>Why it matters.</b> Exploitation grants root-level code execution on affected firewall installations.</p>
+            <p class="do"><b>Do this today</b> Apply the security advisory update from Arista.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Arista NG Firewall</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-136817</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="http://www.zerodayinitiative.com/advisories/ZDI-26-1250/" target="_blank" rel="noopener">Read on Zero Day Initiative <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="arista-ng-firewall-command-injection-allows-rce-via-upload-e">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Arista%20NG%20Firewall%3a%20Command%20Injection%20allows%20RCE%20via%20Upload%20Endpoint%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23arista-ng-firewall-command-injection-allows-rce-via-upload-e" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23arista-ng-firewall-command-injection-allows-rce-via-upload-e" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.4,&#34;freshness&#34;:0.489,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.547}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="citrix-netscaler-console-unauthenticated-rce-and-privilege-e" data-story="3630" data-severity="Medium" data-section="vulnerability" data-rank="11" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Citrix NetScaler Console: Unauthenticated RCE and Privilege Escalation Flaws</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">Citrix via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Two critical vulnerabilities in NetScaler Console allow unauthenticated code execution or local root escalation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Cloud Software Group released an update for two vulnerabilities in Citrix NetScaler Console and NetScaler Console Agent. <span class="nw">CVE-2026-141122</span> allows remote code execution without authentication. <span class="nw">CVE-2026-141123</span> permits a low-privileged user to gain root access via injection flaws.</p>
+            <p><b>Why it matters.</b> The unauthenticated flaw requires only network access to the Console IP. The privilege escalation flaw allows attackers who gain initial access to achieve the highest system privileges.</p>
+            <p class="do"><b>Do this today</b> Upgrade to NetScaler Console version 14.1-74.36 or later.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Citrix NetScaler Console version 14.1 builds earlier than 14.1-74.36</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697402" target="_blank" rel="noopener">Read the original · Citrix <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="citrix-netscaler-console-unauthenticated-rce-and-privilege-e">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Citrix%20NetScaler%20Console%3a%20Unauthenticated%20RCE%20and%20Privilege%20Escalation%20Flaws%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23citrix-netscaler-console-unauthenticated-rce-and-privilege-e" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23citrix-netscaler-console-unauthenticated-rce-and-privilege-e" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/citrix-netscaler-console-vulnerabilities/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.91,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.539}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        <section class="sec" id="watch" data-track-section="watch" aria-labelledby="h-watch">
+            <h2 class="label" id="h-watch">Worth watching</h2>
+            <ul class="videos">
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=sEza6FmOrVY" target="_blank" rel="noopener" data-video="sEza6FmOrVY" aria-label="Play: What Can We Do Right Now About Agentic Offensive AI Toolkits in the Wild?">
+                        <img src="https://i.ytimg.com/vi/sEza6FmOrVY/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Tool demo</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=sEza6FmOrVY" target="_blank" rel="noopener" data-track="video">What Can We Do Right Now About Agentic Offensive AI Toolkits in the Wild?</a>
+                        <span class="video-meta">Black Hills Information Security · 9 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=Eke_k_YRpM4" target="_blank" rel="noopener" data-video="Eke_k_YRpM4" aria-label="Play: DC35 Call for Artists">
+                        <img src="https://i.ytimg.com/vi/Eke_k_YRpM4/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Conference talk</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=Eke_k_YRpM4" target="_blank" rel="noopener" data-track="video">DC35 Call for Artists</a>
+                        <span class="video-meta">DEFCONConference · 9 Dec</span>
+                    </div>
+                </li>
+            
+            </ul>
+        </section>
+
+        
+        <section class="sec" id="s-malware_ransomware" data-track-section="malware_ransomware" aria-labelledby="h-malware_ransomware">
+            <h2 class="label" id="h-malware_ransomware">Malware &amp; Ransomware <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs" data-story="3603" data-severity="Medium" data-section="malware_ransomware" data-rank="15" data-source="Malwarebytes">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Lattice loader uses Deno to deliver RATs to Windows PCs</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">Malwarebytes</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Lattice loader uses Deno executables to deploy various malware, including Remote Access Trojans, on Windows systems.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Lattice is a multistage loader that distributes malware, including RATs, using various methods such as Deno scripts. One analyzed sample used a Deno executable to deliver the OverLord RAT. Persistence can be achieved via scheduled tasks, registry keys, or the Startup folder.</p>
+            <p><b>Why it matters.</b> Successful execution can grant attackers remote control, enabling screen viewing, file copying, and password capture on the compromised machine.</p>
+            <p class="do"><b>Do this today</b> Isolate affected PCs and check endpoint telemetry for Lattice indicators.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs" target="_blank" rel="noopener">Read on Malwarebytes <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Lattice%20loader%20uses%20Deno%20to%20deliver%20RATs%20to%20Windows%20PCs%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.636,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.457}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-threat_actor" data-track-section="threat_actor" aria-labelledby="h-threat_actor">
+            <h2 class="label" id="h-threat_actor">Threat Actors &amp; Campaigns <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="plume-castle-uses-flashhill-bootkit-and-coldstart-framework" data-story="3585" data-severity="High" data-section="threat_actor" data-rank="5" data-source="Google Threat Intelligence">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">PLUME CASTLE Uses FLASHHILL Bootkit and COLDSTART Framework</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Google Threat Intelligence</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">PRC-nexus actor PLUME CASTLE uses bootkits and memory-only malware for persistent, low-footprint espionage.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>PLUME CASTLE deployed custom malware, including the FLASHHILL bootkit on NetScaler appliances and the COLDSTART framework in memory on Windows servers. These tools allow persistence across reboots and evade standard EDR controls. The actor also exploited a SharePoint authentication bypass vulnerability.</p>
+            <p><b>Why it matters.</b> The combination of boot-level implants and fileless memory execution suggests long-term, high-stealth intelligence gathering operations. Standard patching or rebooting will not remove the threat actor&#39;s access.</p>
+            <p class="do"><b>Do this today</b> Hunt for evidence of FLASHHILL bootkit on NetScaler appliances and COLDSTART memory artifacts on Windows hosts.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Citrix NetScaler appliances, SharePoint servers, Windows servers</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/" target="_blank" rel="noopener">Read on Google Threat Intelligence <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="plume-castle-uses-flashhill-bootkit-and-coldstart-framework">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=PLUME%20CASTLE%20Uses%20FLASHHILL%20Bootkit%20and%20COLDSTART%20Framework%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23plume-castle-uses-flashhill-bootkit-and-coldstart-framework" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23plume-castle-uses-flashhill-bootkit-and-coldstart-framework" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.547,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.608}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="fortra-revokes-cobalt-strike-licenses-following-cyberattack" data-story="3419" data-severity="High" data-section="threat_actor" data-rank="7" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Fortra Revokes Cobalt Strike Licenses Following Cyberattack</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">5 outlets</span><span class="sep">·</span><span class="src">Fortra via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Fortra took the Cobalt Strike download server offline and revoked all licenses after citing an AI-driven cybersecurity event.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Fortra took the Cobalt Strike download server offline and revoked all license keys following an event described as an AI-driven cybersecurity event. The company disabled external-facing services for Cobalt Strike, Brand Protection, Suspicious Email Analysis, and Cloud Email Protection. Fortra stated it is investigating the cyberattack.</p>
+            <p><b>Why it matters.</b> The incident coincides with advisories regarding attackers using agentic offensive frameworks to automate cyberattacks against various networks.</p>
+            <p class="do"><b>Do this today</b> Migrate to Cobalt Strike 4.13.1 at the earliest convenience.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974" target="_blank" rel="noopener">Read the original · Fortra <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="fortra-revokes-cobalt-strike-licenses-following-cyberattack">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Fortra%20Revokes%20Cobalt%20Strike%20Licenses%20Following%20Cyberattack%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23fortra-revokes-cobalt-strike-licenses-following-cyberattack" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23fortra-revokes-cobalt-strike-licenses-following-cyberattack" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353" target="_blank" rel="noopener">The Register</a>, <a href="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack" target="_blank" rel="noopener">Dark Reading</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:0,&#34;freshness&#34;:0.135,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.583}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="plume-castle-group-uses-flashhill-and-coldstart-malware-for" data-story="3631" data-severity="High" data-section="threat_actor" data-rank="10" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">PLUME CASTLE Group Uses FLASHHILL and COLDSTART Malware for Espionage</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A China-nexus group used bootkits and in-memory malware for long-term, low-footprint espionage.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The group used FLASHHILL, a bootkit replacing /flash/boot/loader on Citrix NetScaler appliances, to maintain persistence. They also deployed COLDSTART, a memory-only .NET framework, on SharePoint and IIS hosts.</p>
+            <p><b>Why it matters.</b> The techniques used allow implants to survive patching, resets, and endpoint detection tools, indicating advanced, persistent threat activity targeting intellectual property.</p>
+            <p class="do"><b>Do this today</b> Audit ns.conf for hidden policies and rotate ASP.NET machine keys.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Citrix NetScaler appliances, SharePoint, IIS hosts, Domain Controllers</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://gbhackers.com/flashhill-and-coldstart-malware/" target="_blank" rel="noopener">Read on GBHackers <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="plume-castle-group-uses-flashhill-and-coldstart-malware-for">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=PLUME%20CASTLE%20Group%20Uses%20FLASHHILL%20and%20COLDSTART%20Malware%20for%20Espionage%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23plume-castle-group-uses-flashhill-and-coldstart-malware-for" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23plume-castle-group-uses-flashhill-and-coldstart-malware-for" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.914,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.539}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="caspian-raven-targets-energy-and-defense-sectors-in-cyber-es" data-story="3548" data-severity="High" data-section="threat_actor" data-rank="12" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Caspian Raven Targets Energy and Defense Sectors in Cyber Espionage</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A Russian state-aligned group, Caspian Raven, is targeting critical infrastructure in the Caspian region for email theft.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Caspian Raven, a Russian-speaking, likely state-aligned actor, is conducting a cyber espionage campaign. The group is targeting energy, defense, aviation, and government organizations across Central Asia and the Caucasus. The activity involves stealing Microsoft Exchange mail.</p>
+            <p><b>Why it matters.</b> Defenders should assume exposure of sensitive communications from critical infrastructure sectors. The group utilizes password spraying and spear-phishing techniques.</p>
+            <p class="do"><b>Do this today</b> Review logs for password spraying attempts against internet-facing Fortinet FortiGate firewalls and SSL VPN gateways.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Energy, defense, government, and aviation organizations in Central Asia and the Caucasus</dd>
+                
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Thu 10 Dec</span>Caspian Raven Group Targets Central Asia Entities in Espionage Campaign</li><li><span class="t-date">Today</span>Caspian Raven Targets Energy and Defense Sectors in Cyber Espionage</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="caspian-raven-targets-energy-and-defense-sectors-in-cyber-es">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Caspian%20Raven%20Targets%20Energy%20and%20Defense%20Sectors%20in%20Cyber%20Espionage%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23caspian-raven-targets-energy-and-defense-sectors-in-cyber-es" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23caspian-raven-targets-energy-and-defense-sectors-in-cyber-es" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/caspian-raven-cyberattacks/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0,&#34;freshness&#34;:0.346,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.8,&#34;total&#34;:0.492}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-breach_incident" data-track-section="breach_incident" aria-labelledby="h-breach_incident">
+            <h2 class="label" id="h-breach_incident">Breaches &amp; Incidents <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="cyberattacks-target-us-state-unemployment-systems-flagging-f" data-story="3617" data-severity="Medium" data-section="breach_incident" data-rank="13" data-source="Malwarebytes">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Cyberattacks Target US State Unemployment Systems, Flagging Fraudulent Claims</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">Malwarebytes</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">At least 17 US states experienced cyberattacks on unemployment systems, leading to fraudulent claims and account changes.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Cyberattacks impacted unemployment insurance systems across at least 17 US states. Reports detail spikes in claims filed under deceased individuals&#39; names and unusual modifications to claimant bank and email details.</p>
+            <p><b>Why it matters.</b> Attackers may be using stolen identities to file fraudulent claims, potentially redirecting benefits or causing service disruption.</p>
+            <p class="do"><b>Do this today</b> Monitor official state unemployment agency websites and disregard links in unsolicited emails or texts regarding benefit verification.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Unemployment systems in at least 17 US states</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states" target="_blank" rel="noopener">Read on Malwarebytes <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cyberattacks-target-us-state-unemployment-systems-flagging-f">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Cyberattacks%20Target%20US%20State%20Unemployment%20Systems%2c%20Flagging%20Fraudulent%20Claims%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23cyberattacks-target-us-state-unemployment-systems-flagging-f" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23cyberattacks-target-us-state-unemployment-systems-flagging-f" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.708,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.464}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-research_technique" data-track-section="research_technique" aria-labelledby="h-research_technique">
+            <h2 class="label" id="h-research_technique">Research &amp; Techniques <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="check-point-research-multi-agent-ai-system-failure-modes" data-story="3605" data-severity="Info" data-section="research_technique" data-rank="14" data-source="Check Point Research">
+    <details>
+        <summary>
+            <i class="dot sev-Info" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Check Point Research: Multi-Agent AI System Failure Modes</span>
+                <span class="meta"><span class="sev-text sev-Info">Info</span><span class="sep">·</span><span class="src">Check Point Research</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Securing interconnected AI agents requires evaluating collective behavior, as individual agent security is insufficient.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Check Point Research identified 10 failure modes when AI agents interact, even if each agent passes individual authentication and authorization checks. Legitimate interactions can cause unsafe behaviors to propagate across the system.</p>
+            <p><b>Why it matters.</b> Defenders must assess the collective outcome of multi-agent systems, not just the security posture of individual components.</p>
+            <p class="do"><b>Do this today</b> Implement monitoring for behavioral patterns across groups of AI agents, focusing on architectural paths that enable failure.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/" target="_blank" rel="noopener">Read on Check Point Research <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="check-point-research-multi-agent-ai-system-failure-modes">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Check%20Point%20Research%3a%20Multi-Agent%20AI%20System%20Failure%20Modes%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23check-point-research-multi-agent-ai-system-failure-modes" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f11%2f%23check-point-research-multi-agent-ai-system-failure-modes" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.639,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.462}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        
+
+
+        
+        <section class="sec" id="cves" data-track-section="cves" aria-labelledby="h-cves">
+            <h2 class="label" id="h-cves">CVE spotlight</h2>
+            <table class="cve-table">
+                <thead><tr><th scope="col">CVE</th><th scope="col">Affects</th><th scope="col" class="num">CVSS</th><th scope="col" class="num">EPSS</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858" target="_blank" rel="noopener" data-track="cve">CVE-2026-136858</a></td>
+                    <td data-label="Affects"><span class="cve-product">JetBrains TeamCity</span><span class="cve-desc">In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.1</span></td>
+                    <td data-label="EPSS" class="num">2%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 13 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577" target="_blank" rel="noopener" data-track="cve">CVE-2026-147577</a></td>
+                    <td data-label="Affects"><span class="cve-product">Fortinet FortiAnalyzer and FortiManager</span><span class="cve-desc">Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute …</span></td>
+                    <td data-label="CVSS" class="num">—</td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 13 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342" target="_blank" rel="noopener" data-track="cve">CVE-2026-0342</a></td>
+                    <td data-label="Affects"><span class="cve-product">Palo Alto Networks PAN-OS</span><span class="cve-desc">Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an u…</span></td>
+                    <td data-label="CVSS" class="num">—</td>
+                    <td data-label="EPSS" class="num">—</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 24 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-105519" target="_blank" rel="noopener" data-track="cve">CVE-2026-105519</a></td>
+                    <td data-label="Affects"><span class="cve-product">Microsoft Windows</span><span class="cve-desc">Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unaut…</span></td>
+                    <td data-label="CVSS" class="num">—</td>
+                    <td data-label="EPSS" class="num">—</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 13 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748" target="_blank" rel="noopener" data-track="cve">CVE-2026-142748</a></td>
+                    <td data-label="Affects"><span class="cve-product">Microsoft .NET Framework</span><span class="cve-desc">Improper control of generation of code (&#39;code injection&#39;) in .NET Framework allows an unauthorized attacker to execute code over a network.</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.8</span></td>
+                    <td data-label="EPSS" class="num">9%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 12 Dec</span><span class="ransom">ransomware</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717" target="_blank" rel="noopener" data-track="cve">CVE-2026-145717</a></td>
+                    <td data-label="Affects"><span class="cve-product">F5 BIG-IP APM</span><span class="cve-desc">When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote cod…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.8</span></td>
+                    <td data-label="EPSS" class="num">4%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 12 Dec</span></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </section>
+        
+
+        
+        <section class="sec quiz-sec" id="quiz" data-track-section="quiz" aria-labelledby="h-quiz">
+            <h2 class="label" id="h-quiz">Quiz</h2>
+            
+            <div class="reveal" data-quiz-date="2026-12-10" data-answer="0">
+                <p class="small-label">Yesterday's answer</p>
+                <p class="q">According to the provided report, what is the mechanism by which the NemesIIS vulnerability (<span class="nw">CVE-2026-142748</span>) can be exploited?</p>
+                <p class="answer"><span class="check" aria-hidden="true">✓</span> unauthenticated attackers to execute code remotely by targeting ASP.NET machine keys</p>
+                <p class="explain">The story explicitly states that the flaw allows unauthenticated attackers to execute code remotely by targeting ASP.NET machine keys.</p>
+                <div class="result-row" id="quiz-result-row" hidden>
+                    <p class="result" id="quiz-result"></p>
+                    <button class="text-btn copy-result" id="copy-result" type="button">Copy result</button>
+                </div>
+            </div>
+            
+            
+            <div class="quiz" data-quiz-date="2026-12-11">
+                <p class="small-label">Today's question</p>
+                <p class="q" id="quiz-q">Which specific vulnerabilities listed in the story are affected by <span class="nw">CVE-2026-147577</span>?</p>
+                <ol class="options" aria-labelledby="quiz-q">
+                    <li><button class="option" type="button" data-index="0"><span class="opt-key">A</span><span>Palo Alto PAN-OS</span></button></li><li><button class="option" type="button" data-index="1"><span class="opt-key">B</span><span>FortiManager and FortiAnalyzer</span></button></li><li><button class="option" type="button" data-index="2"><span class="opt-key">C</span><span>Microsoft Windows</span></button></li><li><button class="option" type="button" data-index="3"><span class="opt-key">D</span><span>JetBrains TeamCity</span></button></li>
+                </ol>
+                <p class="locked" id="quiz-locked" hidden>Locked in. The answer is in tomorrow's brief.</p>
+                <p class="score" id="quiz-score" hidden></p>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="sec" id="week" data-track-section="week" aria-labelledby="h-week">
+            <h2 class="label" id="h-week">The week in review</h2>
+            <ul class="week">
+            <li><a href="../../../2026/12/07/"><span class="w-day">Monday</span><span class="w-head">N-able N-central Vulnerability Exploited for Root Access</span></a></li><li><a href="../../../2026/12/08/"><span class="w-day">Tuesday</span><span class="w-head">Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw</span></a></li><li><a href="../../../2026/12/09/"><span class="w-day">Wednesday</span><span class="w-head">Microsoft Issues Mitigation for Exploited Exchange Server XSS Flaw</span></a></li><li><a href="../../../2026/12/10/"><span class="w-day">Thursday</span><span class="w-head">IIS Vulnerability (<span class="nw">CVE-2026-142748</span>): NemesIIS RCE Flaw</span></a></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="tomorrow" data-track-section="tomorrow" aria-labelledby="h-tomorrow">
+            <h2 class="label" id="h-tomorrow">On the radar tomorrow</h2>
+            <ul class="radar">
+            <li class="radar-deadline"><span class="when">KEV deadline tomorrow</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131530" target="_blank" rel="noopener" data-track="radar">CVE-2026-131530 · Cisco Secure Email Gateway</a></span></li><li class="radar-deadline"><span class="when">KEV deadline tomorrow</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142748" target="_blank" rel="noopener" data-track="radar">CVE-2026-142748 · Microsoft .NET Framework</a></span></li><li class="radar-ctf"><span class="when">CTF starts Fri 12:00 UTC</span><span class="what"><a href="https://ctftime.org/event/3367" target="_blank" rel="noopener" data-track="radar">niteCTF 2026</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/" target="_blank" rel="noopener" data-track="radar">Anthropic, OpenAI confirm flaws in cryptography securing the internet</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/" target="_blank" rel="noopener" data-track="radar">New macOS malware hides remote access behind virtual display</a></span></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="also" data-track-section="also" aria-labelledby="h-also">
+            <h2 class="label" id="h-also">Also worth your time</h2>
+            <div class="tabs" role="tablist" aria-label="Also worth your time">
+                <button class="tab" type="button" role="tab" id="tab-exploits" aria-controls="panel-exploits" aria-selected="true" tabindex="0">Exploits</button><button class="tab" type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">Tools</button><button class="tab" type="button" role="tab" id="tab-podcasts" aria-controls="panel-podcasts" aria-selected="false" tabindex="-1">Podcasts</button>
+            </div>
+            
+            <div class="panel active" id="panel-exploits" role="tabpanel" aria-labelledby="tab-exploits">
+                <h3 class="panel-title">Exploits</h3>
+                <ul class="side-list">
+                <li><a href="https://www.exploit-db.com/exploits/52705" target="_blank" rel="noopener" data-track="exploits">Ruflo MCP Bridge 3.16.2 - &#39;RufRoot&#39; Unauthenticated Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52704" target="_blank" rel="noopener" data-track="exploits">PHP &amp;gt; 5.4 - &#39;PHP2Shell&#39; Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52703" target="_blank" rel="noopener" data-track="exploits">pizzafy-1.0 - SQL Injection (SQLi)</a><span class="side-meta">WebApps</span></li><li><a href="https://www.exploit-db.com/exploits/52701" target="_blank" rel="noopener" data-track="exploits">South River Technologies Titan MFT Server 26.0.0 - Code Execution</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52700" target="_blank" rel="noopener" data-track="exploits">Synametrics Syncrify 6.2 - Command Execution</a><span class="side-meta">Remote</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools">
+                <h3 class="panel-title">Tools</h3>
+                <ul class="side-list">
+                <li><a href="https://github.com/Aenvo/MuseLink" target="_blank" rel="noopener" data-track="tools">Aenvo/MuseLink</a><span class="side-meta">New · 636 stars in 17 days · Web &amp; AppSec · Rust</span><span class="side-desc">Provides secure, granular remote file access and command execution between a remote service and local machines.</span></li><li><a href="https://github.com/therandomsecurityguy/aperture" target="_blank" rel="noopener" data-track="tools">therandomsecurityguy/aperture</a><span class="side-meta">New · 155 stars in 8 days · Detection &amp; response · Go</span><span class="side-desc">Provides observability into AI agent activity, tracking execution, reach, and actions across endpoints.</span></li><li><a href="https://github.com/PeterPotter1980/FindMe" target="_blank" rel="noopener" data-track="tools">PeterPotter1980/FindMe</a><span class="side-meta">New · 67 stars in 7 days · OSINT</span><span class="side-desc">Aggregates publicly available personal information from multiple sources for comprehensive digital footprint assessment.</span></li><li><a href="https://github.com/MehaanM/Operation-Phantom32" target="_blank" rel="noopener" data-track="tools">MehaanM/Operation-Phantom32</a><span class="side-meta">New · 240 stars in 26 days · Network · C</span><span class="side-desc">Provides a comprehensive, self-contained firmware platform for conducting wireless security assessments on owned hardwar…</span></li><li><a href="https://github.com/Fanqi89/dsh-safe-anything" target="_blank" rel="noopener" data-track="tools">Fanqi89/dsh-safe-anything</a><span class="side-meta">New · 30 stars in 6 days · AI security · JavaScript</span><span class="side-desc">Scans codebases for vulnerabilities, leaked secrets, and unsafe configurations across multiple languages and dependencie…</span></li><li><a href="https://github.com/smile178998/CyberStrikeAI" target="_blank" rel="noopener" data-track="tools">smile178998/CyberStrikeAI</a><span class="side-meta">New · 35 stars in 15 days · AI security · Go</span><span class="side-desc">Orchestrates security actions by connecting planning, execution, evidence, and human oversight in an auditable workspace…</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-podcasts" role="tabpanel" aria-labelledby="tab-podcasts">
+                <h3 class="panel-title">Podcasts</h3>
+                <ul class="side-list">
+                <li><a href="https://darknetdiaries.com/episode/183/" target="_blank" rel="noopener" data-track="podcasts">183: S1REN</a><span class="side-meta">Darknet Diaries · 01:04:46</span></li><li><a href="https://risky.biz/RB863/" target="_blank" rel="noopener" data-track="podcasts">Risky Business #863 -- Live from the apocalypse</a><span class="side-meta">Risky Business · 1:03:21</span></li><li><a href="https://twit.tv/shows/security-now/episodes/1108" target="_blank" rel="noopener" data-track="podcasts">SN 1108: P-256: An Obituary - Elliptic Curve Exposed</a><span class="side-meta">Security Now · 2:43:28</span></li><li><a href="https://isc.sans.edu/podcastdetail/10214" target="_blank" rel="noopener" data-track="podcasts">NemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)</a><span class="side-meta">SANS Internet Storm Center · 6:39</span></li>
+                </ul>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="finally" id="finally" data-track-section="finally" aria-labelledby="h-finally">
+            <h2 class="label" id="h-finally">And finally</h2>
+            <div class="finally-body">
+                <p class="finally-head"><a href="https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images" target="_blank" rel="noopener" data-track="finally">Dolos AI Attack Hides Malicious Instructions Inside Images</a></p>
+                <p class="finally-blurb">The &#39;Dolos&#39; threat vector uses steganography to hide malicious instructions within images for AI attacks. This represents an obfuscated phase of prompt-injection-style attacks.</p>
+                <p class="finally-src">Dark Reading</p>
+            </div>
+        </section>
+        
+
+        <section class="done" id="done" aria-label="End of today's brief">
+            <p class="done-kicker">End of No. 290</p>
+            <p class="done-title" id="done-title">That's today's brief.</p>
+            <p class="done-sum" id="done-sum" hidden></p>
+            <p class="done-next"><b>Coming up</b><span>KEV deadline tomorrow: CVE-2026-131530 · Cisco Secure Email Gateway</span></p>
+            <p class="done-sub" id="countdown" data-next="2026-12-12T01:00:00Z">The next brief lands at 06:30 IST.</p>
+            
+            <nav class="edition-nav" aria-label="Other briefs">
+                <a href="../../../2026/12/10/" rel="prev">← Thu 10 Dec</a>
+                <a href="../../../archive/">All briefs</a>
+                <span></span>
+            </nav>
+        </section>
+    </article>
+</div>
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="wordmark small" href="../../../">PwnSpectrum</a>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="../../../">Today</a>
+            <a href="../../../archive/">Archive</a>
+            <a href="https://forms.gle/RcsGHJHpb761EZA38" target="_blank" rel="noopener">Send a tip</a>
+            <a href="https://x.com/IamLucif3r_" target="_blank" rel="noopener">X</a>
+            <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/iamlucif3r" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <p>Curated by <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">Anmol Singh Yadav</a>. Stories come from public sources and are summarised by a local model; always check the original before acting.</p>
+    </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<dialog class="keys" id="keys">
+    <form method="dialog">
+        <h2>Keyboard shortcuts</h2>
+        <dl>
+            <dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next / previous story</dd>
+            <dt><kbd>o</kbd> or <kbd>Enter</kbd></dt><dd>Open / close story</dd>
+            <dt><kbd>v</kbd></dt><dd>Read the source in a new tab</dd>
+            <dt><kbd>e</kbd></dt><dd>Expand / collapse all</dd>
+            <dt><kbd>/</kbd></dt><dd>Search</dd>
+            <dt><kbd>d</kbd></dt><dd>Light / dark theme</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Close</dd>
+        </dl>
+        <button class="text-btn" value="close">Close</button>
+    </form>
+</dialog>
+<script src="../../../assets/site.js?v=931cd2608a" defer></script>
+</body>
+</html>
