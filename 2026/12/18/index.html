@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (CVE-2026-131524) · PwnSpectrum 18 Dec</title>
+    <meta name="description" content="Daily cybersecurity brief for 18 Dec 2026: Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (CVE-2026-131524); Oracle Database: Unauthenticated RCE via XML DB Authorization Parsing; Redis Development Infrastructure Compromised; Credentials and Backups Exposed.">
+    <link rel="canonical" href="https://feed.anmolsinghyadav.com/2026/12/18/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1014" media="(prefers-color-scheme: dark)">
+    <meta property="og:site_name" content="PwnSpectrum">
+    <meta property="og:title" content="Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (CVE-2026-131524) · PwnSpectrum 18 Dec">
+    <meta property="og:description" content="Daily cybersecurity brief for 18 Dec 2026: Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (CVE-2026-131524); Oracle Database: Unauthenticated RCE via XML DB Authorization Parsing; Redis Development Infrastructure Compromised; Credentials and Backups Exposed.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://feed.anmolsinghyadav.com/2026/12/18/">
+    <meta property="og:image" content="https://feed.anmolsinghyadav.com/2026/12/18/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IamLucif3r_">
+    <meta name="twitter:title" content="Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (CVE-2026-131524) · PwnSpectrum 18 Dec">
+    <meta name="twitter:description" content="Daily cybersecurity brief for 18 Dec 2026: Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (CVE-2026-131524); Oracle Database: Unauthenticated RCE via XML DB Authorization Parsing; Redis Development Infrastructure Compromised; Credentials and Backups Exposed.">
+    <meta name="twitter:image" content="https://feed.anmolsinghyadav.com/2026/12/18/og.png">
+    <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400..500&display=swap">
+    <link rel="stylesheet" href="../../../assets/site.css?v=931cd2608a">
+    <script>
+        (function () {
+            var d = document.documentElement; d.classList.add('js');
+            try { var t = localStorage.getItem('pwn_theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+        })();
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","author":{"@type":"Person","name":"Anmol Singh Yadav","url":"https://www.linkedin.com/in/anmolsinghyadav/"},"dateModified":"2026-12-18T04:54:37Z","datePublished":"2026-12-18","description":"Defenders should prioritize patching Cisco ASA/FTD for unauthenticated RCE. Additionally, address the Oracle Database XML DB vulnerability and monitor for exposure related to the compromised Redis development infrastructure.","hasPart":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (CVE-2026-131524)","position":1,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2"},{"@type":"ListItem","name":"SAP NetWeaver: Exploitation of CVE-2026-120017 Missing Authentication Flaw","position":2,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#sap-netweaver-exploitation-of-cve-2026-120017-missing-authen"},{"@type":"ListItem","name":"CISA Adds Three Exploited Vulnerabilities to KEV Catalog","position":3,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#cisa-adds-three-exploited-vulnerabilities-to-kev-catalog"},{"@type":"ListItem","name":"CISA Adds VMware and ONLYOFFICE Flaws to KEV Catalog","position":4,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#cisa-adds-vmware-and-onlyoffice-flaws-to-kev-catalog"},{"@type":"ListItem","name":"Oracle Database: Unauthenticated RCE via XML DB Authorization Parsing","position":5,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#oracle-database-unauthenticated-rce-via-xml-db-authorization"},{"@type":"ListItem","name":"Siemens SICAM FCM Configurator Directory Traversal Vulnerability","position":6,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#siemens-sicam-fcm-configurator-directory-traversal-vulnerabi"},{"@type":"ListItem","name":"GitLab Patches ExifTool Flaw Allowing Arbitrary Perl Code Execution","position":7,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#gitlab-patches-exiftool-flaw-allowing-arbitrary-perl-code-ex"},{"@type":"ListItem","name":"Linux Kernel Dirty Wrap (CVE-2026-145930) Allows Unprivileged Root Gain","position":8,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#linux-kernel-dirty-wrap-cve-2026-145930-allows-unprivileged"},{"@type":"ListItem","name":"Candiru-Linked Exploit Targeted WeChat Android via Friend Requests","position":9,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#candiru-linked-exploit-targeted-wechat-android-via-friend-re"},{"@type":"ListItem","name":"DEUTZ SerDia Update Mechanism Compromised for Credential Theft","position":10,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#deutz-serdia-update-mechanism-compromised-for-credential-the"},{"@type":"ListItem","name":"Redis Development Infrastructure Compromised; Credentials and Backups Exposed","position":11,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#redis-development-infrastructure-compromised-credentials-and"},{"@type":"ListItem","name":"Abbott: Data Breach and Class 1 Device Recall Reported","position":12,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#abbott-data-breach-and-class-1-device-recall-reported"},{"@type":"ListItem","name":"Alberta Province Reports Data Theft Following Cyberattack","position":13,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#alberta-province-reports-data-theft-following-cyberattack"},{"@type":"ListItem","name":"Abbott Cyberattack Reportedly Impacts Cancer Diagnostics Business","position":14,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#abbott-cyberattack-reportedly-impacts-cancer-diagnostics-bus"},{"@type":"ListItem","name":"AI Agent Supply Chain Attack Vector Targets Fortune 500 Firms","position":15,"url":"https://feed.anmolsinghyadav.com/2026/12/18/#ai-agent-supply-chain-attack-vector-targets-fortune-500-firm"}]},"headline":"PwnSpectrum daily cybersecurity brief — 18 December 2026","image":"https://feed.anmolsinghyadav.com/2026/12/18/og.png","publisher":{"@type":"Organization","name":"PwnSpectrum","url":"https://feed.anmolsinghyadav.com"},"url":"https://feed.anmolsinghyadav.com/2026/12/18/"}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N9ZF36FC9M"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N9ZF36FC9M');</script>
+</head>
+<body data-edition="2026-12-18">
+<a class="skip" href="#main">Skip to the brief</a>
+<header class="bar">
+    <div class="bar-inner">
+        <a class="wordmark" href="../../../" aria-label="PwnSpectrum home">PwnSpectrum</a>
+        <p class="bar-meta" aria-live="polite"><span class="bar-date">Fri 18 Dec</span><span class="bar-read" id="bar-read" hidden></span></p>
+        <div class="bar-actions">
+            <button class="icon-btn" id="search-btn" type="button" aria-label="Search stories" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            </button>
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme" aria-keyshortcuts="d">
+                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+            </button>
+            <button class="icon-btn only-fine" id="keys-btn" type="button" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+            </button>
+        </div>
+    </div>
+    <div class="scroll-line" aria-hidden="true"><span id="scroll-line"></span></div>
+    <div class="search" id="search" hidden>
+        <div class="search-inner">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="search-input" type="search" placeholder="Search today's stories" aria-label="Search today's stories" autocomplete="off" spellcheck="false">
+            <span class="search-count" id="search-count" aria-live="polite"></span>
+            <button class="text-btn" id="search-close" type="button">Close</button>
+        </div>
+    </div>
+</header>
+
+
+<main id="main" class="page">
+<div class="layout">
+    <nav class="rail" aria-label="Sections">
+        <ol class="rail-list">
+            <li><a href="#top3">Top stories</a></li>
+            <li><a href="#editor">From the editor</a></li>
+            <li><a href="#s-active_exploitation">Actively Exploited<span class="n">4</span></a></li><li><a href="#s-vulnerability">Vulnerabilities &amp; Patches<span class="n">4</span></a></li><li><a href="#watch">Worth watching</a></li><li><a href="#s-malware_ransomware">Malware &amp; Ransomware<span class="n">2</span></a></li><li><a href="#s-breach_incident">Breaches &amp; Incidents<span class="n">4</span></a></li><li><a href="#s-research_technique">Research &amp; Techniques<span class="n">1</span></a></li>
+            
+            <li><a href="#cves">CVE spotlight</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#week">The week in review</a></li>
+            <li><a href="#tomorrow">Tomorrow</a></li>
+            <li><a href="#also">Also worth your time</a></li>
+            <li><a href="#finally">And finally</a></li>
+        </ol>
+        <p class="rail-hint only-fine">Press <kbd>j</kbd> <kbd>k</kbd> to move, <kbd>?</kbd> for all keys</p>
+    </nav>
+
+    <article class="brief">
+        <header class="masthead">
+            <div class="np-top">
+                <p class="kicker">The daily cybersecurity brief</p>
+                <p class="issue">No. 296</p>
+            </div>
+            <h1 class="date"><time datetime="2026-12-18">Friday, 18 December 2026</time></h1>
+            <p class="dateline">
+                <span>15 stories</span>
+                <span class="crit-count">4 critical</span>
+                <span>6 min read</span>
+                <span>Updated 10:19 IST</span>
+            </p>
+            <p class="new-banner" id="new-banner" hidden></p>
+        </header>
+
+        
+        <section class="top3" id="top3" data-track-section="top3" aria-labelledby="top3-h">
+            <h2 class="sr-only" id="top3-h">Top stories</h2>
+            <ol class="top3-list">
+            
+                <li data-story="3953">
+                    <a class="top3-item" href="#cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2" data-open="cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2">
+                        <span class="top3-num" aria-hidden="true">01</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Critical" aria-hidden="true"></i><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span>KEV<span class="sep">·</span>CVSS 10.0<span class="sep">·</span>6 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (<span class="nw">CVE-2026-131524</span>)</span>
+                            <span class="top3-tldr">Unauthenticated RCE exists in Cisco ASA/FTD VPN web server, allowing root code execution.</span>
+                            <span class="top3-do"><b>Do this today</b> Upgrade affected devices to a fixed software release.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3886">
+                    <a class="top3-item" href="#oracle-database-unauthenticated-rce-via-xml-db-authorization" data-open="oracle-database-unauthenticated-rce-via-xml-db-authorization">
+                        <span class="top3-num" aria-hidden="true">02</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="sep">·</span>CVSS 9.8<span class="sep">·</span>4 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Oracle Database: Unauthenticated RCE via XML DB Authorization Parsing</span>
+                            <span class="top3-tldr">An unauthenticated remote code execution vulnerability exists in Oracle Database&#39;s XML DB component.</span>
+                            <span class="top3-do"><b>Do this today</b> Apply the security update issued by Oracle.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="3924">
+                    <a class="top3-item" href="#redis-development-infrastructure-compromised-credentials-and" data-open="redis-development-infrastructure-compromised-credentials-and">
+                        <span class="top3-num" aria-hidden="true">03</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="sep">·</span>5 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Redis Development Infrastructure Compromised; Credentials and Backups Exposed</span>
+                            <span class="top3-tldr">Attackers gained unauthorized access to Redis development systems, exposing credentials and customer database backups.</span>
+                            <span class="top3-do"><b>Do this today</b> Remove the old trusted package signing key and configure the replacement key for Redis installations via official APT and RPM repositories.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+            </ol>
+        </section>
+        
+
+        <aside class="glance" aria-labelledby="glance-h">
+            <h2 class="glance-h" id="glance-h">At a glance</h2>
+            
+            <div class="g-block g-nod">
+                <p class="g-label">Number of the day</p>
+                <p class="nod-value">10.0</p>
+                <p class="nod-cap">Highest CVSS score in today&#39;s brief: Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (<span class="nw">CVE-2026-131524</span>)</p>
+                <a class="nod-src" href="#cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2" data-open="cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2">From: BleepingComputer ↓</a>
+            </div>
+            
+            <div class="g-block g-threat meter-HIGH" title="Threat level compared with the last 30 briefs">
+                <p class="g-label">Threat level</p>
+                <div class="meter meter-HIGH">
+                    <span class="meter-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                    <span class="meter-value">high</span>
+                </div>
+                
+                <div class="spark">
+                    <svg viewBox="0 0 240 40" role="img" aria-label="Threat level over the last 29 briefs">
+                        <line class="spark-base" x1="2" y1="20" x2="238" y2="20"/>
+                        <polyline points="2.0,28.0 10.1,28.0 18.3,20.0 26.4,20.0 34.6,20.0 42.7,36.0 50.8,4.0 59.0,12.0 67.1,4.0 75.2,4.0 83.4,20.0 91.5,36.0 99.7,36.0 107.8,28.0 115.9,20.0 124.1,28.0 132.2,28.0 140.3,20.0 148.5,20.0 156.6,28.0 164.8,20.0 172.9,28.0 181.0,20.0 189.2,28.0 197.3,20.0 205.4,36.0 213.6,36.0 221.7,20.0 229.9,20.0 238.0,12.0"/>
+                        <circle class="spark-now" cx="237.99999999999997" cy="12" r="3.5"/>
+                    </svg>
+                    <p class="spark-axis"><span>29 briefs ago</span><span>Today</span></p>
+                </div>
+                
+            </div>
+            
+            <div class="g-block g-mix">
+                <p class="g-label">Today's mix</p>
+                <div class="mix-bar" aria-hidden="true"><i class="sev-Critical" style="flex-grow: 4"></i><i class="sev-High" style="flex-grow: 10"></i><i class="sev-Info" style="flex-grow: 1"></i></div>
+                <ul class="mix-legend"><li><i class="dot sev-Critical" aria-hidden="true"></i><b>4</b> critical</li><li><i class="dot sev-High" aria-hidden="true"></i><b>10</b> high</li><li><i class="dot sev-Info" aria-hidden="true"></i><b>1</b> info</li></ul>
+            </div>
+            
+            <div class="g-block g-you" id="g-you" data-minutes="6" hidden>
+                <p class="g-label">Your brief</p>
+                <p id="you-text"></p>
+                <div class="you-bar" aria-hidden="true"><span id="you-bar"></span></div>
+            </div>
+        </aside>
+
+        
+        <section class="lede" id="editor" aria-labelledby="h-editor">
+            <h2 class="label" id="h-editor">From the editor</h2>
+            <p class="note">Defenders should prioritize patching Cisco ASA/FTD for unauthenticated RCE. Additionally, address the Oracle Database XML DB vulnerability and monitor for exposure related to the compromised Redis development infrastructure.</p>
+            <p class="byline"><img src="../../../assets/editor.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>Anmol Singh Yadav</b>Editor, PwnSpectrum</span></p>
+        </section>
+        
+
+        <nav class="index" aria-label="Jump to section">
+            <a href="#s-active_exploitation">Actively Exploited <span class="n">4</span></a><a href="#s-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></a><a href="#watch">Watch</a><a href="#s-malware_ransomware">Malware &amp; Ransomware <span class="n">2</span></a><a href="#s-breach_incident">Breaches &amp; Incidents <span class="n">4</span></a><a href="#s-research_technique">Research &amp; Techniques <span class="n">1</span></a>
+            
+            <a href="#cves">CVEs</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#tomorrow">Tomorrow</a>
+        </nav>
+
+        <p class="no-results" id="no-results" hidden>No stories match your search.</p>
+
+        
+        
+        <section class="sec" id="s-active_exploitation" data-track-section="active_exploitation" aria-labelledby="h-active_exploitation">
+            <h2 class="label" id="h-active_exploitation">Actively Exploited <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2" data-story="3953" data-severity="Critical" data-section="active_exploitation" data-rank="1" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Cisco ASA/FTD: Max-Severity RCE Vulnerability Exploited (<span class="nw">CVE-2026-131524</span>)</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-">CVSS 10.0</span><span class="sep">·</span><span class="b b-">6 outlets</span><span class="sep">·</span><span class="src">Rapid7 via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Unauthenticated RCE exists in Cisco ASA/FTD VPN web server, allowing root code execution.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p><span class="nw">CVE-2026-131524</span> is a critical RCE vulnerability in the VPN web server of Cisco ASA and FTD software. Sending crafted HTTP requests can allow unauthenticated remote attackers to execute arbitrary code as root or cause a denial of service. The vulnerability is listed in CISA KEV.</p>
+            <p><b>Why it matters.</b> Successful exploitation can lead to complete compromise of the affected firewall device. No workarounds are available for this vulnerability.</p>
+            <p class="do"><b>Do this today</b> Upgrade affected devices to a fixed software release.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Cisco ASA and FTD firewalls</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-131524</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd" target="_blank" rel="noopener">Read the original · Rapid7 <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Cisco%20ASA%2fFTD%3a%20Max-Severity%20RCE%20Vulnerability%20Exploited%20%28CVE-2026-131524%29%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23cisco-asa-ftd-max-severity-rce-vulnerability-exploited-cve-2" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/" target="_blank" rel="noopener">SecurityWeek</a>, <a href="https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd" target="_blank" rel="noopener">Rapid7</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:1,&#34;freshness&#34;:0.375,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.933}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="sap-netweaver-exploitation-of-cve-2026-120017-missing-authen" data-story="3915" data-severity="Critical" data-section="active_exploitation" data-rank="2" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">SAP NetWeaver: Exploitation of <span class="nw">CVE-2026-120017</span> Missing Authentication Flaw</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-">CVSS 10.0</span><span class="sep">·</span><span class="b b-">4 outlets</span><span class="sep">·</span><span class="src">Onapsis via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Threat actors are exploiting a maximum-severity SAP NetWeaver flaw allowing unauthenticated authentication bypass.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers are exploiting <span class="nw">CVE-2026-120017</span>, a missing authentication flaw in the SAML 2.0 Service Provider for SAP NetWeaver AS ABAP and ABAP Platform. This flaw allows unauthenticated remote attackers to log in as built-in privileged accounts by manipulating SAML responses. CISA added this vulnerability to its catalog of actively exploited flaws.</p>
+            <p><b>Why it matters.</b> Exploitation allows unauthorized access and impersonation of privileged users within the SAP NetWeaver environment. Immediate remediation is necessary to prevent system compromise.</p>
+            <p class="do"><b>Do this today</b> Apply SAP Security Note #3849308 and keep SAML endpoints off the Internet where not needed.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>SAP NetWeaver AS ABAP and ABAP Platform</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-120017</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/" target="_blank" rel="noopener">Read the original · Onapsis <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="sap-netweaver-exploitation-of-cve-2026-120017-missing-authen">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=SAP%20NetWeaver%3a%20Exploitation%20of%20CVE-2026-120017%20Missing%20Authentication%20Flaw%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23sap-netweaver-exploitation-of-cve-2026-120017-missing-authen" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23sap-netweaver-exploitation-of-cve-2026-120017-missing-authen" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/" target="_blank" rel="noopener">SecurityWeek</a>, <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" target="_blank" rel="noopener">The Hacker News</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.898,&#34;evidence&#34;:1,&#34;freshness&#34;:0.308,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.911}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="cisa-adds-three-exploited-vulnerabilities-to-kev-catalog" data-story="3974" data-severity="Critical" data-section="active_exploitation" data-rank="3" data-source="CISA">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">CISA Adds Three Exploited Vulnerabilities to KEV Catalog</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="b b-">CVSS 9.5</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">CISA</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Three vulnerabilities in Ping Identity, Barracuda, and Drupal are now in the KEV Catalog due to active exploitation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>CISA added <span class="nw">CVE-2026-133146</span>, <span class="nw">CVE-2026-151754</span>, and <span class="nw">CVE-2026-154269</span> to the KEV Catalog. These vulnerabilities affect Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal Core, respectively.</p>
+            <p><b>Why it matters.</b> These vulnerabilities are actively exploited and represent significant risk vectors. Remediation is required for assets listed in the KEV Catalog on publicly exposed systems.</p>
+            <p class="do"><b>Do this today</b> Review CISA&#39;s KEV Catalog for listed vulnerabilities and prioritize remediation on publicly exposed assets.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Ping Identity PingAM, Barracuda Email Security Gateway, Drupal</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-133146, CVE-2026-151754, CVE-2026-154269</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Read on CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cisa-adds-three-exploited-vulnerabilities-to-kev-catalog">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=CISA%20Adds%20Three%20Exploited%20Vulnerabilities%20to%20KEV%20Catalog%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23cisa-adds-three-exploited-vulnerabilities-to-kev-catalog" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23cisa-adds-three-exploited-vulnerabilities-to-kev-catalog" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://gbhackers.com/critical-drupal-core-vulnerability/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.549,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.891}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="cisa-adds-vmware-and-onlyoffice-flaws-to-kev-catalog" data-story="3878" data-severity="Critical" data-section="active_exploitation" data-rank="4" data-source="CISA">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">CISA Adds VMware and ONLYOFFICE Flaws to KEV Catalog</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-kev">KEV</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="b b-">EPSS 86%</span><span class="sep">·</span><span class="b b-">4 outlets</span><span class="sep">·</span><span class="src">CISA</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Two vulnerabilities in VMware and ONLYOFFICE are now in the KEV catalog due to active exploitation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>CISA added <span class="nw">CVE-2026-123903</span> for Broadcom VMware vCenter Server and <span class="nw">CVE-2026-142119</span> for ONLYOFFICE Workspace to the KEV Catalog. These vulnerabilities have been identified with evidence of active exploitation.</p>
+            <p><b>Why it matters.</b> These vulnerabilities are being actively exploited by threat actors and pose significant risk. Remediation is required for publicly exposed assets granting total control post-exploitation.</p>
+            <p class="do"><b>Do this today</b> Prioritize remediation for <span class="nw">CVE-2026-123903</span> and <span class="nw">CVE-2026-142119</span>.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Broadcom VMware vCenter Server, ONLYOFFICE Workspace</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-123903, CVE-2026-142119</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Wed 16 Dec</span>CISA Adds VMware and ONLYOFFICE Vulnerabilities to KEV Catalog</li><li><span class="t-date">Today</span>CISA Adds VMware and ONLYOFFICE Flaws to KEV Catalog</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Read on CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="cisa-adds-vmware-and-onlyoffice-flaws-to-kev-catalog">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=CISA%20Adds%20VMware%20and%20ONLYOFFICE%20Flaws%20to%20KEV%20Catalog%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23cisa-adds-vmware-and-onlyoffice-flaws-to-kev-catalog" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23cisa-adds-vmware-and-onlyoffice-flaws-to-kev-catalog" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/" target="_blank" rel="noopener">BleepingComputer</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.898,&#34;evidence&#34;:1,&#34;freshness&#34;:0.165,&#34;importance&#34;:1,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.95,&#34;total&#34;:0.856}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        <figure class="pullquote">
+            <blockquote><p>A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device</p></blockquote>
+            <figcaption><a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/" target="_blank" rel="noopener">Cisco, via BleepingComputer</a></figcaption>
+        </figure>
+
+        
+        
+        <section class="sec" id="s-vulnerability" data-track-section="vulnerability" aria-labelledby="h-vulnerability">
+            <h2 class="label" id="h-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="oracle-database-unauthenticated-rce-via-xml-db-authorization" data-story="3886" data-severity="High" data-section="vulnerability" data-rank="5" data-source="Zero Day Initiative">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Oracle Database: Unauthenticated RCE via XML DB Authorization Parsing</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="b b-">4 outlets</span><span class="sep">·</span><span class="src">Zero Day Initiative</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">An unauthenticated remote code execution vulnerability exists in Oracle Database&#39;s XML DB component.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The vulnerability stems from an integer underflow during the parsing of XML DB Authorization headers. This flaw allows remote attackers to execute arbitrary code without authentication.</p>
+            <p><b>Why it matters.</b> Exploitation grants code execution as the Oracle operating-system account. This vulnerability has been present in the default configuration for an extended period.</p>
+            <p class="do"><b>Do this today</b> Apply the security update issued by Oracle.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Oracle Database</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-127507</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="http://www.zerodayinitiative.com/advisories/ZDI-26-1268/" target="_blank" rel="noopener">Read on Zero Day Initiative <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="oracle-database-unauthenticated-rce-via-xml-db-authorization">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Oracle%20Database%3a%20Unauthenticated%20RCE%20via%20XML%20DB%20Authorization%20Parsing%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23oracle-database-unauthenticated-rce-via-xml-db-authorization" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23oracle-database-unauthenticated-rce-via-xml-db-authorization" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373" target="_blank" rel="noopener">The Register</a>, <a href="https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html" target="_blank" rel="noopener">CSO Online</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.898,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.14,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.739}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="siemens-sicam-fcm-configurator-directory-traversal-vulnerabi" data-story="3852" data-severity="High" data-section="vulnerability" data-rank="6" data-source="CISA">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Siemens SICAM FCM Configurator Directory Traversal Vulnerability</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="src">CISA</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Directory Path Traversal in Siemens SICAM FCM Configurator allows local file overwrites and potential code execution.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A Directory Path Traversal vulnerability exists in Siemens SICAM FCM Configurator. This flaw allows an attacker to overwrite local files, which can lead to arbitrary code execution. Exploitation does not require authentication.</p>
+            <p><b>Why it matters.</b> Successful exploitation grants high impact access, potentially leading to system compromise in critical manufacturing and energy sectors.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>SICAM FCM Configurator vers:all/*</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-121878, CVE-2026-121879</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12" target="_blank" rel="noopener">Read on CISA <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="siemens-sicam-fcm-configurator-directory-traversal-vulnerabi">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Siemens%20SICAM%20FCM%20Configurator%20Directory%20Traversal%20Vulnerability%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23siemens-sicam-fcm-configurator-directory-traversal-vulnerabi" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23siemens-sicam-fcm-configurator-directory-traversal-vulnerabi" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="http://www.zerodayinitiative.com/advisories/ZDI-26-1281/" target="_blank" rel="noopener">Zero Day Initiative</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.165,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.703}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="gitlab-patches-exiftool-flaw-allowing-arbitrary-perl-code-ex" data-story="3910" data-severity="High" data-section="vulnerability" data-rank="7" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">GitLab Patches ExifTool Flaw Allowing Arbitrary Perl Code Execution</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">GitLab patched a critical flaw in Image::ExifTool, enabling arbitrary Perl code execution via crafted images.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>GitLab released security updates for CE and EE to address <span class="nw">CVE-2026-151084</span>. This flaw resides in the Image::ExifTool library and allows arbitrary Perl code execution when processing specially crafted image files.</p>
+            <p><b>Why it matters.</b> Exploitation could lead to remote code execution on affected self-managed GitLab installations.</p>
+            <p class="do"><b>Do this today</b> Upgrade GitLab CE and EE to the patched versions.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>GitLab Community Edition, GitLab Enterprise Edition</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-151084</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="gitlab-patches-exiftool-flaw-allowing-arbitrary-perl-code-ex">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=GitLab%20Patches%20ExifTool%20Flaw%20Allowing%20Arbitrary%20Perl%20Code%20Execution%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23gitlab-patches-exiftool-flaw-allowing-arbitrary-perl-code-ex" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23gitlab-patches-exiftool-flaw-allowing-arbitrary-perl-code-ex" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/critical-gitlab-vulnerability-3/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.31,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.703}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="linux-kernel-dirty-wrap-cve-2026-145930-allows-unprivileged" data-story="3955" data-severity="High" data-section="vulnerability" data-rank="8" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Linux Kernel Dirty Wrap (<span class="nw">CVE-2026-145930</span>) Allows Unprivileged Root Gain</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 7.8</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A Linux kernel flaw allows unprivileged local users to gain root access via kTLS manipulation.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The Dirty Wrap vulnerability resides in the kernel&#39;s kTLS component. It permits unprivileged local users to elevate privileges to root by altering in-memory file contents to which they lack write permissions.</p>
+            <p><b>Why it matters.</b> Successful exploitation grants an attacker root access on the host system, and may allow container escape from Docker environments.</p>
+            <p class="do"><b>Do this today</b> Apply kernel updates addressing <span class="nw">CVE-2026-145930</span>.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Linux kernel (kTLS)</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-145930</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="linux-kernel-dirty-wrap-cve-2026-145930-allows-unprivileged">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Linux%20Kernel%20Dirty%20Wrap%20%28CVE-2026-145930%29%20Allows%20Unprivileged%20Root%20Gain%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23linux-kernel-dirty-wrap-cve-2026-145930-allows-unprivileged" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23linux-kernel-dirty-wrap-cve-2026-145930-allows-unprivileged" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/linux-dirty-wrap-vulnerability-cve-2026-145930/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.4,&#34;freshness&#34;:0.396,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.637}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        <section class="sec" id="watch" data-track-section="watch" aria-labelledby="h-watch">
+            <h2 class="label" id="h-watch">Worth watching</h2>
+            <ul class="videos">
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=bjT93NoS_ZA" target="_blank" rel="noopener" data-video="bjT93NoS_ZA" aria-label="Play: OSINT Capture the Flag!">
+                        <img src="https://i.ytimg.com/vi/bjT93NoS_ZA/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Walkthrough</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=bjT93NoS_ZA" target="_blank" rel="noopener" data-track="video">OSINT Capture the Flag!</a>
+                        <span class="video-meta">John Hammond · 17 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=SdQw__yalaw" target="_blank" rel="noopener" data-video="SdQw__yalaw" aria-label="Play: I Hacked an AI Code Sandbox (Claude vs DeepSeek)">
+                        <img src="https://i.ytimg.com/vi/SdQw__yalaw/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Bug bounty</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=SdQw__yalaw" target="_blank" rel="noopener" data-track="video">I Hacked an AI Code Sandbox (Claude vs DeepSeek)</a>
+                        <span class="video-meta">NahamSec · 14 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=A9ZaUdJl6wg" target="_blank" rel="noopener" data-video="A9ZaUdJl6wg" aria-label="Play: Baiting a worm with fake USB drives for dynamic analysis [Beginner Friendly]">
+                        <img src="https://i.ytimg.com/vi/A9ZaUdJl6wg/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Malware analysis</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=A9ZaUdJl6wg" target="_blank" rel="noopener" data-track="video">Baiting a worm with fake USB drives for dynamic analysis [Beginner Friendly]</a>
+                        <span class="video-meta">MalwareAnalysisForHedgehogs · 13 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=5SMxQaghDhU" target="_blank" rel="noopener" data-video="5SMxQaghDhU" aria-label="Play: HackTheBox - Connected">
+                        <img src="https://i.ytimg.com/vi/5SMxQaghDhU/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Walkthrough</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=5SMxQaghDhU" target="_blank" rel="noopener" data-track="video">HackTheBox - Connected</a>
+                        <span class="video-meta">IppSec · 12 Dec</span>
+                    </div>
+                </li>
+            
+            </ul>
+        </section>
+
+        
+        <section class="sec" id="s-malware_ransomware" data-track-section="malware_ransomware" aria-labelledby="h-malware_ransomware">
+            <h2 class="label" id="h-malware_ransomware">Malware &amp; Ransomware <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="candiru-linked-exploit-targeted-wechat-android-via-friend-re" data-story="4033" data-severity="High" data-section="malware_ransomware" data-rank="10" data-source="The Record">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Candiru-Linked Exploit Targeted WeChat Android via Friend Requests</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">The Citizen Lab via The Record</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Researchers linked a zero-click exploit, BADFRIEND, to Candiru targeting WeChat Android users.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Researchers found an exploit chain, BADFRIEND, targeting WeChat&#39;s Android app. This exploit allowed code execution using the friend request function without user interaction. WeChat and Weixin rolled out fixes in October after notification.</p>
+            <p><b>Why it matters.</b> The attack demonstrated complex exploitation chaining using multiple vulnerabilities in a major messaging platform.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>WeChat for Android</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/" target="_blank" rel="noopener">Read the original · The Citizen Lab <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="candiru-linked-exploit-targeted-wechat-android-via-friend-re">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Candiru-Linked%20Exploit%20Targeted%20WeChat%20Android%20via%20Friend%20Requests%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23candiru-linked-exploit-targeted-wechat-android-via-friend-re" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23candiru-linked-exploit-targeted-wechat-android-via-friend-re" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat" target="_blank" rel="noopener" data-track="coverage">The Record</a>; also covered by <a href="https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501" target="_blank" rel="noopener">The Register</a>, <a href="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html" target="_blank" rel="noopener">The Hacker News</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0,&#34;freshness&#34;:0.66,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.602}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="deutz-serdia-update-mechanism-compromised-for-credential-the" data-story="3887" data-severity="High" data-section="malware_ransomware" data-rank="11" data-source="CSO Online">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">DEUTZ SerDia Update Mechanism Compromised for Credential Theft</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Microsoft via CSO Online</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Diagnostic software for DEUTZ engines was compromised via its update mechanism to steal credentials from connected endpoints.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The update mechanism for DEUTZ&#39;s SerDia software was hijacked to deliver credential-stealing malware to multiple devices. The malware harvests credentials from browsers, the Windows Credential Manager, SSH keys, and VPN clients. Attackers utilized an agentic offensive framework to rapidly adapt malicious scripts.</p>
+            <p><b>Why it matters.</b> Compromised credentials can enable lateral movement from a diagnostic laptop to a company&#39;s network and cloud infrastructure.</p>
+            <p class="do"><b>Do this today</b> Rotate all credentials stored on endpoints that received payloads and revoke active session tokens.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>DEUTZ SerDia software</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds" target="_blank" rel="noopener">Read the original · Microsoft <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="deutz-serdia-update-mechanism-compromised-for-credential-the">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=DEUTZ%20SerDia%20Update%20Mechanism%20Compromised%20for%20Credential%20Theft%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23deutz-serdia-update-mechanism-compromised-for-credential-the" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23deutz-serdia-update-mechanism-compromised-for-credential-the" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html" target="_blank" rel="noopener" data-track="coverage">CSO Online</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.235,&#34;importance&#34;:1,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.562}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-breach_incident" data-track-section="breach_incident" aria-labelledby="h-breach_incident">
+            <h2 class="label" id="h-breach_incident">Breaches &amp; Incidents <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="redis-development-infrastructure-compromised-credentials-and" data-story="3924" data-severity="High" data-section="breach_incident" data-rank="9" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Redis Development Infrastructure Compromised; Credentials and Backups Exposed</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">5 outlets</span><span class="sep">·</span><span class="src">StepSecurity via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers gained unauthorized access to Redis development systems, exposing credentials and customer database backups.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers compromised Redis development and software release infrastructure, leading to exposed credentials and the theft of customer database backups. Malicious workflows were pushed to internal and public repositories using compromised engineer GitHub accounts.</p>
+            <p><b>Why it matters.</b> The compromise affects the software supply chain and development build systems, raising concerns beyond the limited backup data exposed.</p>
+            <p class="do"><b>Do this today</b> Remove the old trusted package signing key and configure the replacement key for Redis installations via official APT and RPM repositories.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Redis</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" target="_blank" rel="noopener">Read the original · StepSecurity <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="redis-development-infrastructure-compromised-credentials-and">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Redis%20Development%20Infrastructure%20Compromised%3b%20Credentials%20and%20Backups%20Exposed%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23redis-development-infrastructure-compromised-credentials-and" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23redis-development-infrastructure-compromised-credentials-and" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/" target="_blank" rel="noopener">SecurityWeek</a>, <a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html" target="_blank" rel="noopener">The Hacker News</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:0,&#34;freshness&#34;:0.33,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.603}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="abbott-data-breach-and-class-1-device-recall-reported" data-story="4057" data-severity="High" data-section="breach_incident" data-rank="12" data-source="Dark Reading">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Abbott: Data Breach and Class 1 Device Recall Reported</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Dark Reading</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Abbott is managing cyber incidents across two divisions impacting millions of individuals.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Abbott is currently managing cyber incidents across two separate divisions. These incidents affect millions of people.</p>
+            <p><b>Why it matters.</b> Defenders should monitor for potential lateral movement or data exfiltration related to these separate operational incidents.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall" target="_blank" rel="noopener">Read on Dark Reading <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="abbott-data-breach-and-class-1-device-recall-reported">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Abbott%3a%20Data%20Breach%20and%20Class%201%20Device%20Recall%20Reported%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23abbott-data-breach-and-class-1-device-recall-reported" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23abbott-data-breach-and-class-1-device-recall-reported" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.841,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.552}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="alberta-province-reports-data-theft-following-cyberattack" data-story="4037" data-severity="High" data-section="breach_incident" data-rank="13" data-source="The Record">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Alberta Province Reports Data Theft Following Cyberattack</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">CTV News via The Record</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A cyberattack on Alberta&#39;s local government exposed personal information belonging to over five million residents.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A cyberattack on Alberta&#39;s local government exposed personal information of more than five million residents. A hacking group named Azur claimed to steal 523 gigabytes of data and threatened officials.</p>
+            <p><b>Why it matters.</b> The incident indicates potential unauthorized access to sensitive citizen data and government operational information.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Alberta province local government</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.ctvnews.ca/calgary/article/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/" target="_blank" rel="noopener">Read the original · CTV News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="alberta-province-reports-data-theft-following-cyberattack">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Alberta%20Province%20Reports%20Data%20Theft%20Following%20Cyberattack%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23alberta-province-reports-data-theft-following-cyberattack" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23alberta-province-reports-data-theft-following-cyberattack" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://therecord.media/canada-alberta-cyberattack-data" target="_blank" rel="noopener" data-track="coverage">The Record</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.735,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.552}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="abbott-cyberattack-reportedly-impacts-cancer-diagnostics-bus" data-story="3990" data-severity="High" data-section="breach_incident" data-rank="14" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Abbott Cyberattack Reportedly Impacts Cancer Diagnostics Business</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">SecurityWeek</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Abbott reportedly suffered a cyberattack impacting its Cancer Diagnostics business, affecting an estimated 14.5 million people.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Abbott has begun notifying individuals affected by a cyberattack targeting its Cancer Diagnostics business. This business was formerly known as Exact Sciences.</p>
+            <p><b>Why it matters.</b> The incident suggests a potential compromise of sensitive personal data related to diagnostics.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Cancer Diagnostics business</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/" target="_blank" rel="noopener">Read on SecurityWeek <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="abbott-cyberattack-reportedly-impacts-cancer-diagnostics-bus">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Abbott%20Cyberattack%20Reportedly%20Impacts%20Cancer%20Diagnostics%20Business%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23abbott-cyberattack-reportedly-impacts-cancer-diagnostics-bus" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23abbott-cyberattack-reportedly-impacts-cancer-diagnostics-bus" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.608,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.534}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-research_technique" data-track-section="research_technique" aria-labelledby="h-research_technique">
+            <h2 class="label" id="h-research_technique">Research &amp; Techniques <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="ai-agent-supply-chain-attack-vector-targets-fortune-500-firm" data-story="4014" data-severity="Info" data-section="research_technique" data-rank="15" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-Info" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">AI Agent Supply Chain Attack Vector Targets Fortune 500 Firms</span>
+                <span class="meta"><span class="sev-text sev-Info">Info</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Researchers detailed an AI agent attack vector delivering malicious code into large firms&#39; systems.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Researchers disclosed a supply chain attack vector targeting Fortune 500 companies. The attack uses AI agent skills to potentially deliver malicious code. This process does not require repository compromise, instruction modification, or human interaction.</p>
+            <p><b>Why it matters.</b> Defenders must assess the risk of AI agents executing untrusted or researcher-planted packages within the environment.</p>
+            <p class="do"><b>Do this today</b> Review configurations for AI agents to restrict package downloading capabilities.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Fortune 500 firms using AI agents</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="ai-agent-supply-chain-attack-vector-targets-fortune-500-firm">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=AI%20Agent%20Supply%20Chain%20Attack%20Vector%20Targets%20Fortune%20500%20Firms%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23ai-agent-supply-chain-attack-vector-targets-fortune-500-firm" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f18%2f%23ai-agent-supply-chain-attack-vector-targets-fortune-500-firm" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.678,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.531}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        
+
+
+        
+        <section class="sec" id="cves" data-track-section="cves" aria-labelledby="h-cves">
+            <h2 class="label" id="h-cves">CVE spotlight</h2>
+            <table class="cve-table">
+                <thead><tr><th scope="col">CVE</th><th scope="col">Affects</th><th scope="col" class="num">CVSS</th><th scope="col" class="num">EPSS</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342" target="_blank" rel="noopener" data-track="cve">CVE-2022-0342</a></td>
+                    <td data-label="Affects"><span class="cve-product">Zyxel Multiple Firewalls</span><span class="cve-desc">An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series fi…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.8</span></td>
+                    <td data-label="EPSS" class="num">100%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 19 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927" target="_blank" rel="noopener" data-track="cve">CVE-2025-29927</a></td>
+                    <td data-label="Affects"><span class="cve-product">Vercel Next.js</span><span class="cve-desc">Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.1</span></td>
+                    <td data-label="EPSS" class="num">99%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 19 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2025-4123" target="_blank" rel="noopener" data-track="cve">CVE-2025-4123</a></td>
+                    <td data-label="Affects"><span class="cve-product">Grafana</span><span class="cve-desc">A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows atta…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-med">6.1</span></td>
+                    <td data-label="EPSS" class="num">99%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 30 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-145705" target="_blank" rel="noopener" data-track="cve">CVE-2026-145705</a></td>
+                    <td data-label="Affects"><span class="cve-product">Microsoft Windows</span><span class="cve-desc">Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-high">7.5</span></td>
+                    <td data-label="EPSS" class="num">75%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 19 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2023-45648" target="_blank" rel="noopener" data-track="cve">CVE-2023-45648</a></td>
+                    <td data-label="Affects"><span class="cve-product">Apache Tomcat</span><span class="cve-desc">Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-med">5.3</span></td>
+                    <td data-label="EPSS" class="num">25%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 19 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2025-54249" target="_blank" rel="noopener" data-track="cve">CVE-2025-54249</a></td>
+                    <td data-label="Affects"><span class="cve-product">Adobe Experience Manager</span><span class="cve-desc">Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result …</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-med">6.5</span></td>
+                    <td data-label="EPSS" class="num">25%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 30 Dec</span></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </section>
+        
+
+        
+        <section class="sec quiz-sec" id="quiz" data-track-section="quiz" aria-labelledby="h-quiz">
+            <h2 class="label" id="h-quiz">Quiz</h2>
+            
+            <div class="reveal" data-quiz-date="2026-12-16" data-answer="1">
+                <p class="small-label">Yesterday's answer</p>
+                <p class="q">According to the provided security analysis, where was <span class="nw">CVE-2026-142748</span> added by CISA?</p>
+                <p class="answer"><span class="check" aria-hidden="true">✓</span> CISA added this vulnerability to its Known Exploited Vulnerabilities Catalog.</p>
+                <p class="explain">The story explicitly states that CISA added the vulnerability to its Known Exploited Vulnerabilities Catalog.</p>
+                <div class="result-row" id="quiz-result-row" hidden>
+                    <p class="result" id="quiz-result"></p>
+                    <button class="text-btn copy-result" id="copy-result" type="button">Copy result</button>
+                </div>
+            </div>
+            
+            
+            <div class="quiz" data-quiz-date="2026-12-18">
+                <p class="small-label">Today's question</p>
+                <p class="q" id="quiz-q">Regarding the critical RCE vulnerability (<span class="nw">CVE-2026-131524</span>) in Cisco ASA/FTD, which statement is accurate according to the provided text?</p>
+                <ol class="options" aria-labelledby="quiz-q">
+                    <li><button class="option" type="button" data-index="0"><span class="opt-key">A</span><span>The vulnerability requires administrator credentials for exploitation.</span></button></li><li><button class="option" type="button" data-index="1"><span class="opt-key">B</span><span>The vulnerability is listed in CISA KEV.</span></button></li><li><button class="option" type="button" data-index="2"><span class="opt-key">C</span><span>Workarounds are available using updated IOS versions.</span></button></li><li><button class="option" type="button" data-index="3"><span class="opt-key">D</span><span>Exploitation only causes a denial of service.</span></button></li>
+                </ol>
+                <p class="locked" id="quiz-locked" hidden>Locked in. The answer is in tomorrow's brief.</p>
+                <p class="score" id="quiz-score" hidden></p>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="sec" id="week" data-track-section="week" aria-labelledby="h-week">
+            <h2 class="label" id="h-week">The week in review</h2>
+            <ul class="week">
+            <li><a href="../../../2026/12/14/"><span class="w-day">Monday</span><span class="w-head">Mindray Ultrasound Machines: Info Disclosure and Credential Use via Update Mechanism</span></a></li><li><a href="../../../2026/12/15/"><span class="w-day">Tuesday</span><span class="w-head">CISA Adds Vite Improper Encoding Vulnerability to KEV Catalog</span></a></li><li><a href="../../../2026/12/16/"><span class="w-day">Wednesday</span><span class="w-head">Microsoft IIS: Critical RCE Vulnerability (<span class="nw">CVE-2026-142748</span>) in .NET Framework</span></a></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="tomorrow" data-track-section="tomorrow" aria-labelledby="h-tomorrow">
+            <h2 class="label" id="h-tomorrow">On the radar tomorrow</h2>
+            <ul class="radar">
+            <li class="radar-deadline"><span class="when">KEV deadline tomorrow</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-0342" target="_blank" rel="noopener" data-track="radar">CVE-2022-0342 · Zyxel Multiple Firewalls</a></span></li><li class="radar-deadline"><span class="when">KEV deadline tomorrow</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771" target="_blank" rel="noopener" data-track="radar">CVE-2022-26771 · Apple Multiple Products</a></span></li><li class="radar-ctf"><span class="when">CTF starts Fri 14:00 UTC</span><span class="what"><a href="https://ctftime.org/event/3523" target="_blank" rel="noopener" data-track="radar">Root the Night: OffSec Dubai Chapter CTF 2026</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener" data-track="radar">NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/" target="_blank" rel="noopener" data-track="radar">Hackers exploit critical FortiWeb flaw to create rogue admin accounts</a></span></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="also" data-track-section="also" aria-labelledby="h-also">
+            <h2 class="label" id="h-also">Also worth your time</h2>
+            <div class="tabs" role="tablist" aria-label="Also worth your time">
+                <button class="tab" type="button" role="tab" id="tab-exploits" aria-controls="panel-exploits" aria-selected="true" tabindex="0">Exploits</button><button class="tab" type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">Tools</button><button class="tab" type="button" role="tab" id="tab-podcasts" aria-controls="panel-podcasts" aria-selected="false" tabindex="-1">Podcasts</button>
+            </div>
+            
+            <div class="panel active" id="panel-exploits" role="tabpanel" aria-labelledby="tab-exploits">
+                <h3 class="panel-title">Exploits</h3>
+                <ul class="side-list">
+                <li><a href="https://www.exploit-db.com/exploits/52705" target="_blank" rel="noopener" data-track="exploits">Ruflo MCP Bridge 3.16.2 - &#39;RufRoot&#39; Unauthenticated Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52704" target="_blank" rel="noopener" data-track="exploits">PHP &amp;gt; 5.4 - &#39;PHP2Shell&#39; Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52703" target="_blank" rel="noopener" data-track="exploits">pizzafy-1.0 - SQL Injection (SQLi)</a><span class="side-meta">WebApps</span></li><li><a href="https://www.exploit-db.com/exploits/52701" target="_blank" rel="noopener" data-track="exploits">South River Technologies Titan MFT Server 26.0.0 - Code Execution</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52700" target="_blank" rel="noopener" data-track="exploits">Synametrics Syncrify 6.2 - Command Execution</a><span class="side-meta">Remote</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools">
+                <h3 class="panel-title">Tools</h3>
+                <ul class="side-list">
+                <li><a href="https://github.com/anchore/grype/releases/tag/v0.124.0" target="_blank" rel="noopener" data-track="tools">anchore/grype v0.124.0</a><span class="side-meta">New release v0.124.0 · Supply chain</span><span class="side-desc">Added search rules for data-driven distro matching and first-class architecture awareness capabilities.</span></li><li><a href="https://github.com/google/osv-scanner/releases/tag/v2.8.0" target="_blank" rel="noopener" data-track="tools">google/osv-scanner v2.8.0</a><span class="side-meta">New release v2.8.0 · Supply chain</span><span class="side-desc">Adds CycloneDX output format support, includes scanner version in HTML reports, and adds multiple new language extractor…</span></li><li><a href="https://github.com/commitweb63/rizin-cutter" target="_blank" rel="noopener" data-track="tools">commitweb63/rizin-cutter</a><span class="side-meta">New · 191 stars in 5 days · Reverse engineering · Rust</span><span class="side-desc">A graphical interface for disassembling and debugging binaries across multiple architectures on Windows and Linux.</span></li><li><a href="https://github.com/Hillblackide95/the-pixel-farm-pftrack" target="_blank" rel="noopener" data-track="tools">Hillblackide95/the-pixel-farm-pftrack</a><span class="side-meta">New · 190 stars in 5 days · Recon · Rust</span><span class="side-desc">Tracks and reconstructs camera motion and 3D point clouds from live-action footage for visual effects.</span></li><li><a href="https://github.com/dedimendoza/nsa-ghidra" target="_blank" rel="noopener" data-track="tools">dedimendoza/nsa-ghidra</a><span class="side-meta">New · 190 stars in 5 days · Reverse engineering · Rust</span><span class="side-desc">This framework disassembles binaries and decompiles machine code to C-like source for analysis.</span></li><li><a href="https://github.com/franciscoonline6/hashicorp-vault" target="_blank" rel="noopener" data-track="tools">franciscoonline6/hashicorp-vault</a><span class="side-meta">New · 189 stars in 5 days · Recon · Rust</span><span class="side-desc">Manages secrets, provides dynamic credentials, and handles encryption and audit logging for applications.</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-podcasts" role="tabpanel" aria-labelledby="tab-podcasts">
+                <h3 class="panel-title">Podcasts</h3>
+                <ul class="side-list">
+                <li><a href="https://darknetdiaries.com/episode/184" target="_blank" rel="noopener" data-track="podcasts">184: NoirNet 2</a><span class="side-meta">Darknet Diaries · 35:01</span></li><li><a href="https://risky.biz/SOAPBOX114/" target="_blank" rel="noopener" data-track="podcasts">Soap Box: AI assistants are being attacked via email</a><span class="side-meta">Risky Business · 30:01</span></li><li><a href="https://twit.tv/shows/security-now/episodes/1109" target="_blank" rel="noopener" data-track="podcasts">SN 1109: Content Control via DNS - DNS Filtering Fiasco</a><span class="side-meta">Security Now · 2:46:01</span></li><li><a href="https://isc.sans.edu/podcastdetail/10224" target="_blank" rel="noopener" data-track="podcasts">MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)</a><span class="side-meta">SANS Internet Storm Center · 4:50</span></li>
+                </ul>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="finally" id="finally" data-track-section="finally" aria-labelledby="h-finally">
+            <h2 class="label" id="h-finally">And finally</h2>
+            <div class="finally-body">
+                <p class="finally-head"><a href="https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf" target="_blank" rel="noopener" data-track="finally">FTC Settlement Requires Google to Remove Mandatory AI Search for Schools</a></p>
+                <p class="finally-blurb">Google agreed to a $1 billion settlement with the FTC. The agreement also removes the requirement for schools to use AI-featured search.</p>
+                <p class="finally-src">Source: <a href="https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf" target="_blank" rel="noopener">FTC</a> · via <a href="https://therecord.media/google-ai-overview-ftc" target="_blank" rel="noopener">The Record</a></p>
+            </div>
+        </section>
+        
+
+        <section class="done" id="done" aria-label="End of today's brief">
+            <p class="done-kicker">End of No. 296</p>
+            <p class="done-title" id="done-title">That's today's brief.</p>
+            <p class="done-sum" id="done-sum" hidden></p>
+            <p class="done-next"><b>Coming up</b><span>KEV deadline tomorrow: CVE-2022-0342 · Zyxel Multiple Firewalls</span></p>
+            <p class="done-sub" id="countdown" data-next="2026-12-19T01:00:00Z">The next brief lands at 06:30 IST.</p>
+            
+            <nav class="edition-nav" aria-label="Other briefs">
+                <a href="../../../2026/12/16/" rel="prev">← Wed 16 Dec</a>
+                <a href="../../../archive/">All briefs</a>
+                <span></span>
+            </nav>
+        </section>
+    </article>
+</div>
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="wordmark small" href="../../../">PwnSpectrum</a>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="../../../">Today</a>
+            <a href="../../../archive/">Archive</a>
+            <a href="https://forms.gle/RcsGHJHpb761EZA38" target="_blank" rel="noopener">Send a tip</a>
+            <a href="https://x.com/IamLucif3r_" target="_blank" rel="noopener">X</a>
+            <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/iamlucif3r" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <p>Curated by <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">Anmol Singh Yadav</a>. Stories come from public sources and are summarised by a local model; always check the original before acting.</p>
+    </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<dialog class="keys" id="keys">
+    <form method="dialog">
+        <h2>Keyboard shortcuts</h2>
+        <dl>
+            <dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next / previous story</dd>
+            <dt><kbd>o</kbd> or <kbd>Enter</kbd></dt><dd>Open / close story</dd>
+            <dt><kbd>v</kbd></dt><dd>Read the source in a new tab</dd>
+            <dt><kbd>e</kbd></dt><dd>Expand / collapse all</dd>
+            <dt><kbd>/</kbd></dt><dd>Search</dd>
+            <dt><kbd>d</kbd></dt><dd>Light / dark theme</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Close</dd>
+        </dl>
+        <button class="text-btn" value="close">Close</button>
+    </form>
+</dialog>
+<script src="../../../assets/site.js?v=931cd2608a" defer></script>
+</body>
+</html>
