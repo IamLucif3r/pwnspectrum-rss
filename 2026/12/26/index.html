@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds · PwnSpectrum 26 Dec</title>
+    <meta name="description" content="Daily cybersecurity brief for 26 Dec 2026: Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds; iOS Certificate Flaw Allows Forced AirDrop PDF Opening via AirDrop; Lazarus Group Uses Rewritten BLINDINGCAN Backdoor to Steal Browser Credentials.">
+    <link rel="canonical" href="https://feed.anmolsinghyadav.com/2026/12/26/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1014" media="(prefers-color-scheme: dark)">
+    <meta property="og:site_name" content="PwnSpectrum">
+    <meta property="og:title" content="Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds · PwnSpectrum 26 Dec">
+    <meta property="og:description" content="Daily cybersecurity brief for 26 Dec 2026: Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds; iOS Certificate Flaw Allows Forced AirDrop PDF Opening via AirDrop; Lazarus Group Uses Rewritten BLINDINGCAN Backdoor to Steal Browser Credentials.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://feed.anmolsinghyadav.com/2026/12/26/">
+    <meta property="og:image" content="https://feed.anmolsinghyadav.com/2026/12/26/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IamLucif3r_">
+    <meta name="twitter:title" content="Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds · PwnSpectrum 26 Dec">
+    <meta name="twitter:description" content="Daily cybersecurity brief for 26 Dec 2026: Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds; iOS Certificate Flaw Allows Forced AirDrop PDF Opening via AirDrop; Lazarus Group Uses Rewritten BLINDINGCAN Backdoor to Steal Browser Credentials.">
+    <meta name="twitter:image" content="https://feed.anmolsinghyadav.com/2026/12/26/og.png">
+    <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400..500&display=swap">
+    <link rel="stylesheet" href="../../../assets/site.css?v=931cd2608a">
+    <script>
+        (function () {
+            var d = document.documentElement; d.classList.add('js');
+            try { var t = localStorage.getItem('pwn_theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+        })();
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","author":{"@type":"Person","name":"Anmol Singh Yadav","url":"https://www.linkedin.com/in/anmolsinghyadav/"},"dateModified":"2026-12-26T01:04:47Z","datePublished":"2026-12-26","description":"Defenders should prioritize mitigating credential theft vectors, specifically targeting the Lazarus Group's use of rewritten BLINDINGCAN backdoors against Chrome and Edge. Additionally, address the iOS certificate flaw enabling forced AirDrop PDF opening.","hasPart":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds","position":1,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#coinbase-deposit-processing-bug-exploited-to-steal-corporate"},{"@type":"ListItem","name":"Spyware Campaign Hijacks Trucker Calls for Cargo Theft","position":2,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#spyware-campaign-hijacks-trucker-calls-for-cargo-theft"},{"@type":"ListItem","name":"Microsoft IIS NemesIIS Vulnerability Targeted by Exploitation Attempts","position":3,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#microsoft-iis-nemesiis-vulnerability-targeted-by-exploitatio"},{"@type":"ListItem","name":"WordPress Plugins Targeted for Web Shell Deployment via OPNsense Firewall","position":4,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#wordpress-plugins-targeted-for-web-shell-deployment-via-opns"},{"@type":"ListItem","name":"iOS Certificate Flaw Allows Forced AirDrop PDF Opening via AirDrop","position":5,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#ios-certificate-flaw-allows-forced-airdrop-pdf-opening-via-a"},{"@type":"ListItem","name":"Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution","position":6,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#node-js-json-parse-vulnerability-allows-unauthenticated-code"},{"@type":"ListItem","name":"Google Discovers Anacron Backdoor Affecting Debian, Ubuntu, Kali Linux","position":7,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#google-discovers-anacron-backdoor-affecting-debian-ubuntu-ka"},{"@type":"ListItem","name":"Movable Type: Three Vulnerabilities Exploited for OS Command Execution","position":8,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#movable-type-three-vulnerabilities-exploited-for-os-command"},{"@type":"ListItem","name":"Lazarus Group Uses Rewritten BLINDINGCAN Backdoor to Steal Browser Credentials","position":9,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#lazarus-group-uses-rewritten-blindingcan-backdoor-to-steal-b"},{"@type":"ListItem","name":"Fake Muse Apps Hijacked Facebook Accounts Bypassing 2FA","position":10,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#fake-muse-apps-hijacked-facebook-accounts-bypassing-2fa"},{"@type":"ListItem","name":"Storm-3429 Targets Ivanti Credentials for Microsoft Graph Access","position":11,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#storm-3429-targets-ivanti-credentials-for-microsoft-graph-ac"},{"@type":"ListItem","name":"ARTEX Platform Used for Automated Credential Theft and Intrusion Orchestration","position":12,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#artex-platform-used-for-automated-credential-theft-and-intru"},{"@type":"ListItem","name":"Ivanti Suspends ITSM Cloud Services Following AI-Powered Cyberattack","position":13,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#ivanti-suspends-itsm-cloud-services-following-ai-powered-cyb"},{"@type":"ListItem","name":"Dicker Data CSP Breach: MFA Bypassed via Temporary Access Passes","position":14,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#dicker-data-csp-breach-mfa-bypassed-via-temporary-access-pas"},{"@type":"ListItem","name":"Unpatched Windows SMB Flaw Reported in Industry Roundup","position":15,"url":"https://feed.anmolsinghyadav.com/2026/12/26/#unpatched-windows-smb-flaw-reported-in-industry-roundup"}]},"headline":"PwnSpectrum daily cybersecurity brief — 26 December 2026","image":"https://feed.anmolsinghyadav.com/2026/12/26/og.png","publisher":{"@type":"Organization","name":"PwnSpectrum","url":"https://feed.anmolsinghyadav.com"},"url":"https://feed.anmolsinghyadav.com/2026/12/26/"}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N9ZF36FC9M"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N9ZF36FC9M');</script>
+</head>
+<body data-edition="2026-12-26">
+<a class="skip" href="#main">Skip to the brief</a>
+<header class="bar">
+    <div class="bar-inner">
+        <a class="wordmark" href="../../../" aria-label="PwnSpectrum home">PwnSpectrum</a>
+        <p class="bar-meta" aria-live="polite"><span class="bar-date">Sat 26 Dec</span><span class="bar-read" id="bar-read" hidden></span></p>
+        <div class="bar-actions">
+            <button class="icon-btn" id="search-btn" type="button" aria-label="Search stories" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            </button>
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme" aria-keyshortcuts="d">
+                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+            </button>
+            <button class="icon-btn only-fine" id="keys-btn" type="button" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+            </button>
+        </div>
+    </div>
+    <div class="scroll-line" aria-hidden="true"><span id="scroll-line"></span></div>
+    <div class="search" id="search" hidden>
+        <div class="search-inner">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="search-input" type="search" placeholder="Search today's stories" aria-label="Search today's stories" autocomplete="off" spellcheck="false">
+            <span class="search-count" id="search-count" aria-live="polite"></span>
+            <button class="text-btn" id="search-close" type="button">Close</button>
+        </div>
+    </div>
+</header>
+
+
+<main id="main" class="page">
+<div class="layout">
+    <nav class="rail" aria-label="Sections">
+        <ol class="rail-list">
+            <li><a href="#top3">Top stories</a></li>
+            <li><a href="#editor">From the editor</a></li>
+            <li><a href="#s-active_exploitation">Actively Exploited<span class="n">4</span></a></li><li><a href="#s-vulnerability">Vulnerabilities &amp; Patches<span class="n">4</span></a></li><li><a href="#watch">Worth watching</a></li><li><a href="#s-malware_ransomware">Malware &amp; Ransomware<span class="n">2</span></a></li><li><a href="#s-threat_actor">Threat Actors &amp; Campaigns<span class="n">2</span></a></li><li><a href="#s-breach_incident">Breaches &amp; Incidents<span class="n">3</span></a></li>
+            
+            <li><a href="#cves">CVE spotlight</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            
+            <li><a href="#tomorrow">Tomorrow</a></li>
+            <li><a href="#also">Also worth your time</a></li>
+            <li><a href="#finally">And finally</a></li>
+        </ol>
+        <p class="rail-hint only-fine">Press <kbd>j</kbd> <kbd>k</kbd> to move, <kbd>?</kbd> for all keys</p>
+    </nav>
+
+    <article class="brief">
+        <header class="masthead">
+            <div class="np-top">
+                <p class="kicker">The daily cybersecurity brief</p>
+                <p class="issue">No. 304</p>
+            </div>
+            <h1 class="date"><time datetime="2026-12-26">Saturday, 26 December 2026</time></h1>
+            <p class="dateline">
+                <span>15 stories</span>
+                <span class="crit-count">4 critical</span>
+                <span>6 min read</span>
+                <span>Updated 06:30 IST</span>
+            </p>
+            <p class="new-banner" id="new-banner" hidden></p>
+        </header>
+
+        
+        <section class="top3" id="top3" data-track-section="top3" aria-labelledby="top3-h">
+            <h2 class="sr-only" id="top3-h">Top stories</h2>
+            <ol class="top3-list">
+            
+                <li data-story="4378">
+                    <a class="top3-item" href="#coinbase-deposit-processing-bug-exploited-to-steal-corporate" data-open="coinbase-deposit-processing-bug-exploited-to-steal-corporate">
+                        <span class="top3-num" aria-hidden="true">01</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Critical" aria-hidden="true"></i><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span>Exploited<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds</span>
+                            <span class="top3-tldr">Attackers exploited a bug in Coinbase&#39;s deposit processing to steal a small amount of corporate cash.</span>
+                            
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="4363">
+                    <a class="top3-item" href="#ios-certificate-flaw-allows-forced-airdrop-pdf-opening-via-a" data-open="ios-certificate-flaw-allows-forced-airdrop-pdf-opening-via-a">
+                        <span class="top3-num" aria-hidden="true">02</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="sep">·</span>CVSS 8.1<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">iOS Certificate Flaw Allows Forced AirDrop PDF Opening via AirDrop</span>
+                            <span class="top3-tldr">A certificate flaw in iOS allowed nearby attackers to force the opening of AirDrop PDFs without user interaction.</span>
+                            <span class="top3-do"><b>Do this today</b> Update to iOS 27.3.1 or later.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="4370">
+                    <a class="top3-item" href="#lazarus-group-uses-rewritten-blindingcan-backdoor-to-steal-b" data-open="lazarus-group-uses-rewritten-blindingcan-backdoor-to-steal-b">
+                        <span class="top3-num" aria-hidden="true">03</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Lazarus Group Uses Rewritten BLINDINGCAN Backdoor to Steal Browser Credentials</span>
+                            <span class="top3-tldr">Lazarus Group deployed a rewritten BLINDINGCAN backdoor to steal Chrome and Edge passwords in Japan.</span>
+                            <span class="top3-do"><b>Do this today</b> Hunt for indicators related to X25519 key agreement or ChaCha20 encryption in endpoint logs.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+            </ol>
+        </section>
+        
+
+        <aside class="glance" aria-labelledby="glance-h">
+            <h2 class="glance-h" id="glance-h">At a glance</h2>
+            
+            <div class="g-block g-nod">
+                <p class="g-label">Number of the day</p>
+                <p class="nod-value">9.8</p>
+                <p class="nod-cap">Highest CVSS score in today&#39;s brief: Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution</p>
+                <a class="nod-src" href="#node-js-json-parse-vulnerability-allows-unauthenticated-code" data-open="node-js-json-parse-vulnerability-allows-unauthenticated-code">From: Microsoft Security ↓</a>
+            </div>
+            
+            <div class="g-block g-threat meter-ELEVATED" title="Threat level compared with the last 30 briefs">
+                <p class="g-label">Threat level</p>
+                <div class="meter meter-ELEVATED">
+                    <span class="meter-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                    <span class="meter-value">elevated</span>
+                </div>
+                
+                <div class="spark">
+                    <svg viewBox="0 0 240 40" role="img" aria-label="Threat level over the last 29 briefs">
+                        <line class="spark-base" x1="2" y1="20" x2="238" y2="20"/>
+                        <polyline points="2.0,4.0 10.1,4.0 18.3,20.0 26.4,36.0 34.6,36.0 42.7,28.0 50.8,20.0 59.0,28.0 67.1,28.0 75.2,20.0 83.4,20.0 91.5,28.0 99.7,20.0 107.8,28.0 115.9,20.0 124.1,28.0 132.2,20.0 140.3,36.0 148.5,36.0 156.6,20.0 164.8,20.0 172.9,12.0 181.0,4.0 189.2,12.0 197.3,20.0 205.4,28.0 213.6,28.0 221.7,20.0 229.9,20.0 238.0,20.0"/>
+                        <circle class="spark-now" cx="237.99999999999997" cy="20" r="3.5"/>
+                    </svg>
+                    <p class="spark-axis"><span>29 briefs ago</span><span>Today</span></p>
+                </div>
+                
+            </div>
+            
+            <div class="g-block g-mix">
+                <p class="g-label">Today's mix</p>
+                <div class="mix-bar" aria-hidden="true"><i class="sev-Critical" style="flex-grow: 4"></i><i class="sev-High" style="flex-grow: 7"></i><i class="sev-Medium" style="flex-grow: 4"></i></div>
+                <ul class="mix-legend"><li><i class="dot sev-Critical" aria-hidden="true"></i><b>4</b> critical</li><li><i class="dot sev-High" aria-hidden="true"></i><b>7</b> high</li><li><i class="dot sev-Medium" aria-hidden="true"></i><b>4</b> medium</li></ul>
+            </div>
+            
+            <div class="g-block g-you" id="g-you" data-minutes="6" hidden>
+                <p class="g-label">Your brief</p>
+                <p id="you-text"></p>
+                <div class="you-bar" aria-hidden="true"><span id="you-bar"></span></div>
+            </div>
+        </aside>
+
+        
+        <section class="lede" id="editor" aria-labelledby="h-editor">
+            <h2 class="label" id="h-editor">From the editor</h2>
+            <p class="note">Defenders should prioritize mitigating credential theft vectors, specifically targeting the Lazarus Group&#39;s use of rewritten BLINDINGCAN backdoors against Chrome and Edge. Additionally, address the iOS certificate flaw enabling forced AirDrop PDF opening.</p>
+            <p class="byline"><img src="../../../assets/editor.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>Anmol Singh Yadav</b>Editor, PwnSpectrum</span></p>
+        </section>
+        
+
+        <nav class="index" aria-label="Jump to section">
+            <a href="#s-active_exploitation">Actively Exploited <span class="n">4</span></a><a href="#s-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></a><a href="#watch">Watch</a><a href="#s-malware_ransomware">Malware &amp; Ransomware <span class="n">2</span></a><a href="#s-threat_actor">Threat Actors &amp; Campaigns <span class="n">2</span></a><a href="#s-breach_incident">Breaches &amp; Incidents <span class="n">3</span></a>
+            
+            <a href="#cves">CVEs</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#tomorrow">Tomorrow</a>
+        </nav>
+
+        <p class="no-results" id="no-results" hidden>No stories match your search.</p>
+
+        
+        
+        <section class="sec" id="s-active_exploitation" data-track-section="active_exploitation" aria-labelledby="h-active_exploitation">
+            <h2 class="label" id="h-active_exploitation">Actively Exploited <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="coinbase-deposit-processing-bug-exploited-to-steal-corporate" data-story="4378" data-severity="Critical" data-section="active_exploitation" data-rank="1" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers exploited a bug in Coinbase&#39;s deposit processing to steal a small amount of corporate cash.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers exploited a bug within Coinbase&#39;s deposit processing mechanism. The company stated the loss involved a small amount of corporate cash. The bug has since been patched.</p>
+            <p><b>Why it matters.</b> This incident demonstrates a potential vulnerability in financial transaction processing logic. Customer funds were confirmed not to be affected by the exploit.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Coinbase</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="coinbase-deposit-processing-bug-exploited-to-steal-corporate">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Coinbase%20Deposit%20Processing%20Bug%20Exploited%20to%20Steal%20Corporate%20Funds%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23coinbase-deposit-processing-bug-exploited-to-steal-corporate" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23coinbase-deposit-processing-bug-exploited-to-steal-corporate" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.808,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.769}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="spyware-campaign-hijacks-trucker-calls-for-cargo-theft" data-story="4345" data-severity="Critical" data-section="active_exploitation" data-rank="2" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Spyware Campaign Hijacks Trucker Calls for Cargo Theft</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">Cyble via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers use spyware and loaders to intercept calls, facilitating cargo theft from European freight firms.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>An active campaign targets European freight firms using call-diverting Android spyware, a Windows loader, and a phishing console hosted on an AWS server. The spyware enables attackers to intercept all incoming calls to the victim&#39;s number. The associated loader executes malicious code within a trusted process, bypassing sandbox detection.</p>
+            <p><b>Why it matters.</b> This attack vector allows adversaries to impersonate legitimate carriers during verification calls, enabling physical cargo theft without direct physical access to the assets. MFA fails when the victim provides the one-time passcode over the compromised line.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/" target="_blank" rel="noopener">Read the original · Cyble <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="spyware-campaign-hijacks-trucker-calls-for-cargo-theft">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Spyware%20Campaign%20Hijacks%20Trucker%20Calls%20for%20Cargo%20Theft%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23spyware-campaign-hijacks-trucker-calls-for-cargo-theft" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23spyware-campaign-hijacks-trucker-calls-for-cargo-theft" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/truckers-phone-calls-hijacking/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.361,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.709}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="microsoft-iis-nemesiis-vulnerability-targeted-by-exploitatio" data-story="4294" data-severity="Critical" data-section="active_exploitation" data-rank="3" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Microsoft IIS NemesIIS Vulnerability Targeted by Exploitation Attempts</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">Shadowserver via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Exploitation attempts targeted a critical flaw in Microsoft IIS affecting classic ASP.NET deployments.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The Shadowserver Foundation recorded over 400,000 attempts to exploit NemesIIS between December 9 and December 20, 2026. The flaw exists in the .NET Framework component that compiles ASP.NET application code at runtime. An attacker can trigger code execution without user interaction or authentication.</p>
+            <p><b>Why it matters.</b> The vulnerability allows unauthenticated code execution on affected IIS deployments. Treat any publicly accessible, unpatched servers from December 9 onward as potentially compromised.</p>
+            <p class="do"><b>Do this today</b> Apply the Microsoft .NET Framework security update for affected versions and restart servers.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Microsoft Internet Information Services (IIS) running classic ASP.NET</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/" target="_blank" rel="noopener">Read the original · Shadowserver <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="microsoft-iis-nemesiis-vulnerability-targeted-by-exploitatio">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Microsoft%20IIS%20NemesIIS%20Vulnerability%20Targeted%20by%20Exploitation%20Attempts%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23microsoft-iis-nemesiis-vulnerability-targeted-by-exploitatio" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23microsoft-iis-nemesiis-vulnerability-targeted-by-exploitatio" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.193,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.692}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="wordpress-plugins-targeted-for-web-shell-deployment-via-opns" data-story="4341" data-severity="Critical" data-section="active_exploitation" data-rank="6" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">WordPress Plugins Targeted for Web Shell Deployment via OPNsense Firewall</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">Censys via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers exploited WordPress plugins to deploy web shells across multiple organizations using an OPNsense firewall.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>An attacker used an OPNsense firewall on an Indonesian university network to conduct a mass exploitation campaign against WordPress sites. The campaign successfully deployed web shells on six sites across five organizations using vulnerabilities in plugins like Ninja Forms and Contact Form 7.</p>
+            <p><b>Why it matters.</b> Successful exploitation can lead to persistent backdoors and data exfiltration. Patching the entry point does not remove existing web shells or backdoors.</p>
+            <p class="do"><b>Do this today</b> Review web access logs and inspect upload, cache, and wp-content directories for unexpected executable files or configuration changes.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>WordPress sites</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/" target="_blank" rel="noopener">Read the original · Censys <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="wordpress-plugins-targeted-for-web-shell-deployment-via-opns">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=WordPress%20Plugins%20Targeted%20for%20Web%20Shell%20Deployment%20via%20OPNsense%20Firewall%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23wordpress-plugins-targeted-for-web-shell-deployment-via-opns" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23wordpress-plugins-targeted-for-web-shell-deployment-via-opns" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.338,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.632}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-vulnerability" data-track-section="vulnerability" aria-labelledby="h-vulnerability">
+            <h2 class="label" id="h-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="ios-certificate-flaw-allows-forced-airdrop-pdf-opening-via-a" data-story="4363" data-severity="High" data-section="vulnerability" data-rank="4" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">iOS Certificate Flaw Allows Forced AirDrop PDF Opening via AirDrop</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 8.1</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A certificate flaw in iOS allowed nearby attackers to force the opening of AirDrop PDFs without user interaction.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A certificate flaw in iOS allowed a nearby attacker to impersonate an iPhone owner via AirDrop. This enabled the forced opening of a file, even if the device was set to receive files only from contacts.</p>
+            <p><b>Why it matters.</b> This vulnerability could allow unauthorized execution of content on a nearby, un-tapped device.</p>
+            <p class="do"><b>Do this today</b> Update to iOS 27.3.1 or later.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>iOS</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-114015</dd>
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="ios-certificate-flaw-allows-forced-airdrop-pdf-opening-via-a">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=iOS%20Certificate%20Flaw%20Allows%20Forced%20AirDrop%20PDF%20Opening%20via%20AirDrop%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23ios-certificate-flaw-allows-forced-airdrop-pdf-opening-via-a" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23ios-certificate-flaw-allows-forced-airdrop-pdf-opening-via-a" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/apple-airdrop-flaw/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.4,&#34;freshness&#34;:0.58,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.655}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="node-js-json-parse-vulnerability-allows-unauthenticated-code" data-story="4330" data-severity="High" data-section="vulnerability" data-rank="5" data-source="Microsoft Security">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">CVSS 9.8</span><span class="sep">·</span><span class="b b-">EPSS 18%</span><span class="sep">·</span><span class="src">Microsoft Security</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr"><span class="nw">CVE-2026-143945</span> permits unauthenticated code execution or application crashes in affected Node.js versions.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A memory corruption vulnerability was identified in Node.js&#39;s JSON.parse() function. This flaw allows unauthenticated attackers to crash applications or execute arbitrary code under specific conditions.</p>
+            <p><b>Why it matters.</b> Exploitation can lead to remote code execution on servers running vulnerable Node.js versions.</p>
+            <p class="do"><b>Do this today</b> Upgrade to Node.js 26.15.1 or later and restart applications.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Node.js 26 releases through 26.15.0</dd>
+                <dt>CVE</dt><dd class="mono">CVE-2026-143945</dd>
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Fri 25 Dec</span>Node.js JSON.parse Vulnerability Allows Unauthenticated RCE (<span class="nw">CVE-2026-143945</span>)</li><li><span class="t-date">Today</span>Node.js JSON.parse Vulnerability Allows Unauthenticated Code Execution</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/" target="_blank" rel="noopener">Read on Microsoft Security <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="node-js-json-parse-vulnerability-allows-unauthenticated-code">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Node.js%20JSON.parse%20Vulnerability%20Allows%20Unauthenticated%20Code%20Execution%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23node-js-json-parse-vulnerability-allows-unauthenticated-code" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23node-js-json-parse-vulnerability-allows-unauthenticated-code" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/critical-node-js-json-parse-vulnerability/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0.7,&#34;freshness&#34;:0.142,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.85,&#34;total&#34;:0.651}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="google-discovers-anacron-backdoor-affecting-debian-ubuntu-ka" data-story="4366" data-severity="Medium" data-section="vulnerability" data-rank="7" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Google Discovers Anacron Backdoor Affecting Debian, Ubuntu, Kali Linux</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">OpenWall mailing list via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A backdoor was found in Anacron packages, allowing privilege escalation to root on affected Linux systems.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Google researchers found a backdoor in Debian&#39;s Anacron packages, tracked as <span class="nw">CVE-2026-159651</span>. The backdoor allows an attacker with limited access to elevate privileges to root. It affects Anacron versions 2.3-46 through 2.3-53.</p>
+            <p><b>Why it matters.</b> Low-level access combined with this backdoor could allow an attacker to execute arbitrary code with root privileges on the system.</p>
+            <p class="do"><b>Do this today</b> Upgrade Anacron to a version containing the fix.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Debian, Ubuntu, Kali Linux</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="http://www.openwall.com/lists/oss-security/2026/12/24/12" target="_blank" rel="noopener">Read the original · OpenWall mailing list <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="google-discovers-anacron-backdoor-affecting-debian-ubuntu-ka">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Google%20Discovers%20Anacron%20Backdoor%20Affecting%20Debian%2c%20Ubuntu%2c%20Kali%20Linux%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23google-discovers-anacron-backdoor-affecting-debian-ubuntu-ka" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23google-discovers-anacron-backdoor-affecting-debian-ubuntu-ka" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html" target="_blank" rel="noopener">The Hacker News</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0,&#34;freshness&#34;:0.586,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.571}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="movable-type-three-vulnerabilities-exploited-for-os-command" data-story="4346" data-severity="Medium" data-section="vulnerability" data-rank="14" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Movable Type: Three Vulnerabilities Exploited for OS Command Execution</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">SecurityWeek</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Three vulnerabilities in Movable Type allow attackers to execute OS commands and steal data.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers exploited three distinct vulnerabilities within Movable Type. These flaws grant the ability to execute operating system commands and exfiltrate sensitive information.</p>
+            <p><b>Why it matters.</b> Exploitation allows unauthorized system control and data theft on affected installations.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Movable Type</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/" target="_blank" rel="noopener">Read on SecurityWeek <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="movable-type-three-vulnerabilities-exploited-for-os-command">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Movable%20Type%3a%20Three%20Vulnerabilities%20Exploited%20for%20OS%20Command%20Execution%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23movable-type-three-vulnerabilities-exploited-for-os-command" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23movable-type-three-vulnerabilities-exploited-for-os-command" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.362,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.434}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        <section class="sec" id="watch" data-track-section="watch" aria-labelledby="h-watch">
+            <h2 class="label" id="h-watch">Worth watching</h2>
+            <ul class="videos">
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=SYJjO2_gvGc" target="_blank" rel="noopener" data-video="SYJjO2_gvGc" aria-label="Play: Cyber Violations For Thee But Not For Me">
+                        <img src="https://i.ytimg.com/vi/SYJjO2_gvGc/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Malware analysis</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=SYJjO2_gvGc" target="_blank" rel="noopener" data-track="video">Cyber Violations For Thee But Not For Me</a>
+                        <span class="video-meta">OALabs · 25 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=8AmtMwyo2VY" target="_blank" rel="noopener" data-video="8AmtMwyo2VY" aria-label="Play: Why Linux page cache vulnerabilities happen">
+                        <img src="https://i.ytimg.com/vi/8AmtMwyo2VY/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Exploitation</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=8AmtMwyo2VY" target="_blank" rel="noopener" data-track="video">Why Linux page cache vulnerabilities happen</a>
+                        <span class="video-meta">Low Level · 21 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=VafuT3TivvA" target="_blank" rel="noopener" data-video="VafuT3TivvA" aria-label="Play: I Made Over $500K Finding SSRF Bugs. Here’s Everything I Know.">
+                        <img src="https://i.ytimg.com/vi/VafuT3TivvA/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Bug bounty</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=VafuT3TivvA" target="_blank" rel="noopener" data-track="video">I Made Over $500K Finding SSRF Bugs. Here’s Everything I Know.</a>
+                        <span class="video-meta">NahamSec · 21 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=qgrZ2Em2sp8" target="_blank" rel="noopener" data-video="qgrZ2Em2sp8" aria-label="Play: DNS TXT Staging">
+                        <img src="https://i.ytimg.com/vi/qgrZ2Em2sp8/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Malware analysis</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=qgrZ2Em2sp8" target="_blank" rel="noopener" data-track="video">DNS TXT Staging</a>
+                        <span class="video-meta">John Hammond · 20 Dec</span>
+                    </div>
+                </li>
+            
+            </ul>
+        </section>
+
+        
+        <section class="sec" id="s-malware_ransomware" data-track-section="malware_ransomware" aria-labelledby="h-malware_ransomware">
+            <h2 class="label" id="h-malware_ransomware">Malware &amp; Ransomware <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="lazarus-group-uses-rewritten-blindingcan-backdoor-to-steal-b" data-story="4370" data-severity="High" data-section="malware_ransomware" data-rank="8" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Lazarus Group Uses Rewritten BLINDINGCAN Backdoor to Steal Browser Credentials</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Lazarus Group deployed a rewritten BLINDINGCAN backdoor to steal Chrome and Edge passwords in Japan.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The Lazarus Group utilized a new generation of the BLINDINGCAN backdoor targeting systems in Japan in November 2026. This version uses X25519 key agreement and ChaCha20 encryption to steal saved browser passwords and session cookies.</p>
+            <p><b>Why it matters.</b> The backdoor was deployed via multiple malicious loaders and keylogger builds, indicating a targeted credential harvesting operation.</p>
+            <p class="do"><b>Do this today</b> Hunt for indicators related to X25519 key agreement or ChaCha20 encryption in endpoint logs.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Windows machines in Japan</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="lazarus-group-uses-rewritten-blindingcan-backdoor-to-steal-b">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Lazarus%20Group%20Uses%20Rewritten%20BLINDINGCAN%20Backdoor%20to%20Steal%20Browser%20Credentials%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23lazarus-group-uses-rewritten-blindingcan-backdoor-to-steal-b" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23lazarus-group-uses-rewritten-blindingcan-backdoor-to-steal-b" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/lazarus-hackers-deploy-rewritten-blindingcan-backdoor/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0,&#34;freshness&#34;:0.659,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.563}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="fake-muse-apps-hijacked-facebook-accounts-bypassing-2fa" data-story="4124" data-severity="High" data-section="malware_ransomware" data-rank="11" data-source="Malwarebytes">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Fake Muse Apps Hijacked Facebook Accounts Bypassing 2FA</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">4 outlets</span><span class="sep">·</span><span class="src">Malwarebytes</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Fake Meta Muse apps on the App Store stole Facebook accounts by capturing sessions even with 2FA active.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Five fake Muse-themed apps were found on the Apple App Store, using Meta’s real sign-in page infrastructure. These apps captured user sessions after login, bypassing two-factor authentication.</p>
+            <p><b>Why it matters.</b> Attackers gained unauthorized access to linked Meta accounts, including Pages, ad accounts, and Instagram, without needing the user&#39;s password or second 2FA prompt.</p>
+            <p class="do"><b>Do this today</b> Sign out of all other Facebook sessions via Accounts Center &gt; Password and security &gt; Where you’re logged in.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Facebook accounts, Meta Muse apps</dd>
+                
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Tue 22 Dec</span>Fake Muse Apps Hijacked Facebook Accounts Despite 2FA</li><li><span class="t-date">Today</span>Fake Muse Apps Hijacked Facebook Accounts Bypassing 2FA</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on" target="_blank" rel="noopener">Read on Malwarebytes <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="fake-muse-apps-hijacked-facebook-accounts-bypassing-2fa">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Fake%20Muse%20Apps%20Hijacked%20Facebook%20Accounts%20Bypassing%202FA%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23fake-muse-apps-hijacked-facebook-accounts-bypassing-2fa" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23fake-muse-apps-hijacked-facebook-accounts-bypassing-2fa" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking" target="_blank" rel="noopener">Graham Cluley</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.898,&#34;evidence&#34;:0,&#34;freshness&#34;:0.011,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.85,&#34;total&#34;:0.506}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-threat_actor" data-track-section="threat_actor" aria-labelledby="h-threat_actor">
+            <h2 class="label" id="h-threat_actor">Threat Actors &amp; Campaigns <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="storm-3429-targets-ivanti-credentials-for-microsoft-graph-ac" data-story="4373" data-severity="High" data-section="threat_actor" data-rank="12" data-source="Microsoft Security">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Storm-3429 Targets Ivanti Credentials for Microsoft Graph Access</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Microsoft Security</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Threat actor Storm-3429 utilized valid Ivanti-linked app secrets to access Microsoft Graph and mailboxes.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants. The activity included searching mailboxes and performing Microsoft Graph reconnaissance.</p>
+            <p><b>Why it matters.</b> Compromise of these credentials allows unauthorized access to sensitive mailbox data and tenant information.</p>
+            <p class="do"><b>Do this today</b> Review and restrict access to Microsoft Graph using service accounts linked to Ivanti.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Ivanti integration credentials</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/" target="_blank" rel="noopener">Read on Microsoft Security <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="storm-3429-targets-ivanti-credentials-for-microsoft-graph-ac">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Storm-3429%20Targets%20Ivanti%20Credentials%20for%20Microsoft%20Graph%20Access%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23storm-3429-targets-ivanti-credentials-for-microsoft-graph-ac" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23storm-3429-targets-ivanti-credentials-for-microsoft-graph-ac" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.145,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.483}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="artex-platform-used-for-automated-credential-theft-and-intru" data-story="4181" data-severity="Medium" data-section="threat_actor" data-rank="15" data-source="Rapid7">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">ARTEX Platform Used for Automated Credential Theft and Intrusion Orchestration</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">Rapid7</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">ARTEX can automate credential theft by chaining together multiple attack paths using exposed secrets and interfaces.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Review of an ARTEX operator&#39;s files detailed an automated pipeline for credential theft and access escalation. The operation tracked throughput across multiple virtual machines, adjusting concurrency and loading numerous targets. The process utilized familiar techniques targeting exposed administration interfaces, weak credentials, and cloud keys.</p>
+            <p><b>Why it matters.</b> Attackers use ARTEX as an orchestration layer to pursue multiple intrusion attempts in parallel, targeting the connections between systems rather than just vulnerable hosts. Defending requires correlating alerts across multiple security domains.</p>
+            <p class="do"><b>Do this today</b> Connect security actions across identities, workloads, applications, cloud services, and credentials to interrupt automated activity.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access" target="_blank" rel="noopener">Read on Rapid7 <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="artex-platform-used-for-automated-credential-theft-and-intru">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=ARTEX%20Platform%20Used%20for%20Automated%20Credential%20Theft%20and%20Intrusion%20Orchestration%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23artex-platform-used-for-automated-credential-theft-and-intru" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23artex-platform-used-for-automated-credential-theft-and-intru" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://gbhackers.com/hackers-abuse-artex-ai-framework/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0,&#34;freshness&#34;:0.053,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.432}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-breach_incident" data-track-section="breach_incident" aria-labelledby="h-breach_incident">
+            <h2 class="label" id="h-breach_incident">Breaches &amp; Incidents <span class="n">3</span></h2>
+            <ul class="stories">
+<li class="story" id="ivanti-suspends-itsm-cloud-services-following-ai-powered-cyb" data-story="4189" data-severity="High" data-section="breach_incident" data-rank="9" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Ivanti Suspends ITSM Cloud Services Following AI-Powered Cyberattack</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="b b-">7 outlets</span><span class="sep">·</span><span class="src">Microsoft via BleepingComputer</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 3</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Ivanti took ITSM cloud services offline due to an AI-powered attack abusing legitimate ITSM functionality.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Ivanti suspended all ITSM cloud environments after an AI-powered cyberattack initially affected the Washington (WAZ) data center region. Attackers used AI tools, such as the ARTEX penetration testing framework, to abuse legitimate ITSM functionality. Threat actors also used stolen client secrets to authenticate to Microsoft Entra ID tenants.</p>
+            <p><b>Why it matters.</b> Defenders should be aware of attacks leveraging AI tools and stolen credentials for reconnaissance and persistence within cloud environments.</p>
+            <p class="do"><b>Do this today</b> Suspend Anonymous User functionality on ITSM environments.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Ivanti ITSM cloud environments</dd>
+                
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Tue 22 Dec</span>Ivanti Suspends Cloud ITSM After Credential Compromise</li><li><span class="t-date">Wed 23 Dec</span>Ivanti Suspends ITSM Cloud Services Following AI-Powered Cyberattack</li><li><span class="t-date">Today</span>Ivanti Suspends ITSM Cloud Services Following AI-Powered Cyberattack</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/" target="_blank" rel="noopener">Read the original · Microsoft <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="ivanti-suspends-itsm-cloud-services-following-ai-powered-cyb">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Ivanti%20Suspends%20ITSM%20Cloud%20Services%20Following%20AI-Powered%20Cyberattack%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23ivanti-suspends-itsm-cloud-services-following-ai-powered-cyb" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23ivanti-suspends-itsm-cloud-services-following-ai-powered-cyb" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/" target="_blank" rel="noopener">SecurityWeek</a>, <a href="https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/" target="_blank" rel="noopener">CyberScoop</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:1,&#34;evidence&#34;:0,&#34;freshness&#34;:0.059,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.95,&#34;total&#34;:0.536}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="dicker-data-csp-breach-mfa-bypassed-via-temporary-access-pas" data-story="4257" data-severity="High" data-section="breach_incident" data-rank="10" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Dicker Data CSP Breach: MFA Bypassed via Temporary Access Passes</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Dicker Data via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers breached Dicker Data&#39;s CSP environments using stolen credentials and Temporary Access Passes.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Unauthorized parties accessed Dicker Data&#39;s Microsoft CSP management environments between December 19 and 20. Attackers used stolen credentials and Temporary Access Passes to bypass MFA and perform administrative actions in multiple tenancies.</p>
+            <p><b>Why it matters.</b> The breach demonstrates the risk of Temporary Access Passes and delegated administrative access when credentials are compromised. Affected partners must assume persistent access may exist via rogue accounts or app registrations.</p>
+            <p class="do"><b>Do this today</b> Audit Microsoft tenants for unauthorized accounts, privilege changes, application registrations, password resets, and changes to authentication settings.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Microsoft Cloud Solution Provider (CSP) environments</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.dickerdata.com.au/blog/cyber-security-incident-update" target="_blank" rel="noopener">Read the original · Dicker Data <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="dicker-data-csp-breach-mfa-bypassed-via-temporary-access-pas">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Dicker%20Data%20CSP%20Breach%3a%20MFA%20Bypassed%20via%20Temporary%20Access%20Passes%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23dicker-data-csp-breach-mfa-bypassed-via-temporary-access-pas" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23dicker-data-csp-breach-mfa-bypassed-via-temporary-access-pas" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://gbhackers.com/dicker-data-confirms-cyberattack/" target="_blank" rel="noopener">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.613,&#34;evidence&#34;:0,&#34;freshness&#34;:0.123,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.524}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="unpatched-windows-smb-flaw-reported-in-industry-roundup" data-story="4371" data-severity="Medium" data-section="breach_incident" data-rank="13" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Unpatched Windows SMB Flaw Reported in Industry Roundup</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">SecurityWeek</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A roundup mentioned an unpatched Windows SMB flaw alongside other cyber incidents.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A recent industry roundup noted an unpatched flaw in Windows SMB. The summary also mentioned a USPS cyber incident and Chinese espionage targets.</p>
+            <p><b>Why it matters.</b> Unpatched SMB flaws represent a common vector for network intrusion. Review current SMB exposure across the environment.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Windows SMB</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/" target="_blank" rel="noopener">Read on SecurityWeek <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="unpatched-windows-smb-flaw-reported-in-industry-roundup">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Unpatched%20Windows%20SMB%20Flaw%20Reported%20in%20Industry%20Roundup%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23unpatched-windows-smb-flaw-reported-in-industry-roundup" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f26%2f%23unpatched-windows-smb-flaw-reported-in-industry-roundup" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.708,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.469}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        
+
+
+        
+        <section class="sec" id="cves" data-track-section="cves" aria-labelledby="h-cves">
+            <h2 class="label" id="h-cves">CVE spotlight</h2>
+            <table class="cve-table">
+                <thead><tr><th scope="col">CVE</th><th scope="col">Affects</th><th scope="col" class="num">CVSS</th><th scope="col" class="num">EPSS</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615" target="_blank" rel="noopener" data-track="cve">CVE-2026-125615</a></td>
+                    <td data-label="Affects"><span class="cve-product">Six Apart Movable Type</span><span class="cve-desc">Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted requ…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.3</span></td>
+                    <td data-label="EPSS" class="num">82%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 26 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441" target="_blank" rel="noopener" data-track="cve">CVE-2026-156441</a></td>
+                    <td data-label="Affects"><span class="cve-product">Quantum CatDV</span><span class="cve-desc">Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an a…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.1</span></td>
+                    <td data-label="EPSS" class="num">2%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 26 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980" target="_blank" rel="noopener" data-track="cve">CVE-2026-144980</a></td>
+                    <td data-label="Affects"><span class="cve-product">Six Apart Movable Type</span><span class="cve-desc">Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-high">8.7</span></td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 26 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442" target="_blank" rel="noopener" data-track="cve">CVE-2026-156442</a></td>
+                    <td data-label="Affects"><span class="cve-product">Quantum CatDV</span><span class="cve-desc">Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the …</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-high">8.1</span></td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="kev">Exploited (KEV)</span><span class="due">CISA due 26 Dec</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-143945" target="_blank" rel="noopener" data-track="cve">CVE-2026-143945</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSO…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-crit">9.8</span></td>
+                    <td data-label="EPSS" class="num">18%</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                <tr>
+                    <td data-label="CVE"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-114015" target="_blank" rel="noopener" data-track="cve">CVE-2026-114015</a></td>
+                    <td data-label="Affects"><span class="cve-product">—</span><span class="cve-desc">A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, H…</span></td>
+                    <td data-label="CVSS" class="num"><span class="score s-high">8.1</span></td>
+                    <td data-label="EPSS" class="num">1%</td>
+                    <td data-label="Status"><span class="muted">Not in KEV</span></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </section>
+        
+
+        
+        <section class="sec quiz-sec" id="quiz" data-track-section="quiz" aria-labelledby="h-quiz">
+            <h2 class="label" id="h-quiz">Quiz</h2>
+            
+            <div class="reveal" data-quiz-date="2026-12-25" data-answer="0">
+                <p class="small-label">Yesterday's answer</p>
+                <p class="q">According to the story, how many vulnerabilities were added to the Known Exploited Vulnerabilities (KEV) Catalog?</p>
+                <p class="answer"><span class="check" aria-hidden="true">✓</span> Four vulnerabilities were added to the KEV Catalog.</p>
+                <p class="explain">The story explicitly states that CISA added four vulnerabilities to the KEV Catalog.</p>
+                <div class="result-row" id="quiz-result-row" hidden>
+                    <p class="result" id="quiz-result"></p>
+                    <button class="text-btn copy-result" id="copy-result" type="button">Copy result</button>
+                </div>
+            </div>
+            
+            
+            <div class="quiz" data-quiz-date="2026-12-26">
+                <p class="small-label">Today's question</p>
+                <p class="q" id="quiz-q">According to the news report, which group of funds was confirmed unaffected by the exploit?</p>
+                <ol class="options" aria-labelledby="quiz-q">
+                    <li><button class="option" type="button" data-index="0"><span class="opt-key">A</span><span>All customer funds were drained due to the bug.</span></button></li><li><button class="option" type="button" data-index="1"><span class="opt-key">B</span><span>Customer funds were confirmed not to be affected by the exploit.</span></button></li><li><button class="option" type="button" data-index="2"><span class="opt-key">C</span><span>The exploit targeted customer accounts directly.</span></button></li><li><button class="option" type="button" data-index="3"><span class="opt-key">D</span><span>The loss impacted both corporate and customer funds.</span></button></li>
+                </ol>
+                <p class="locked" id="quiz-locked" hidden>Locked in. The answer is in tomorrow's brief.</p>
+                <p class="score" id="quiz-score" hidden></p>
+            </div>
+            
+        </section>
+        
+
+        
+
+        
+        <section class="sec" id="tomorrow" data-track-section="tomorrow" aria-labelledby="h-tomorrow">
+            <h2 class="label" id="h-tomorrow">On the radar tomorrow</h2>
+            <ul class="radar">
+            <li class="radar-ctf"><span class="when">CTF starts Sat 05:00 UTC</span><span class="what"><a href="https://ctftime.org/event/3548" target="_blank" rel="noopener" data-track="radar">BYPASS CTF 2026–27 Qualifiers</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html" target="_blank" rel="noopener" data-track="radar">Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/" target="_blank" rel="noopener" data-track="radar">KFC Japan warns of data breach affecting up to 17.45 million customers</a></span></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="also" data-track-section="also" aria-labelledby="h-also">
+            <h2 class="label" id="h-also">Also worth your time</h2>
+            <div class="tabs" role="tablist" aria-label="Also worth your time">
+                <button class="tab" type="button" role="tab" id="tab-exploits" aria-controls="panel-exploits" aria-selected="true" tabindex="0">Exploits</button><button class="tab" type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">Tools</button><button class="tab" type="button" role="tab" id="tab-podcasts" aria-controls="panel-podcasts" aria-selected="false" tabindex="-1">Podcasts</button>
+            </div>
+            
+            <div class="panel active" id="panel-exploits" role="tabpanel" aria-labelledby="tab-exploits">
+                <h3 class="panel-title">Exploits</h3>
+                <ul class="side-list">
+                <li><a href="https://www.exploit-db.com/exploits/52705" target="_blank" rel="noopener" data-track="exploits">Ruflo MCP Bridge 3.16.2 - &#39;RufRoot&#39; Unauthenticated Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52704" target="_blank" rel="noopener" data-track="exploits">PHP &amp;gt; 5.4 - &#39;PHP2Shell&#39; Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52703" target="_blank" rel="noopener" data-track="exploits">pizzafy-1.0 - SQL Injection (SQLi)</a><span class="side-meta">WebApps</span></li><li><a href="https://www.exploit-db.com/exploits/52701" target="_blank" rel="noopener" data-track="exploits">South River Technologies Titan MFT Server 26.0.0 - Code Execution</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52700" target="_blank" rel="noopener" data-track="exploits">Synametrics Syncrify 6.2 - Command Execution</a><span class="side-meta">Remote</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools">
+                <h3 class="panel-title">Tools</h3>
+                <ul class="side-list">
+                <li><a href="https://github.com/bee-san/RustScan/releases/tag/3.0.0" target="_blank" rel="noopener" data-track="tools">RustScan/RustScan 3.0.0</a><span class="side-meta">New release 3.0.0 · Network</span><span class="side-desc">Nmap integration allows running Nmap scripts directly, and custom scripts now execute across multiple hosts concurrently…</span></li><li><a href="https://github.com/zackedys95/bit-warden-prem" target="_blank" rel="noopener" data-track="tools">zackedys95/bit-warden-prem</a><span class="side-meta">New · 133 stars in 1 day · Web &amp; AppSec · HTML</span><span class="side-desc">Flags weak, reused, or exposed passwords and generates vault health reports for credential management.</span></li><li><a href="https://github.com/EynaExp/reva" target="_blank" rel="noopener" data-track="tools">EynaExp/reva</a><span class="side-meta">New · 48 stars in 1 day · Reverse engineering · JavaScript</span><span class="side-desc">Provides a self-hosted workbench for analyzing various file types using integrated reverse engineering tools and an AI a…</span></li><li><a href="https://github.com/vzdr/cantic-maze" target="_blank" rel="noopener" data-track="tools">vzdr/cantic-maze</a><span class="side-meta">New · 41 stars in 1 day · Web &amp; AppSec · TypeScript</span><span class="side-desc">This middleware attempts to log out potential attackers from a website and redirects them to a non-existent company port…</span></li><li><a href="https://github.com/miteshpant/rewrap" target="_blank" rel="noopener" data-track="tools">miteshpant/rewrap</a><span class="side-meta">New · 50 stars in 21 days · Cloud &amp; containers · Go</span><span class="side-desc">Scans various assets, including cloud accounts, websites, and code, to inventory cryptography vulnerable to quantum comp…</span></li><li><a href="https://github.com/xqtrai/irtex" target="_blank" rel="noopener" data-track="tools">xqtrai/irtex</a><span class="side-meta">New · 39 stars in 17 days · Detection &amp; response · Rust</span><span class="side-desc">Analyzes web access logs to identify suspicious requests and IP behaviors indicative of automated attacks.</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-podcasts" role="tabpanel" aria-labelledby="tab-podcasts">
+                <h3 class="panel-title">Podcasts</h3>
+                <ul class="side-list">
+                <li><a href="https://darknetdiaries.com/episode/184" target="_blank" rel="noopener" data-track="podcasts">184: NoirNet 2</a><span class="side-meta">Darknet Diaries · 35:01</span></li><li><a href="https://risky.biz/HTWGO03/" target="_blank" rel="noopener" data-track="podcasts">How the World Got Owned: The 1990s, Part Two</a><span class="side-meta">Risky Business · 46:00</span></li><li><a href="https://twit.tv/shows/security-now/episodes/1110" target="_blank" rel="noopener" data-track="podcasts">SN 1110: Gemini Titanium - When Malware Warns You</a><span class="side-meta">Security Now · 2:38:54</span></li><li><a href="https://isc.sans.edu/podcastdetail/10230" target="_blank" rel="noopener" data-track="podcasts">1.1.1.1 Blocked in Belgium; Apple Emergency Patch; skills.sh Infostealer; Good Bye (Dec 23rd, 2026)</a><span class="side-meta">SANS Internet Storm Center · 9:25</span></li>
+                </ul>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="finally" id="finally" data-track-section="finally" aria-labelledby="h-finally">
+            <h2 class="label" id="h-finally">And finally</h2>
+            <div class="finally-body">
+                <p class="finally-head"><a href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html" target="_blank" rel="noopener" data-track="finally">Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</a></p>
+                <p class="finally-blurb">Researchers found a campaign abusing Hugging Face repositories to test attacks on AI model infrastructure. The campaign involved over 40 systematically named repositories.</p>
+                <p class="finally-src">The Hacker News</p>
+            </div>
+        </section>
+        
+
+        <section class="done" id="done" aria-label="End of today's brief">
+            <p class="done-kicker">End of No. 304</p>
+            <p class="done-title" id="done-title">That's today's brief.</p>
+            <p class="done-sum" id="done-sum" hidden></p>
+            <p class="done-next"><b>On the radar</b><span>CTF starts Sat 05:00 UTC: BYPASS CTF 2026–27 Qualifiers</span></p>
+            <p class="done-sub" id="countdown" data-next="2026-12-27T01:00:00Z">The next brief lands at 06:30 IST.</p>
+            
+            <nav class="edition-nav" aria-label="Other briefs">
+                <a href="../../../2026/12/25/" rel="prev">← Fri 25 Dec</a>
+                <a href="../../../archive/">All briefs</a>
+                <span></span>
+            </nav>
+        </section>
+    </article>
+</div>
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="wordmark small" href="../../../">PwnSpectrum</a>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="../../../">Today</a>
+            <a href="../../../archive/">Archive</a>
+            <a href="https://forms.gle/RcsGHJHpb761EZA38" target="_blank" rel="noopener">Send a tip</a>
+            <a href="https://x.com/IamLucif3r_" target="_blank" rel="noopener">X</a>
+            <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/iamlucif3r" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <p>Curated by <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">Anmol Singh Yadav</a>. Stories come from public sources and are summarised by a local model; always check the original before acting.</p>
+    </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<dialog class="keys" id="keys">
+    <form method="dialog">
+        <h2>Keyboard shortcuts</h2>
+        <dl>
+            <dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next / previous story</dd>
+            <dt><kbd>o</kbd> or <kbd>Enter</kbd></dt><dd>Open / close story</dd>
+            <dt><kbd>v</kbd></dt><dd>Read the source in a new tab</dd>
+            <dt><kbd>e</kbd></dt><dd>Expand / collapse all</dd>
+            <dt><kbd>/</kbd></dt><dd>Search</dd>
+            <dt><kbd>d</kbd></dt><dd>Light / dark theme</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Close</dd>
+        </dl>
+        <button class="text-btn" value="close">Close</button>
+    </form>
+</dialog>
+<script src="../../../assets/site.js?v=931cd2608a" defer></script>
+</body>
+</html>
