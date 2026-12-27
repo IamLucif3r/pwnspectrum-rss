@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Coinbase Confirms Exploit in Deposit Processing Bug · PwnSpectrum 27 Dec</title>
+    <meta name="description" content="Daily cybersecurity brief for 27 Dec 2026: Coinbase Confirms Exploit in Deposit Processing Bug; Orlando Health Reports ARTEX AI-Powered Cyberattack Disrupting IT Systems; Adminer RCE Flaw: Pre-Authentication Code Execution via DSN Handling.">
+    <link rel="canonical" href="https://feed.anmolsinghyadav.com/2026/12/27/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1014" media="(prefers-color-scheme: dark)">
+    <meta property="og:site_name" content="PwnSpectrum">
+    <meta property="og:title" content="Coinbase Confirms Exploit in Deposit Processing Bug · PwnSpectrum 27 Dec">
+    <meta property="og:description" content="Daily cybersecurity brief for 27 Dec 2026: Coinbase Confirms Exploit in Deposit Processing Bug; Orlando Health Reports ARTEX AI-Powered Cyberattack Disrupting IT Systems; Adminer RCE Flaw: Pre-Authentication Code Execution via DSN Handling.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://feed.anmolsinghyadav.com/2026/12/27/">
+    <meta property="og:image" content="https://feed.anmolsinghyadav.com/2026/12/27/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IamLucif3r_">
+    <meta name="twitter:title" content="Coinbase Confirms Exploit in Deposit Processing Bug · PwnSpectrum 27 Dec">
+    <meta name="twitter:description" content="Daily cybersecurity brief for 27 Dec 2026: Coinbase Confirms Exploit in Deposit Processing Bug; Orlando Health Reports ARTEX AI-Powered Cyberattack Disrupting IT Systems; Adminer RCE Flaw: Pre-Authentication Code Execution via DSN Handling.">
+    <meta name="twitter:image" content="https://feed.anmolsinghyadav.com/2026/12/27/og.png">
+    <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400..500&display=swap">
+    <link rel="stylesheet" href="../../../assets/site.css?v=931cd2608a">
+    <script>
+        (function () {
+            var d = document.documentElement; d.classList.add('js');
+            try { var t = localStorage.getItem('pwn_theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+        })();
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","author":{"@type":"Person","name":"Anmol Singh Yadav","url":"https://www.linkedin.com/in/anmolsinghyadav/"},"dateModified":"2026-12-27T01:05:10Z","datePublished":"2026-12-27","description":"Defenders should prioritize patching Adminer versions up to 6.3.3 due to a pre-authentication RCE flaw. Additionally, review deposit processing mechanisms following reports of exploited bugs at Coinbase. Orlando Health experienced IT disruption from an ARTEX AI-powered cyberattack.","hasPart":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","name":"Coinbase Confirms Exploit in Deposit Processing Bug","position":1,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#coinbase-confirms-exploit-in-deposit-processing-bug"},{"@type":"ListItem","name":"Microsoft IIS NemesIIS Vulnerability: Exploitation Attempts and Compromises","position":2,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#microsoft-iis-nemesiis-vulnerability-exploitation-attempts-a"},{"@type":"ListItem","name":"Adminer RCE Flaw: Pre-Authentication Code Execution via DSN Handling","position":3,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#adminer-rce-flaw-pre-authentication-code-execution-via-dsn-h"},{"@type":"ListItem","name":"Adminer: Pre-Auth RCE Flaw Fixed; Docker Image Remains Vulnerable","position":4,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#adminer-pre-auth-rce-flaw-fixed-docker-image-remains-vulnera"},{"@type":"ListItem","name":"Social Engineering Compromises Business Phone Number via Carrier Support","position":5,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#social-engineering-compromises-business-phone-number-via-car"},{"@type":"ListItem","name":"Open Source Projects Address 21,000 Flaws Reported by Anthropic Scanner","position":6,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#open-source-projects-address-21-000-flaws-reported-by-anthro"},{"@type":"ListItem","name":"Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases","position":7,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#hackers-steal-github-actions-secrets-and-distribute-windows"},{"@type":"ListItem","name":"ARTEX Framework: Analysis of AI-Powered Pentesting Tool Effectiveness","position":8,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#artex-framework-analysis-of-ai-powered-pentesting-tool-effec"},{"@type":"ListItem","name":"AI Attack Methodologies Revealed in Attacker Agent Conversations","position":9,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#ai-attack-methodologies-revealed-in-attacker-agent-conversat"},{"@type":"ListItem","name":"Orlando Health Reports ARTEX AI-Powered Cyberattack Disrupting IT Systems","position":10,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#orlando-health-reports-artex-ai-powered-cyberattack-disrupti"},{"@type":"ListItem","name":"Nexi Discloses Unauthorized Access Exposing Payment Transaction Data","position":11,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#nexi-discloses-unauthorized-access-exposing-payment-transact"},{"@type":"ListItem","name":"Supré: WebRTC Skimmer Incident May Compromise Customer Credit Card Data","position":12,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#supr-webrtc-skimmer-incident-may-compromise-customer-credit"},{"@type":"ListItem","name":"NHG Health Data Breach: CRM System Compromised via Application Weakness","position":13,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#nhg-health-data-breach-crm-system-compromised-via-applicatio"},{"@type":"ListItem","name":"Pentagon Adopts 'Cyber Effects as a Service' Model for Offensive Operations","position":14,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#pentagon-adopts-cyber-effects-as-a-service-model-for-offensi"},{"@type":"ListItem","name":"Pentagon Cyber Strategy Focuses on AI Threats and Defense Modernization","position":15,"url":"https://feed.anmolsinghyadav.com/2026/12/27/#pentagon-cyber-strategy-focuses-on-ai-threats-and-defense-mo"}]},"headline":"PwnSpectrum daily cybersecurity brief — 27 December 2026","image":"https://feed.anmolsinghyadav.com/2026/12/27/og.png","publisher":{"@type":"Organization","name":"PwnSpectrum","url":"https://feed.anmolsinghyadav.com"},"url":"https://feed.anmolsinghyadav.com/2026/12/27/"}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N9ZF36FC9M"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N9ZF36FC9M');</script>
+</head>
+<body data-edition="2026-12-27">
+<a class="skip" href="#main">Skip to the brief</a>
+<header class="bar">
+    <div class="bar-inner">
+        <a class="wordmark" href="../../../" aria-label="PwnSpectrum home">PwnSpectrum</a>
+        <p class="bar-meta" aria-live="polite"><span class="bar-date">Sun 27 Dec</span><span class="bar-read" id="bar-read" hidden></span></p>
+        <div class="bar-actions">
+            <button class="icon-btn" id="search-btn" type="button" aria-label="Search stories" aria-keyshortcuts="/" aria-expanded="false" aria-controls="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            </button>
+            <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme" aria-keyshortcuts="d">
+                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+            </button>
+            <button class="icon-btn only-fine" id="keys-btn" type="button" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
+            </button>
+        </div>
+    </div>
+    <div class="scroll-line" aria-hidden="true"><span id="scroll-line"></span></div>
+    <div class="search" id="search" hidden>
+        <div class="search-inner">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="search-input" type="search" placeholder="Search today's stories" aria-label="Search today's stories" autocomplete="off" spellcheck="false">
+            <span class="search-count" id="search-count" aria-live="polite"></span>
+            <button class="text-btn" id="search-close" type="button">Close</button>
+        </div>
+    </div>
+</header>
+
+
+<main id="main" class="page">
+<div class="layout">
+    <nav class="rail" aria-label="Sections">
+        <ol class="rail-list">
+            <li><a href="#top3">Top stories</a></li>
+            <li><a href="#editor">From the editor</a></li>
+            <li><a href="#s-active_exploitation">Actively Exploited<span class="n">2</span></a></li><li><a href="#s-vulnerability">Vulnerabilities &amp; Patches<span class="n">4</span></a></li><li><a href="#watch">Worth watching</a></li><li><a href="#s-malware_ransomware">Malware &amp; Ransomware<span class="n">2</span></a></li><li><a href="#s-threat_actor">Threat Actors &amp; Campaigns<span class="n">1</span></a></li><li><a href="#s-breach_incident">Breaches &amp; Incidents<span class="n">4</span></a></li><li><a href="#s-policy_law">Policy, Law &amp; Arrests<span class="n">2</span></a></li>
+            
+            
+            <li><a href="#quiz">Quiz</a></li>
+            
+            <li><a href="#tomorrow">Tomorrow</a></li>
+            <li><a href="#also">Also worth your time</a></li>
+            <li><a href="#finally">And finally</a></li>
+        </ol>
+        <p class="rail-hint only-fine">Press <kbd>j</kbd> <kbd>k</kbd> to move, <kbd>?</kbd> for all keys</p>
+    </nav>
+
+    <article class="brief">
+        <header class="masthead">
+            <div class="np-top">
+                <p class="kicker">The daily cybersecurity brief</p>
+                <p class="issue">No. 305</p>
+            </div>
+            <h1 class="date"><time datetime="2026-12-27">Sunday, 27 December 2026</time></h1>
+            <p class="dateline">
+                <span>15 stories</span>
+                <span class="crit-count">2 critical</span>
+                <span>6 min read</span>
+                <span>Updated 06:30 IST</span>
+            </p>
+            <p class="new-banner" id="new-banner" hidden></p>
+        </header>
+
+        
+        <section class="top3" id="top3" data-track-section="top3" aria-labelledby="top3-h">
+            <h2 class="sr-only" id="top3-h">Top stories</h2>
+            <ol class="top3-list">
+            
+                <li data-story="4378">
+                    <a class="top3-item" href="#coinbase-confirms-exploit-in-deposit-processing-bug" data-open="coinbase-confirms-exploit-in-deposit-processing-bug">
+                        <span class="top3-num" aria-hidden="true">01</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Critical" aria-hidden="true"></i><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span>Exploited<span class="sep">·</span>3 outlets<span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Coinbase Confirms Exploit in Deposit Processing Bug</span>
+                            <span class="top3-tldr">Threat actors exploited a deposit processing bug at Coinbase to steal corporate funds.</span>
+                            
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="4388">
+                    <a class="top3-item" href="#orlando-health-reports-artex-ai-powered-cyberattack-disrupti" data-open="orlando-health-reports-artex-ai-powered-cyberattack-disrupti">
+                        <span class="top3-num" aria-hidden="true">02</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-High" aria-hidden="true"></i><span class="sev-text sev-High">High</span><span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Orlando Health Reports ARTEX AI-Powered Cyberattack Disrupting IT Systems</span>
+                            <span class="top3-tldr">Orlando Health experienced IT disruptions due to an ARTEX AI-powered cyberattack, forcing systems offline.</span>
+                            <span class="top3-do"><b>Do this today</b> Prioritize hardening systems and restricting network port access.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+                <li data-story="4380">
+                    <a class="top3-item" href="#adminer-rce-flaw-pre-authentication-code-execution-via-dsn-h" data-open="adminer-rce-flaw-pre-authentication-code-execution-via-dsn-h">
+                        <span class="top3-num" aria-hidden="true">03</span>
+                        <span class="top3-body">
+                            <span class="meta"><i class="dot sev-Medium" aria-hidden="true"></i><span class="sev-text sev-Medium">Medium</span><span class="tag tag-new">New</span></span>
+                            <span class="top3-head">Adminer RCE Flaw: Pre-Authentication Code Execution via DSN Handling</span>
+                            <span class="top3-tldr">Adminer versions up to 6.3.3 contain a pre-authentication RCE flaw via PostgreSQL DSN handling.</span>
+                            <span class="top3-do"><b>Do this today</b> Update Adminer to version 6.3.4 or later, or place authentication in front of Adminer at the reverse proxy.</span>
+                            <span class="top3-more">Read the full story ↓</span>
+                        </span>
+                    </a>
+                </li>
+            
+            </ol>
+        </section>
+        
+
+        <aside class="glance" aria-labelledby="glance-h">
+            <h2 class="glance-h" id="glance-h">At a glance</h2>
+            
+            <div class="g-block g-nod">
+                <p class="g-label">Number of the day</p>
+                <p class="nod-value">85,000</p>
+                <p class="nod-cap">Anthropic scanner reported vulnerability reports to maintainers</p>
+                <a class="nod-src" href="#open-source-projects-address-21-000-flaws-reported-by-anthro" data-open="open-source-projects-address-21-000-flaws-reported-by-anthro">From: SecurityWeek ↓</a>
+            </div>
+            
+            <div class="g-block g-threat meter-GUARDED" title="Threat level compared with the last 30 briefs">
+                <p class="g-label">Threat level</p>
+                <div class="meter meter-GUARDED">
+                    <span class="meter-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                    <span class="meter-value">guarded</span>
+                </div>
+                
+                <div class="spark">
+                    <svg viewBox="0 0 240 40" role="img" aria-label="Threat level over the last 29 briefs">
+                        <line class="spark-base" x1="2" y1="20" x2="238" y2="20"/>
+                        <polyline points="2.0,4.0 10.1,20.0 18.3,36.0 26.4,36.0 34.6,28.0 42.7,20.0 50.8,28.0 59.0,28.0 67.1,20.0 75.2,20.0 83.4,28.0 91.5,20.0 99.7,28.0 107.8,20.0 115.9,28.0 124.1,20.0 132.2,36.0 140.3,36.0 148.5,20.0 156.6,20.0 164.8,12.0 172.9,4.0 181.0,12.0 189.2,20.0 197.3,28.0 205.4,28.0 213.6,20.0 221.7,20.0 229.9,20.0 238.0,28.0"/>
+                        <circle class="spark-now" cx="237.99999999999997" cy="28" r="3.5"/>
+                    </svg>
+                    <p class="spark-axis"><span>29 briefs ago</span><span>Today</span></p>
+                </div>
+                
+            </div>
+            
+            <div class="g-block g-mix">
+                <p class="g-label">Today's mix</p>
+                <div class="mix-bar" aria-hidden="true"><i class="sev-Critical" style="flex-grow: 2"></i><i class="sev-High" style="flex-grow: 5"></i><i class="sev-Medium" style="flex-grow: 6"></i><i class="sev-Info" style="flex-grow: 2"></i></div>
+                <ul class="mix-legend"><li><i class="dot sev-Critical" aria-hidden="true"></i><b>2</b> critical</li><li><i class="dot sev-High" aria-hidden="true"></i><b>5</b> high</li><li><i class="dot sev-Medium" aria-hidden="true"></i><b>6</b> medium</li><li><i class="dot sev-Info" aria-hidden="true"></i><b>2</b> info</li></ul>
+            </div>
+            
+            <div class="g-block g-you" id="g-you" data-minutes="6" hidden>
+                <p class="g-label">Your brief</p>
+                <p id="you-text"></p>
+                <div class="you-bar" aria-hidden="true"><span id="you-bar"></span></div>
+            </div>
+        </aside>
+
+        
+        <section class="lede" id="editor" aria-labelledby="h-editor">
+            <h2 class="label" id="h-editor">From the editor</h2>
+            <p class="note">Defenders should prioritize patching Adminer versions up to 6.3.3 due to a pre-authentication RCE flaw. Additionally, review deposit processing mechanisms following reports of exploited bugs at Coinbase. Orlando Health experienced IT disruption from an ARTEX AI-powered cyberattack.</p>
+            <p class="byline"><img src="../../../assets/editor.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>Anmol Singh Yadav</b>Editor, PwnSpectrum</span></p>
+        </section>
+        
+
+        <nav class="index" aria-label="Jump to section">
+            <a href="#s-active_exploitation">Actively Exploited <span class="n">2</span></a><a href="#s-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></a><a href="#watch">Watch</a><a href="#s-malware_ransomware">Malware &amp; Ransomware <span class="n">2</span></a><a href="#s-threat_actor">Threat Actors &amp; Campaigns <span class="n">1</span></a><a href="#s-breach_incident">Breaches &amp; Incidents <span class="n">4</span></a><a href="#s-policy_law">Policy, Law &amp; Arrests <span class="n">2</span></a>
+            
+            
+            <a href="#quiz">Quiz</a>
+            <a href="#tomorrow">Tomorrow</a>
+        </nav>
+
+        <p class="no-results" id="no-results" hidden>No stories match your search.</p>
+
+        
+        
+        <section class="sec" id="s-active_exploitation" data-track-section="active_exploitation" aria-labelledby="h-active_exploitation">
+            <h2 class="label" id="h-active_exploitation">Actively Exploited <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="coinbase-confirms-exploit-in-deposit-processing-bug" data-story="4378" data-severity="Critical" data-section="active_exploitation" data-rank="1" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Coinbase Confirms Exploit in Deposit Processing Bug</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">Lookonchain via BleepingComputer</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Threat actors exploited a deposit processing bug at Coinbase to steal corporate funds.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Threat actors exploited a bug in Coinbase&#39;s deposit processing software. This vulnerability allowed the theft of corporate funds. Coinbase stated the bug has been patched.</p>
+            <p><b>Why it matters.</b> The incident highlights vulnerabilities in core financial processing logic at major exchanges. Defenders should monitor for similar processing bugs in their own systems.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Coinbase platform</dd>
+                
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Sat 26 Dec</span>Coinbase Deposit Processing Bug Exploited to Steal Corporate Funds</li><li><span class="t-date">Today</span>Coinbase Confirms Exploit in Deposit Processing Bug</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://lookonchain.com/feeds/87654" target="_blank" rel="noopener">Read the original · Lookonchain <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="coinbase-confirms-exploit-in-deposit-processing-bug">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Coinbase%20Confirms%20Exploit%20in%20Deposit%20Processing%20Bug%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23coinbase-confirms-exploit-in-deposit-processing-bug" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23coinbase-confirms-exploit-in-deposit-processing-bug" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>; also covered by <a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://gbhackers.com/coinbase-confirms-christmas-day-exploit/" target="_blank" rel="noopener">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.415,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.95,&#34;total&#34;:0.763}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="microsoft-iis-nemesiis-vulnerability-exploitation-attempts-a" data-story="4294" data-severity="Critical" data-section="active_exploitation" data-rank="2" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-Critical" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Microsoft IIS NemesIIS Vulnerability: Exploitation Attempts and Compromises</span>
+                <span class="meta"><span class="sev-text sev-Critical">Critical</span><span class="sep">·</span><span class="b b-exploit">Exploited</span><span class="sep">·</span><span class="src">Shadowserver via GBHackers</span><span class="tag tag-dev" title="Covered in earlier briefs">Day 2</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers targeted a critical flaw in Microsoft IIS affecting classic ASP.NET, leading to documented compromises.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Threat actors attempted to exploit NemesIIS, a flaw in the .NET Framework component compiling ASP.NET code at runtime. This vulnerability allows code execution without authentication or user interaction. Multiple actors compromised IIS servers across numerous organizations.</p>
+            <p><b>Why it matters.</b> The flaw permits unauthenticated remote code execution on affected deployments. Treat all publicly accessible, unpatched servers from December 9 onward as potentially compromised.</p>
+            <p class="do"><b>Do this today</b> Install the applicable Microsoft .NET Framework security update and restart affected servers.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Microsoft Internet Information Services (IIS) running classic ASP.NET</dd>
+                
+            </dl>
+            <ol class="timeline" aria-label="Earlier coverage"><li><span class="t-date">Sat 26 Dec</span>Microsoft IIS NemesIIS Vulnerability Targeted by Exploitation Attempts</li><li><span class="t-date">Today</span>Microsoft IIS NemesIIS Vulnerability: Exploitation Attempts and Compromises</li></ol>
+            <div class="s-actions">
+                <a class="source-link" href="https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/" target="_blank" rel="noopener">Read the original · Shadowserver <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="microsoft-iis-nemesiis-vulnerability-exploitation-attempts-a">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Microsoft%20IIS%20NemesIIS%20Vulnerability%3a%20Exploitation%20Attempts%20and%20Compromises%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23microsoft-iis-nemesiis-vulnerability-exploitation-attempts-a" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23microsoft-iis-nemesiis-vulnerability-exploitation-attempts-a" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0.9,&#34;freshness&#34;:0.099,&#34;importance&#34;:0.75,&#34;novelty&#34;:0.6,&#34;quality&#34;:0.65,&#34;total&#34;:0.643}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        <figure class="pullquote">
+            <blockquote><p>Further investigation suggests that preparations for this attack may have begun more than two months in advance</p></blockquote>
+            <figcaption><a href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/" target="_blank" rel="noopener">Darcy, blockchain researcher, via BleepingComputer</a></figcaption>
+        </figure>
+
+        
+        
+        <section class="sec" id="s-vulnerability" data-track-section="vulnerability" aria-labelledby="h-vulnerability">
+            <h2 class="label" id="h-vulnerability">Vulnerabilities &amp; Patches <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="adminer-rce-flaw-pre-authentication-code-execution-via-dsn-h" data-story="4380" data-severity="Medium" data-section="vulnerability" data-rank="6" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Adminer RCE Flaw: Pre-Authentication Code Execution via DSN Handling</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Adminer versions up to 6.3.3 contain a pre-authentication RCE flaw via PostgreSQL DSN handling.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>A flaw in Adminer&#39;s handling of the PostgreSQL data source name allows for operating-system code execution. The vulnerability is triggered when the application processes an embedded NUL byte in the DSN string.</p>
+            <p><b>Why it matters.</b> Successful exploitation allows code execution before login checks, potentially allowing modification of the web root or initiating connections to reachable databases.</p>
+            <p class="do"><b>Do this today</b> Update Adminer to version 6.3.4 or later, or place authentication in front of Adminer at the reverse proxy.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Adminer versions up to 6.3.3</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://gbhackers.com/adminer-sql-injection-vulnerability/" target="_blank" rel="noopener">Read on GBHackers <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="adminer-rce-flaw-pre-authentication-code-execution-via-dsn-h">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Adminer%20RCE%20Flaw%3a%20Pre-Authentication%20Code%20Execution%20via%20DSN%20Handling%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23adminer-rce-flaw-pre-authentication-code-execution-via-dsn-h" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23adminer-rce-flaw-pre-authentication-code-execution-via-dsn-h" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.579,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.506}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="adminer-pre-auth-rce-flaw-fixed-docker-image-remains-vulnera" data-story="4376" data-severity="Medium" data-section="vulnerability" data-rank="7" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Adminer: Pre-Auth RCE Flaw Fixed; Docker Image Remains Vulnerable</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Adminer released version 6.3.4 to fix a critical pre-authentication RCE flaw in the login page.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Adminer released version 6.3.4 to remediate a critical flaw. This flaw permitted unauthenticated remote code execution via the login page, specifically through the PostgreSQL connection code.</p>
+            <p><b>Why it matters.</b> Exploitation did not require user credentials. The official Docker image is reported to still contain the vulnerable version.</p>
+            <p class="do"><b>Do this today</b> Update Adminer to version 6.3.4.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Adminer</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="adminer-pre-auth-rce-flaw-fixed-docker-image-remains-vulnera">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Adminer%3a%20Pre-Auth%20RCE%20Flaw%20Fixed%3b%20Docker%20Image%20Remains%20Vulnerable%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23adminer-pre-auth-rce-flaw-fixed-docker-image-remains-vulnera" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23adminer-pre-auth-rce-flaw-fixed-docker-image-remains-vulnera" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.399,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.503}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="social-engineering-compromises-business-phone-number-via-car" data-story="4348" data-severity="Medium" data-section="vulnerability" data-rank="10" data-source="The Register">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Social Engineering Compromises Business Phone Number via Carrier Support</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">The Register</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers used social engineering against a carrier agent to port a CEO&#39;s business number.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers posed as a couple to a carrier&#39;s customer service agent, convincing the agent to transfer a business phone number to their SIM card. The agent bypassed the required PIN.</p>
+            <p><b>Why it matters.</b> Compromise of a primary phone number used for second-factor authentication can grant attackers access to critical accounts.</p>
+            <p class="do"><b>Do this today</b> Implement multi-factor authentication methods that do not rely on SMS messages.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323" target="_blank" rel="noopener">Read on The Register <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="social-engineering-compromises-business-phone-number-via-car">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Social%20Engineering%20Compromises%20Business%20Phone%20Number%20via%20Carrier%20Support%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23social-engineering-compromises-business-phone-number-via-car" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23social-engineering-compromises-business-phone-number-via-car" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.191,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.412}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="open-source-projects-address-21-000-flaws-reported-by-anthro" data-story="4264" data-severity="Medium" data-section="vulnerability" data-rank="13" data-source="SecurityWeek">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Open Source Projects Address 21,000 Flaws Reported by Anthropic Scanner</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="b b-">3 outlets</span><span class="sep">·</span><span class="src">SecurityWeek</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Open source maintainers patched 21,337 vulnerabilities identified by Anthropic&#39;s OSS Scanner since October 2026.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Anthropic&#39;s OSS Scanner reported over 85,000 vulnerability reports to open-source maintainers between October 15 and December 15, 2026. Maintainers subsequently patched 21,337 of these reported issues.</p>
+            <p><b>Why it matters.</b> This demonstrates the rate at which open-source codebases are being audited and remediated following automated scanning tools.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/" target="_blank" rel="noopener">Read on SecurityWeek <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="open-source-projects-address-21-000-flaws-reported-by-anthro">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Open%20Source%20Projects%20Address%2021%2c000%20Flaws%20Reported%20by%20Anthropic%20Scanner%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23open-source-projects-address-21-000-flaws-reported-by-anthro" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23open-source-projects-address-21-000-flaws-reported-by-anthro" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Also covered by <a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html" target="_blank" rel="noopener">The Hacker News</a>, <a href="https://gbhackers.com/anthropics-oss-scanner-reports/" target="_blank" rel="noopener">GBHackers</a></p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.774,&#34;evidence&#34;:0,&#34;freshness&#34;:0.078,&#34;importance&#34;:0.25,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.389}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        <section class="sec" id="watch" data-track-section="watch" aria-labelledby="h-watch">
+            <h2 class="label" id="h-watch">Worth watching</h2>
+            <ul class="videos">
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=NZjnoO8-8BY" target="_blank" rel="noopener" data-video="NZjnoO8-8BY" aria-label="Play: Agentic Offensive Frameworks - Can Incident Response Keep Up With AI Agents?">
+                        <img src="https://i.ytimg.com/vi/NZjnoO8-8BY/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Malware analysis</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=NZjnoO8-8BY" target="_blank" rel="noopener" data-track="video">Agentic Offensive Frameworks - Can Incident Response Keep Up With AI Agents?</a>
+                        <span class="video-meta">OALabs · 26 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=8AmtMwyo2VY" target="_blank" rel="noopener" data-video="8AmtMwyo2VY" aria-label="Play: Why Linux page cache vulnerabilities happen">
+                        <img src="https://i.ytimg.com/vi/8AmtMwyo2VY/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Exploitation</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=8AmtMwyo2VY" target="_blank" rel="noopener" data-track="video">Why Linux page cache vulnerabilities happen</a>
+                        <span class="video-meta">Low Level · 21 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=VafuT3TivvA" target="_blank" rel="noopener" data-video="VafuT3TivvA" aria-label="Play: I Made Over $500K Finding SSRF Bugs. Here’s Everything I Know.">
+                        <img src="https://i.ytimg.com/vi/VafuT3TivvA/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Bug bounty</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=VafuT3TivvA" target="_blank" rel="noopener" data-track="video">I Made Over $500K Finding SSRF Bugs. Here’s Everything I Know.</a>
+                        <span class="video-meta">NahamSec · 21 Dec</span>
+                    </div>
+                </li>
+            
+                <li class="video">
+                    <a class="video-thumb" href="https://www.youtube.com/watch?v=qgrZ2Em2sp8" target="_blank" rel="noopener" data-video="qgrZ2Em2sp8" aria-label="Play: DNS TXT Staging">
+                        <img src="https://i.ytimg.com/vi/qgrZ2Em2sp8/hqdefault.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+                        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                    </a>
+                    <div class="video-info">
+                        <span class="video-type">Malware analysis</span>
+                        <a class="video-title" href="https://www.youtube.com/watch?v=qgrZ2Em2sp8" target="_blank" rel="noopener" data-track="video">DNS TXT Staging</a>
+                        <span class="video-meta">John Hammond · 20 Dec</span>
+                    </div>
+                </li>
+            
+            </ul>
+        </section>
+
+        
+        <section class="sec" id="s-malware_ransomware" data-track-section="malware_ransomware" aria-labelledby="h-malware_ransomware">
+            <h2 class="label" id="h-malware_ransomware">Malware &amp; Ransomware <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="hackers-steal-github-actions-secrets-and-distribute-windows" data-story="4328" data-severity="High" data-section="malware_ransomware" data-rank="9" data-source="GBHackers">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Socket via GBHackers</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Attackers compromised a PyPI package to steal GitHub Actions secrets and distribute Windows malware.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Attackers compromised a PyPI package to steal GitHub Actions secrets and distribute Windows malware.</p>
+            
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://socket.dev/blog/pyxcp-compromise" target="_blank" rel="noopener">Read the original · Socket <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="hackers-steal-github-actions-secrets-and-distribute-windows">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Hackers%20Steal%20GitHub%20Actions%20Secrets%20and%20Distribute%20Windows%20Malware%20Through%20Project%20Releases%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23hackers-steal-github-actions-secrets-and-distribute-windows" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23hackers-steal-github-actions-secrets-and-distribute-windows" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://gbhackers.com/github-actions-secrets/" target="_blank" rel="noopener" data-track="coverage">GBHackers</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.153,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.65,&#34;total&#34;:0.463}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="artex-framework-analysis-of-ai-powered-pentesting-tool-effec" data-story="4357" data-severity="Medium" data-section="malware_ransomware" data-rank="11" data-source="CSO Online">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">ARTEX Framework: Analysis of AI-Powered Pentesting Tool Effectiveness</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">SentinelOne via CSO Online</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Research suggests ARTEX is less effective post-compromise than pure AI models, but it remains a viable initial access vector.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Security research compared ARTEX&#39;s effectiveness against AI models operating alone in simulated enterprise networks. ARTEX completed 20% of goals compared to 37% for AI models without the framework. ARTEX generated significantly more alerts than AI models alone.</p>
+            <p><b>Why it matters.</b> While ARTEX may be noisy and less effective post-breach, it remains an effective, cheap method for initial network access via exposed web applications and APIs.</p>
+            <p class="do"><b>Do this today</b> Patch exposed web applications, rotate leaked secrets, and implement behavioral detection on endpoints.</p>
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/" target="_blank" rel="noopener">Read the original · SentinelOne <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="artex-framework-analysis-of-ai-powered-pentesting-tool-effec">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=ARTEX%20Framework%3a%20Analysis%20of%20AI-Powered%20Pentesting%20Tool%20Effectiveness%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23artex-framework-analysis-of-ai-powered-pentesting-tool-effec" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23artex-framework-analysis-of-ai-powered-pentesting-tool-effec" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html" target="_blank" rel="noopener" data-track="coverage">CSO Online</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.202,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.408}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-threat_actor" data-track-section="threat_actor" aria-labelledby="h-threat_actor">
+            <h2 class="label" id="h-threat_actor">Threat Actors &amp; Campaigns <span class="n">1</span></h2>
+            <ul class="stories">
+<li class="story" id="ai-attack-methodologies-revealed-in-attacker-agent-conversat" data-story="4374" data-severity="Medium" data-section="threat_actor" data-rank="12" data-source="Microsoft Security">
+    <details>
+        <summary>
+            <i class="dot sev-Medium" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">AI Attack Methodologies Revealed in Attacker Agent Conversations</span>
+                <span class="meta"><span class="sev-text sev-Medium">Medium</span><span class="sep">·</span><span class="src">Microsoft Security</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Recovered conversations between attackers and AI agents detail emerging AI-powered attack methodologies.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Microsoft Security published findings detailing conversations between threat actors and their AI agents. These conversations reveal insights into the mechanics of AI-powered attacks.</p>
+            <p><b>Why it matters.</b> Defenders should monitor for TTPs derived from these revealed attack patterns. The use of AI lowers the barrier to entry for complex attacks.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" target="_blank" rel="noopener">Read on Microsoft Security <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="ai-attack-methodologies-revealed-in-attacker-agent-conversat">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=AI%20Attack%20Methodologies%20Revealed%20in%20Attacker%20Agent%20Conversations%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23ai-attack-methodologies-revealed-in-attacker-agent-conversat" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23ai-attack-methodologies-revealed-in-attacker-agent-conversat" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.126,&#34;importance&#34;:0.5,&#34;novelty&#34;:1,&#34;quality&#34;:0.85,&#34;total&#34;:0.406}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-breach_incident" data-track-section="breach_incident" aria-labelledby="h-breach_incident">
+            <h2 class="label" id="h-breach_incident">Breaches &amp; Incidents <span class="n">4</span></h2>
+            <ul class="stories">
+<li class="story" id="orlando-health-reports-artex-ai-powered-cyberattack-disrupti" data-story="4388" data-severity="High" data-section="breach_incident" data-rank="3" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Orlando Health Reports ARTEX AI-Powered Cyberattack Disrupting IT Systems</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">Orlando Health via BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Orlando Health experienced IT disruptions due to an ARTEX AI-powered cyberattack, forcing systems offline.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Orlando Health took IT systems offline starting December 20 to defend against an ARTEX AI-powered cyberattack. ARTEX is an AI-enabled framework used to automate vulnerability exploitation and data theft.</p>
+            <p><b>Why it matters.</b> The incident demonstrates the threat level posed by AI-powered offensive frameworks, requiring rapid defensive adaptation.</p>
+            <p class="do"><b>Do this today</b> Prioritize hardening systems and restricting network port access.</p>
+            <dl class="facts">
+                <dt>Affected</dt><dd>Orlando Health</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="http://www.orlandohealth.com/updates" target="_blank" rel="noopener">Read the original · Orlando Health <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="orlando-health-reports-artex-ai-powered-cyberattack-disrupti">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Orlando%20Health%20Reports%20ARTEX%20AI-Powered%20Cyberattack%20Disrupting%20IT%20Systems%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23orlando-health-reports-artex-ai-powered-cyberattack-disrupti" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23orlando-health-reports-artex-ai-powered-cyberattack-disrupti" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/" target="_blank" rel="noopener" data-track="coverage">BleepingComputer</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.797,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.558}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="nexi-discloses-unauthorized-access-exposing-payment-transact" data-story="4384" data-severity="High" data-section="breach_incident" data-rank="4" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Nexi Discloses Unauthorized Access Exposing Payment Transaction Data</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">Nexi reported unauthorized access exposed sensitive payment transaction data from a limited number of customers.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Nexi detected unauthorized access to its systems on December 10, 2026. Unknown attackers harvested sensitive payment transaction data from a limited number of customers. The exposed data included card details and, in some cases, CVVs.</p>
+            <p><b>Why it matters.</b> The exposure of card details and CVVs represents a direct compromise of customer payment information.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Nexi systems</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="nexi-discloses-unauthorized-access-exposing-payment-transact">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Nexi%20Discloses%20Unauthorized%20Access%20Exposing%20Payment%20Transaction%20Data%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23nexi-discloses-unauthorized-access-exposing-payment-transact" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23nexi-discloses-unauthorized-access-exposing-payment-transact" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.637,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.527}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="supr-webrtc-skimmer-incident-may-compromise-customer-credit" data-story="4383" data-severity="High" data-section="breach_incident" data-rank="5" data-source="The Hacker News">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Supré: WebRTC Skimmer Incident May Compromise Customer Credit Card Data</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">The Hacker News</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">A skimming attack on Supré&#39;s checkout page may have exposed credit card data for over 32,000 customers.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Threat actors deployed a skimmer on Supré&#39;s checkout page. The skimming activity was present from November 10 until December 24, 2026.</p>
+            <p><b>Why it matters.</b> Defenders should investigate potential web skimming vectors on e-commerce checkout pages. This incident demonstrates the risk of client-side data interception.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>Supré checkout page</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html" target="_blank" rel="noopener">Read on The Hacker News <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="supr-webrtc-skimmer-incident-may-compromise-customer-credit">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Supr%c3%a9%3a%20WebRTC%20Skimmer%20Incident%20May%20Compromise%20Customer%20Credit%20Card%20Data%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23supr-webrtc-skimmer-incident-may-compromise-customer-credit" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23supr-webrtc-skimmer-incident-may-compromise-customer-credit" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.603,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.8,&#34;total&#34;:0.523}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="nhg-health-data-breach-crm-system-compromised-via-applicatio" data-story="4362" data-severity="High" data-section="breach_incident" data-rank="8" data-source="BleepingComputer">
+    <details>
+        <summary>
+            <i class="dot sev-High" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">NHG Health Data Breach: CRM System Compromised via Application Weakness</span>
+                <span class="meta"><span class="sev-text sev-High">High</span><span class="sep">·</span><span class="src">BleepingComputer</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">NHG Health experienced a data breach in its CRM system due to an application weakness and session key misuse.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>Threat actors breached NHG Health’s CRM system on multiple occasions in August and September 2026. Access was gained through a feedback survey application used for patient and resident interactions. The attack involved an application weakness and the misuse of a session key.</p>
+            <p><b>Why it matters.</b> The breach affected the CRM system, though the organization stated patient medical records and financial information were hosted in an isolated cloud environment and were not exposed.</p>
+            
+            <dl class="facts">
+                <dt>Affected</dt><dd>NHG Health CRM system</dd>
+                
+            </dl>
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/" target="_blank" rel="noopener">Read on BleepingComputer <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="nhg-health-data-breach-crm-system-compromised-via-applicatio">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=NHG%20Health%20Data%20Breach%3a%20CRM%20System%20Compromised%20via%20Application%20Weakness%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23nhg-health-data-breach-crm-system-compromised-via-applicatio" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23nhg-health-data-breach-crm-system-compromised-via-applicatio" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.233,&#34;importance&#34;:0.75,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.501}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        <section class="sec" id="s-policy_law" data-track-section="policy_law" aria-labelledby="h-policy_law">
+            <h2 class="label" id="h-policy_law">Policy, Law &amp; Arrests <span class="n">2</span></h2>
+            <ul class="stories">
+<li class="story" id="pentagon-adopts-cyber-effects-as-a-service-model-for-offensi" data-story="4356" data-severity="Info" data-section="policy_law" data-rank="14" data-source="The Record">
+    <details>
+        <summary>
+            <i class="dot sev-Info" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Pentagon Adopts &#39;Cyber Effects as a Service&#39; Model for Offensive Operations</span>
+                <span class="meta"><span class="sev-text sev-Info">Info</span><span class="sep">·</span><span class="src">The Record</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">The Pentagon plans to use private industry expertise for offensive cyber operations under new oversight.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The Department of Defense released a new cyber strategy detailing a shift to &#39;cyber effects as a service.&#39; This framework allows the DOD to contract private companies to execute offensive cyber actions against foreign adversaries. The department stated this move enables a more proactive approach compared to previous defensive-centric postures.</p>
+            <p><b>Why it matters.</b> This policy signals a change in government cyber operations, integrating private sector tradecraft and talent into official military cyber efforts.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking" target="_blank" rel="noopener">Read on The Record <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="pentagon-adopts-cyber-effects-as-a-service-model-for-offensi">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Pentagon%20Adopts%20%27Cyber%20Effects%20as%20a%20Service%27%20Model%20for%20Offensive%20Operations%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23pentagon-adopts-cyber-effects-as-a-service-model-for-offensi" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23pentagon-adopts-cyber-effects-as-a-service-model-for-offensi" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.2,&#34;importance&#34;:0.25,&#34;novelty&#34;:1,&#34;quality&#34;:0.95,&#34;total&#34;:0.348}</pre>
+        </div>
+    </details>
+</li>
+
+<li class="story" id="pentagon-cyber-strategy-focuses-on-ai-threats-and-defense-mo" data-story="4359" data-severity="Info" data-section="policy_law" data-rank="15" data-source="CyberScoop">
+    <details>
+        <summary>
+            <i class="dot sev-Info" aria-hidden="true"></i>
+            <span class="s-main">
+                <span class="s-head">Pentagon Cyber Strategy Focuses on AI Threats and Defense Modernization</span>
+                <span class="meta"><span class="sev-text sev-Info">Info</span><span class="sep">·</span><span class="src">Media via CyberScoop</span><span class="tag tag-new">New</span><span class="tag tag-read">Read</span></span>
+                <span class="s-tldr">The Pentagon released a cyber strategy emphasizing defense against AI-enabled attacks and integrating advanced technology.</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>
+        </summary>
+        <div class="s-body">
+            <p>The Pentagon released an unclassified summary of its new cyber strategy, signed by the Secretary of Defense. The strategy stresses bolstering defenses against AI-enabled digital attacks while integrating AI tools for military use. It calls for automating defenses and securing the tech stack supporting AI models.</p>
+            <p><b>Why it matters.</b> Defenders must anticipate adversaries leveraging AI to automate exploitation and compress attack timelines against critical infrastructure. The strategy emphasizes joint and real-time information sharing with the private sector.</p>
+            
+            
+            
+            <div class="s-actions">
+                <a class="source-link" href="https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF" target="_blank" rel="noopener">Read the original · Media <span aria-hidden="true">↗</span></a>
+                <span class="share">
+                    <button class="text-btn copy-link" type="button" data-slug="pentagon-cyber-strategy-focuses-on-ai-threats-and-defense-mo">Copy link</button>
+                    <a class="text-btn" href="https://x.com/intent/post?text=Pentagon%20Cyber%20Strategy%20Focuses%20on%20AI%20Threats%20and%20Defense%20Modernization%20%e2%80%94%20via%20PwnSpectrum&url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23pentagon-cyber-strategy-focuses-on-ai-threats-and-defense-mo" target="_blank" rel="noopener" data-share="x">Post on X</a>
+                    <a class="text-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2ffeed.anmolsinghyadav.com%2f2026%2f12%2f27%2f%23pentagon-cyber-strategy-focuses-on-ai-threats-and-defense-mo" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                </span>
+            </div>
+            <p class="also">Summarised from <a href="https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/" target="_blank" rel="noopener" data-track="coverage">CyberScoop</a>.</p>
+            <pre class="debug" hidden>{&#34;coverage&#34;:0.387,&#34;evidence&#34;:0,&#34;freshness&#34;:0.215,&#34;importance&#34;:0.25,&#34;novelty&#34;:1,&#34;quality&#34;:0.9,&#34;total&#34;:0.344}</pre>
+        </div>
+    </details>
+</li>
+</ul>
+        </section>
+        
+        
+        
+        
+
+
+        
+
+        
+        <section class="sec quiz-sec" id="quiz" data-track-section="quiz" aria-labelledby="h-quiz">
+            <h2 class="label" id="h-quiz">Quiz</h2>
+            
+            <div class="reveal" data-quiz-date="2026-12-26" data-answer="1">
+                <p class="small-label">Yesterday's answer</p>
+                <p class="q">According to the news report, which group of funds was confirmed unaffected by the exploit?</p>
+                <p class="answer"><span class="check" aria-hidden="true">✓</span> Customer funds were confirmed not to be affected by the exploit.</p>
+                <p class="explain">The story explicitly states that customer funds were confirmed not to be affected by the exploit.</p>
+                <div class="result-row" id="quiz-result-row" hidden>
+                    <p class="result" id="quiz-result"></p>
+                    <button class="text-btn copy-result" id="copy-result" type="button">Copy result</button>
+                </div>
+            </div>
+            
+            
+            <div class="quiz" data-quiz-date="2026-12-27">
+                <p class="small-label">Today's question</p>
+                <p class="q" id="quiz-q">According to the story, what was the source of the vulnerability exploited by threat actors at Coinbase?</p>
+                <ol class="options" aria-labelledby="quiz-q">
+                    <li><button class="option" type="button" data-index="0"><span class="opt-key">A</span><span>A bug in the deposit processing software</span></button></li><li><button class="option" type="button" data-index="1"><span class="opt-key">B</span><span>A flaw in the exchange&#39;s API gateway</span></button></li><li><button class="option" type="button" data-index="2"><span class="opt-key">C</span><span>A weakness in the corporate fund transfer protocols</span></button></li><li><button class="option" type="button" data-index="3"><span class="opt-key">D</span><span>An unpatched vulnerability in the trading engine</span></button></li>
+                </ol>
+                <p class="locked" id="quiz-locked" hidden>Locked in. The answer is in tomorrow's brief.</p>
+                <p class="score" id="quiz-score" hidden></p>
+            </div>
+            
+        </section>
+        
+
+        
+
+        
+        <section class="sec" id="tomorrow" data-track-section="tomorrow" aria-labelledby="h-tomorrow">
+            <h2 class="label" id="h-tomorrow">On the radar tomorrow</h2>
+            <ul class="radar">
+            <li class="radar-deadline"><span class="when">KEV deadline Wed 30 Dec</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-25608" target="_blank" rel="noopener" data-track="radar">CVE-2024-25608 · Liferay Portal and DXP</a></span></li><li class="radar-deadline"><span class="when">KEV deadline Wed 30 Dec</span><span class="what"><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157" target="_blank" rel="noopener" data-track="radar">CVE-2024-3157 · Google Chromium</a></span></li><li class="radar-ctf"><span class="when">CTF starts Sun 20:00 UTC</span><span class="what"><a href="https://ctftime.org/event/3516" target="_blank" rel="noopener" data-track="radar">pothloe CTF 2026</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html" target="_blank" rel="noopener" data-track="radar">Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</a></span></li><li class="radar-watching"><span class="when">Watching</span><span class="what"><a href="https://gbhackers.com/hackers-compromise-300-payment-pages/" target="_blank" rel="noopener" data-track="radar">Hackers Compromise 300&#43; Payment Pages Across 8 Countries to Steal Credit Card Data</a></span></li>
+            </ul>
+        </section>
+        
+
+        
+        <section class="sec" id="also" data-track-section="also" aria-labelledby="h-also">
+            <h2 class="label" id="h-also">Also worth your time</h2>
+            <div class="tabs" role="tablist" aria-label="Also worth your time">
+                <button class="tab" type="button" role="tab" id="tab-exploits" aria-controls="panel-exploits" aria-selected="true" tabindex="0">Exploits</button><button class="tab" type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">Tools</button><button class="tab" type="button" role="tab" id="tab-podcasts" aria-controls="panel-podcasts" aria-selected="false" tabindex="-1">Podcasts</button>
+            </div>
+            
+            <div class="panel active" id="panel-exploits" role="tabpanel" aria-labelledby="tab-exploits">
+                <h3 class="panel-title">Exploits</h3>
+                <ul class="side-list">
+                <li><a href="https://www.exploit-db.com/exploits/52705" target="_blank" rel="noopener" data-track="exploits">Ruflo MCP Bridge 3.16.2 - &#39;RufRoot&#39; Unauthenticated Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52704" target="_blank" rel="noopener" data-track="exploits">PHP &amp;gt; 5.4 - &#39;PHP2Shell&#39; Remote Code Execution (RCE)</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52703" target="_blank" rel="noopener" data-track="exploits">pizzafy-1.0 - SQL Injection (SQLi)</a><span class="side-meta">WebApps</span></li><li><a href="https://www.exploit-db.com/exploits/52701" target="_blank" rel="noopener" data-track="exploits">South River Technologies Titan MFT Server 26.0.0 - Code Execution</a><span class="side-meta">Remote</span></li><li><a href="https://www.exploit-db.com/exploits/52700" target="_blank" rel="noopener" data-track="exploits">Synametrics Syncrify 6.2 - Command Execution</a><span class="side-meta">Remote</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-tools" role="tabpanel" aria-labelledby="tab-tools">
+                <h3 class="panel-title">Tools</h3>
+                <ul class="side-list">
+                <li><a href="https://github.com/UNKNOWNkile/hunt-showdown-menu" target="_blank" rel="noopener" data-track="tools">UNKNOWNkile/hunt-showdown-menu</a><span class="side-meta">New · 282 stars in 3 days · Exploitation · HTML</span><span class="side-desc">Provides in-game overlays and targeting assistance for a specific video game environment.</span></li><li><a href="https://github.com/JoasASantos/Stop-Artex-Against" target="_blank" rel="noopener" data-track="tools">JoasASantos/Stop-Artex-Against</a><span class="side-meta">New · 39 stars in 1 day · Detection &amp; response · Python</span><span class="side-desc">Provides layered defenses and detection rules against agentic offensive frameworks, including indicators and response gu…</span></li><li><a href="https://github.com/Alameen1433/canary-lite" target="_blank" rel="noopener" data-track="tools">Alameen1433/canary-lite</a><span class="side-meta">New · 31 stars in 4 days · Web &amp; AppSec · Rust</span><span class="side-desc">Deploys a self-hosted server to monitor unique URLs for unauthorized access attempts and record visit details.</span></li><li><a href="https://github.com/leverage-computer/lacuna" target="_blank" rel="noopener" data-track="tools">leverage-computer/lacuna</a><span class="side-meta">New · 30 stars in 4 days · AI security · Python</span><span class="side-desc">Scans prompts, file reads, and tool outputs locally to redact secrets before they reach an inference provider.</span></li><li><a href="https://github.com/svviitzerland/nginr" target="_blank" rel="noopener" data-track="tools">svviitzerland/nginr</a><span class="side-meta">New · 52 stars in 7 days · Web &amp; AppSec · Rust</span><span class="side-desc">Provides a unified web server, reverse proxy, load balancer, and AI gateway functionality in Rust.</span></li><li><a href="https://github.com/SimplibotAI/mario-plugin" target="_blank" rel="noopener" data-track="tools">SimplibotAI/mario-plugin</a><span class="side-meta">New · 52 stars in 25 days · Supply chain · Python</span><span class="side-desc">Monitors project dependencies for reported breaches and vulnerabilities, providing remediation steps.</span></li>
+                </ul>
+            </div>
+            
+            <div class="panel" id="panel-podcasts" role="tabpanel" aria-labelledby="tab-podcasts">
+                <h3 class="panel-title">Podcasts</h3>
+                <ul class="side-list">
+                <li><a href="https://darknetdiaries.com/episode/184" target="_blank" rel="noopener" data-track="podcasts">184: NoirNet 2</a><span class="side-meta">Darknet Diaries · 35:01</span></li><li><a href="https://risky.biz/HTWGO03/" target="_blank" rel="noopener" data-track="podcasts">How the World Got Owned: The 1990s, Part Two</a><span class="side-meta">Risky Business · 46:00</span></li><li><a href="https://twit.tv/shows/security-now/episodes/1110" target="_blank" rel="noopener" data-track="podcasts">SN 1110: Gemini Titanium - When Malware Warns You</a><span class="side-meta">Security Now · 2:38:54</span></li><li><a href="https://isc.sans.edu/podcastdetail/10230" target="_blank" rel="noopener" data-track="podcasts">1.1.1.1 Blocked in Belgium; Apple Emergency Patch; skills.sh Infostealer; Good Bye (Dec 23rd, 2026)</a><span class="side-meta">SANS Internet Storm Center · 9:25</span></li>
+                </ul>
+            </div>
+            
+        </section>
+        
+
+        
+        <section class="finally" id="finally" data-track-section="finally" aria-labelledby="h-finally">
+            <h2 class="label" id="h-finally">And finally</h2>
+            <div class="finally-body">
+                <p class="finally-head"><a href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html" target="_blank" rel="noopener" data-track="finally">Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</a></p>
+                <p class="finally-blurb">Researchers found a campaign abusing Hugging Face repositories to test attacks on AI model infrastructure. The activity involved systematically named repositories containing malicious payloads.</p>
+                <p class="finally-src">The Hacker News</p>
+            </div>
+        </section>
+        
+
+        <section class="done" id="done" aria-label="End of today's brief">
+            <p class="done-kicker">End of No. 305</p>
+            <p class="done-title" id="done-title">That's today's brief.</p>
+            <p class="done-sum" id="done-sum" hidden></p>
+            <p class="done-next"><b>Coming up</b><span>KEV deadline Wed 30 Dec: CVE-2024-25608 · Liferay Portal and DXP</span></p>
+            <p class="done-sub" id="countdown" data-next="2026-12-28T01:00:00Z">The next brief lands at 06:30 IST.</p>
+            
+            <nav class="edition-nav" aria-label="Other briefs">
+                <a href="../../../2026/12/26/" rel="prev">← Sat 26 Dec</a>
+                <a href="../../../archive/">All briefs</a>
+                <span></span>
+            </nav>
+        </section>
+    </article>
+</div>
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="wordmark small" href="../../../">PwnSpectrum</a>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="../../../">Today</a>
+            <a href="../../../archive/">Archive</a>
+            <a href="https://forms.gle/RcsGHJHpb761EZA38" target="_blank" rel="noopener">Send a tip</a>
+            <a href="https://x.com/IamLucif3r_" target="_blank" rel="noopener">X</a>
+            <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/iamlucif3r" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <p>Curated by <a href="https://www.linkedin.com/in/anmolsinghyadav/" target="_blank" rel="noopener">Anmol Singh Yadav</a>. Stories come from public sources and are summarised by a local model; always check the original before acting.</p>
+    </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<dialog class="keys" id="keys">
+    <form method="dialog">
+        <h2>Keyboard shortcuts</h2>
+        <dl>
+            <dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next / previous story</dd>
+            <dt><kbd>o</kbd> or <kbd>Enter</kbd></dt><dd>Open / close story</dd>
+            <dt><kbd>v</kbd></dt><dd>Read the source in a new tab</dd>
+            <dt><kbd>e</kbd></dt><dd>Expand / collapse all</dd>
+            <dt><kbd>/</kbd></dt><dd>Search</dd>
+            <dt><kbd>d</kbd></dt><dd>Light / dark theme</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Close</dd>
+        </dl>
+        <button class="text-btn" value="close">Close</button>
+    </form>
+</dialog>
+<script src="../../../assets/site.js?v=931cd2608a" defer></script>
+</body>
+</html>
